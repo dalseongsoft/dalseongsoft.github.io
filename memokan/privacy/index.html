@@ -55,7 +55,7 @@
   이용자가 <strong>동기화</strong>를 켜면 기록이 <strong>이용자 본인의 구글 드라이브</strong>에 이용자가 정한 암호로 잠겨 저장되며(4-3),
   이때도 달성소프트 서버를 거치지 않습니다.
   <strong>하루칸 혜택 확인과 구매 확인을 위해서만</strong> 달성소프트가 운영하는 서버와 통신하며, 이때 보내고 남는 것은
-  1번에 적었습니다(기록 내용은 보내지 않습니다). 이용자가 직접 고른 보상형 광고는 구글(AdMob)이 제공하고,
+  1번에 적었습니다(기록 내용은 보내지 않습니다). 안드로이드·아이폰 앱의 목록 사이와 저장 화면에 나오는 광고는 구글(AdMob)이 제공하며(구독하거나 하루칸 혜택이 있으면 나오지 않습니다),
   구독·구매 결제는 Apple App Store 또는 Google Play 가 처리합니다.
 </div>
 
@@ -85,7 +85,7 @@
   <tr><td>메모·메모장·책장, 할 일, 알람, 마인드맵</td><td>화면 표시, 검색, 기기 내 알림</td></tr>
   <tr><td>이용자가 고르거나 찍은 사진, 스캔한 문서</td><td>메모에 첨부</td></tr>
   <tr><td>녹음 파일과 받아쓴 글</td><td>메모에 첨부</td></tr>
-  <tr><td>앱 설정(테마, 글꼴, 언어 등), 잉크 개수, 체험·구독·하루칸 혜택 상태</td><td>화면 구성, 기능 열기</td></tr>
+  <tr><td>앱 설정(테마, 글꼴, 언어 등), 구독·하루칸 혜택·동기화 체험 상태</td><td>화면 구성, 기능 열기</td></tr>
 </table>
 <p>앱을 삭제하면 위 정보는 기기에서 함께 삭제됩니다. 이용자가 직접 내보내기·공유를 실행했거나 동기화(4-3)·자동 백업 폴더(5)를 켠 경우에만 이용자가 고른 곳으로 나갑니다.</p>
 
@@ -108,14 +108,14 @@
 인터넷(Hugging Face, GitHub)에서 내려받으며, 이때 이용자의 기록은 전송되지 않습니다.</p>
 
 <h2>4. 제3자 서비스</h2>
-<h3>4-1. Google AdMob (보상형 광고)</h3>
-<p>메모칸의 광고는 이용자가 <strong>'광고 보고 잉크 받기'를 직접 눌렀을 때만</strong> 나옵니다. 광고를 제공하기 위해 구글은
+<h3>4-1. Google AdMob (광고)</h3>
+<p>안드로이드·아이폰 앱의 홈, 책장, 할 일, 메모 목록에 <strong>「광고」 표시가 붙은 카드형 광고(네이티브 광고)</strong>가 한 장씩 나옵니다. 메모를 고친 뒤 나갈 때에는 「저장 중」 화면에 같은 광고가 5초쯤 나옵니다(뒤로 가기로 바로 닫을 수 있습니다). 구독 중이거나 하루칸 혜택이 있으면 광고가 나오지 않으며, Windows PC 판에는 광고가 없습니다. 유럽 경제 지역·영국·스위스에서는 처음에 구글의 동의 화면이 나오고, 이용자의 선택에 따라 맞춤형 광고 또는 비맞춤형 광고가 나옵니다. 광고를 제공하기 위해 구글은
 기기 및 앱 정보, 대략적인 위치(IP 주소 기반), 광고 상호작용 기록, 진단 정보 등을 처리할 수 있습니다.
 안드로이드에서는 광고 ID 가 쓰일 수 있습니다. 아이폰에서는 앱 추적 허용을 요청하지 않으며, 광고 식별자(IDFA)를 이용한 추적을 하지 않습니다.
 이 처리는 구글의 광고 SDK 가 수행하며, 개발자는 그 정보를 따로 받거나 보관하지 않습니다.
 자세한 내용: <a href="https://policies.google.com/technologies/partner-sites">Google 이 정보를 사용하는 방법</a></p>
 <h3>4-2. 결제 (Apple App Store · Google Play)</h3>
-<p>구독(1개월·1년)과 평생 이용권 결제는 Apple 또는 Google 이 처리합니다. 개발자는 카드 번호 등 결제 정보를 받지 않습니다.
+<p>구독(1개월·1년) 결제는 Apple 또는 Google 이 처리합니다(예전에 산 평생 이용권도 그대로 인정합니다). 개발자는 카드 번호 등 결제 정보를 받지 않습니다.
 앱은 구매 여부를 스토어에서 확인하고, 안드로이드에서는 1번의 구매 확인을 한 번 더 거칩니다.</p>
 
 <h3>4-3. 구글 드라이브 동기화 (이용자가 켰을 때만)</h3>
@@ -128,7 +128,7 @@
   <tr><td>올라가는 것</td><td>메모·메모장·책장, 할 일, 사진·스캔한 문서·녹음, 내 서식. 이용자의 구글 드라이브 「Memokan」 폴더에 저장됩니다.</td></tr>
   <tr><td>잠금(암호화)</td><td>올리기 전에 기기 안에서 이용자가 정한 <strong>동기화 암호</strong>로 잠급니다(AES-256-GCM, 암호에서 PBKDF2-SHA256 으로 열쇠를 만듦).
       구글과 달성소프트는 이 암호를 모르며 잠긴 내용을 읽을 수 없습니다. 암호를 잊으면 드라이브 사본을 지우고 새로 시작해야 합니다.</td></tr>
-  <tr><td>올라가지 않는 것</td><td>기기 설정(테마·글꼴·언어), 잉크·구독 상태, 메모의 이전 판, 사진 속 글자 인식 결과</td></tr>
+  <tr><td>올라가지 않는 것</td><td>기기 설정(테마·글꼴·언어), 구독 상태, 메모의 이전 판, 사진 속 글자 인식 결과</td></tr>
   <tr><td>지우기</td><td>앱의 설정 › 동기화 › 「드라이브의 사본 지우기」, 또는 구글 드라이브에서 Memokan 폴더를 지우면 됩니다.
       「연결 끊기」는 그 기기에서만 동기화를 멈추며 메모는 그대로 남습니다. 메모칸의 드라이브 접근 자체를 거두려면 구글 계정 › 보안 › 타사 앱 및 서비스에서 메모칸을 지우세요.</td></tr>
 </table>
@@ -178,7 +178,7 @@
   If you turn on <strong>sync</strong>, your content is stored in <strong>your own Google Drive</strong>, locked with a password you choose (section 4-3);
   it still does not pass through any Dalseongsoft server.
   The app talks to a server run by Dalseongsoft <strong>only to verify Harukan perks and purchases</strong>; what is sent and kept is listed in section 1
-  (your content is never sent). Rewarded ads that you choose to watch are provided by Google (AdMob), and subscriptions and purchases are processed by the
+  (your content is never sent). Ads shown between lists and on the save screen in the Android and iPhone apps are provided by Google (AdMob) and do not appear if you subscribe or have a Harukan perk; subscriptions and purchases are processed by the
   Apple App Store or Google Play.
 </div>
 
@@ -207,7 +207,7 @@ Data exchanged with the server is sent over an encrypted connection (HTTPS).</p>
   <tr><td>Notes, notebooks, shelves, to-dos, alarms, mind maps</td><td>Display, search, on-device notifications</td></tr>
   <tr><td>Photos you pick or take, scanned documents</td><td>Attaching to notes</td></tr>
   <tr><td>Audio recordings and transcribed text</td><td>Attaching to notes</td></tr>
-  <tr><td>App settings (theme, font, language), ink count, trial, subscription and Harukan perk status</td><td>Layout and unlocking features</td></tr>
+  <tr><td>App settings (theme, font, language), subscription, Harukan perk and sync trial status</td><td>Layout and unlocking features</td></tr>
 </table>
 <p>Deleting the app deletes this information from your device. Data leaves the device only when you export or share it yourself, or turn on sync (4-3) or an automatic backup folder (5), and only to the destination you choose.</p>
 
@@ -230,14 +230,14 @@ Transcribing recorded files and telling speakers apart is done on the device. Th
 from the internet (Hugging Face and GitHub) on first use; none of your content is transmitted in that process.</p>
 
 <h2>4. Third-party services</h2>
-<h3>4-1. Google AdMob (rewarded ads)</h3>
-<p>Ads in Memokan appear <strong>only when you tap "Watch an ad to get ink."</strong> To serve ads, Google may process device and app
+<h3>4-1. Google AdMob (ads)</h3>
+<p>In the Android and iPhone apps, <strong>one card-style ad (native ad) labeled "Ad"</strong> appears in each of the Home, Shelves, To-dos, and note lists. When you leave a note after editing it, the same kind of ad is shown on a "Saving…" screen for about 5 seconds (you can close it right away with Back). No ads are shown if you subscribe or have a Harukan perk, and the Windows PC version has no ads. In the European Economic Area, the UK, and Switzerland, Google's consent screen appears first, and personalized or non-personalized ads are shown based on your choice. To serve ads, Google may process device and app
 information, approximate location (based on IP address), ad interaction records, and diagnostics. On Android, the advertising ID may be used.
 On iPhone, the app does not request tracking permission and does not track you using the advertising identifier (IDFA).
 This processing is performed by Google's ads SDK; the developer does not receive or store that information.
 Details: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information</a></p>
 <h3>4-2. Payments (Apple App Store · Google Play)</h3>
-<p>Subscriptions (monthly, yearly) and the lifetime purchase are processed by Apple or Google. The developer does not receive payment details
+<p>Subscriptions (monthly, yearly) are processed by Apple or Google (lifetime passes bought earlier remain valid). The developer does not receive payment details
 such as card numbers. The app checks purchase status with the store, and on Android also runs the purchase check described in section 1.</p>
 
 <h3>4-3. Google Drive sync (only if you turn it on)</h3>
@@ -250,7 +250,7 @@ such as card numbers. The app checks purchase status with the store, and on Andr
   <tr><td>What is uploaded</td><td>Notes, notebooks, shelves, to-dos, photos, scanned documents, recordings, and your templates, stored in the "Memokan" folder in your Google Drive.</td></tr>
   <tr><td>Encryption</td><td>Before upload, everything is locked on your device with the <strong>sync password</strong> you choose (AES-256-GCM, with the key derived from your password using PBKDF2-SHA256).
       Neither Google nor Dalseongsoft knows this password or can read the locked content. If you forget the password, you need to delete the Drive copy and start over.</td></tr>
-  <tr><td>What is not uploaded</td><td>Device settings (theme, font, language), ink and subscription status, earlier versions of notes, and text recognized in photos</td></tr>
+  <tr><td>What is not uploaded</td><td>Device settings (theme, font, language), subscription status, earlier versions of notes, and text recognized in photos</td></tr>
   <tr><td>Deleting</td><td>Use Settings › Sync › "Delete Drive copy" in the app, or delete the Memokan folder in Google Drive.
       "Disconnect" stops sync on that device only, and your notes stay. To remove Memokan's Drive access entirely, remove Memokan under Google Account › Security › Third-party apps &amp; services.</td></tr>
 </table>
