@@ -43,14 +43,17 @@
 
 <h1 id="ko">메모칸 개인정보처리방침</h1>
 <p class="muted">
-  최종 수정일: 2026년 11월 28일 · 시행일: 2026년 11월 28일<br>
-  앱 이름: 메모칸 (Memokan) · 번들 ID / 패키지명: <code>com.dalseongsoft.mynote</code> · 개발자: 달성소프트
+  최종 수정일: 2026년 12월 6일 · 시행일: 2026년 12월 6일<br>
+  앱 이름: 메모칸 (Memokan) · 번들 ID / 패키지명: <code>com.dalseongsoft.mynote</code> · 개발자: 달성소프트<br>
+  적용 대상: 메모칸 안드로이드·아이폰 앱과 Windows PC 판
 </p>
 
 <div class="box">
   <strong>요약</strong><br>
   메모칸은 <strong>이용자의 메모·할 일·일정·사진·녹음을 수집하지 않습니다.</strong> 모든 기록은 이용자의
-  기기 안에만 저장되며, 개발자는 그 내용을 볼 수 없습니다. 메모칸에는 회원가입도 로그인도 없습니다.
+  기기 안에 저장되며, 개발자는 그 내용을 볼 수 없습니다. 메모칸에는 회원가입이 없습니다.
+  이용자가 <strong>동기화</strong>를 켜면 기록이 <strong>이용자 본인의 구글 드라이브</strong>에 이용자가 정한 암호로 잠겨 저장되며(4-3),
+  이때도 달성소프트 서버를 거치지 않습니다.
   <strong>하루칸 혜택 확인과 구매 확인을 위해서만</strong> 달성소프트가 운영하는 서버와 통신하며, 이때 보내고 남는 것은
   1번에 적었습니다(기록 내용은 보내지 않습니다). 이용자가 직접 고른 보상형 광고는 구글(AdMob)이 제공하고,
   구독·구매 결제는 Apple App Store 또는 Google Play 가 처리합니다.
@@ -76,7 +79,7 @@
 혜택 확인에 필요한 동안 보관하며, 지우기를 원하면 혜택 코드를 적어 아래 문의 메일로 보내 주세요.
 서버와 주고받는 내용은 암호화된 연결(HTTPS)로 전송됩니다.</p>
 
-<h2>2. 기기 안에만 저장되는 정보</h2>
+<h2>2. 기기 안에 저장되는 정보</h2>
 <table>
   <tr><th>저장되는 것</th><th>쓰이는 곳</th></tr>
   <tr><td>메모·메모장·책장, 할 일, 알람, 마인드맵</td><td>화면 표시, 검색, 기기 내 알림</td></tr>
@@ -84,7 +87,7 @@
   <tr><td>녹음 파일과 받아쓴 글</td><td>메모에 첨부</td></tr>
   <tr><td>앱 설정(테마, 글꼴, 언어 등), 잉크 개수, 체험·구독·하루칸 혜택 상태</td><td>화면 구성, 기능 열기</td></tr>
 </table>
-<p>앱을 삭제하면 위 정보는 기기에서 함께 삭제됩니다. 이용자가 직접 내보내기·공유를 실행한 경우에만 이용자가 고른 곳으로 나갑니다.</p>
+<p>앱을 삭제하면 위 정보는 기기에서 함께 삭제됩니다. 이용자가 직접 내보내기·공유를 실행했거나 동기화(4-3)·자동 백업 폴더(5)를 켠 경우에만 이용자가 고른 곳으로 나갑니다.</p>
 
 <h2>3. 기기 권한</h2>
 <table>
@@ -115,32 +118,65 @@
 <p>구독(1개월·1년)과 평생 이용권 결제는 Apple 또는 Google 이 처리합니다. 개발자는 카드 번호 등 결제 정보를 받지 않습니다.
 앱은 구매 여부를 스토어에서 확인하고, 안드로이드에서는 1번의 구매 확인을 한 번 더 거칩니다.</p>
 
-<h2>5. 아동의 개인정보</h2>
+<h3>4-3. 구글 드라이브 동기화 (이용자가 켰을 때만)</h3>
+<p>동기화는 같은 구글 계정으로 연결한 폰·태블릿·PC 에서 같은 메모를 보기 위한 선택 기능입니다. 켜지 않으면 아래 통신은 일어나지 않습니다.</p>
+<table>
+  <tr><th>항목</th><th>내용</th></tr>
+  <tr><td>로그인</td><td>이용자가 「구글 계정 연결」을 누르면 구글 로그인 화면에서 구글이 직접 로그인을 처리합니다. 메모칸은 구글 비밀번호를 보지 않습니다.
+      연결한 계정의 이메일 주소와 계정 번호, 드라이브 접근 권한(토큰)은 <strong>그 기기 안에만</strong> 저장해 어느 계정에 연결됐는지 보여 주고 동기화하는 데 씁니다.</td></tr>
+  <tr><td>요청하는 권한</td><td><code>drive.file</code>: 메모칸이 만든 파일만 보고 고칠 수 있는 권한입니다. 드라이브의 다른 파일은 보지 않습니다.</td></tr>
+  <tr><td>올라가는 것</td><td>메모·메모장·책장, 할 일, 사진·스캔한 문서·녹음, 내 서식. 이용자의 구글 드라이브 「Memokan」 폴더에 저장됩니다.</td></tr>
+  <tr><td>잠금(암호화)</td><td>올리기 전에 기기 안에서 이용자가 정한 <strong>동기화 암호</strong>로 잠급니다(AES-256-GCM, 암호에서 PBKDF2-SHA256 으로 열쇠를 만듦).
+      구글과 달성소프트는 이 암호를 모르며 잠긴 내용을 읽을 수 없습니다. 암호를 잊으면 드라이브 사본을 지우고 새로 시작해야 합니다.</td></tr>
+  <tr><td>올라가지 않는 것</td><td>기기 설정(테마·글꼴·언어), 잉크·구독 상태, 메모의 이전 판, 사진 속 글자 인식 결과</td></tr>
+  <tr><td>지우기</td><td>앱의 설정 › 동기화 › 「드라이브의 사본 지우기」, 또는 구글 드라이브에서 Memokan 폴더를 지우면 됩니다.
+      「연결 끊기」는 그 기기에서만 동기화를 멈추며 메모는 그대로 남습니다. 메모칸의 드라이브 접근 자체를 거두려면 구글 계정 › 보안 › 타사 앱 및 서비스에서 메모칸을 지우세요.</td></tr>
+</table>
+<p>드라이브에 저장된 사본은 구글 드라이브 서비스로 보관되며 구글의 개인정보처리방침을 따릅니다.
+안드로이드 앱에서 동기화는 처음 연결한 날부터 7일 동안 무료로 쓸 수 있고, 그 뒤에는 구독이 필요합니다(PC 판은 무료). 구독이 끝나도 기기와 드라이브의 기록은 지워지지 않습니다.</p>
+
+<h2>5. Windows PC 판</h2>
+<p>PC 판도 위 내용과 같으며, 다음이 더해지거나 다릅니다.</p>
+<ul>
+  <li>기록은 그 PC 의 사용자 폴더(<code>%APPDATA%\Dalseongsoft\Memokan</code>)에 저장되고, 프로그램을 제거해도 남습니다.</li>
+  <li>광고와 결제가 없습니다. 하루칸 혜택 확인·구매 확인 통신도 하지 않습니다.</li>
+  <li>알람은 Windows 알림으로 그 PC 에서만 울립니다. PDF 저장·인쇄는 PC 에 있는 Microsoft Edge 를 화면 없이 써서 PC 안에서 만듭니다.</li>
+  <li>「자동 백업 폴더」를 켜면 이용자가 고른 폴더에 백업 파일을 만듭니다. 그 폴더가 OneDrive 처럼 클라우드와 맞춰지는 곳이면 그 서비스의 방침을 따릅니다.</li>
+  <li>잠근 메모를 열 때 Windows Hello(PIN·지문·얼굴)를 쓰며, 확인은 Windows 가 하고 메모칸은 성공 여부만 받습니다.</li>
+  <li>이용자가 붙여넣은 클립보드 사진, 끌어다 놓은 파일, 가져오기로 고른 파일만 읽습니다.</li>
+  <li>구글 드라이브 동기화의 로그인은 PC 의 기본 브라우저에서 구글 화면으로 하고, 접근 권한(토큰)은 그 PC 의 메모칸 설정에만 저장합니다.</li>
+  <li>Microsoft Store 에서 받은 경우, 설치와 업데이트는 Microsoft Store 가 처리합니다.</li>
+</ul>
+
+<h2>6. 아동의 개인정보</h2>
 <p>메모칸은 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
 
-<h2>6. 이용자의 권리</h2>
+<h2>7. 이용자의 권리</h2>
 <p>개발자가 보관하는 것은 1번의 하루칸 혜택 기기 번호와 확인 기록뿐입니다. 열람이나 삭제를 원하면 혜택 코드를 적어 문의 메일로 보내 주세요.
-기기 안의 기록은 앱 안에서 지우거나 앱을 삭제해 지울 수 있습니다.
+기기 안의 기록은 앱 안에서 지우거나 앱을 삭제해 지울 수 있습니다. 구글 드라이브의 동기화 사본은 4-3 의 방법으로 이용자가 직접 지울 수 있습니다.
 구글이 처리하는 광고 관련 정보는 기기의 광고 설정과 구글 계정 설정에서 관리할 수 있습니다.</p>
 
-<h2>7. 방침의 변경</h2>
+<h2>8. 방침의 변경</h2>
 <p>이 방침이 바뀌면 이 페이지에 고쳐 올리고 최종 수정일을 바꿉니다.</p>
 
-<h2>8. 문의</h2>
+<h2>9. 문의</h2>
 <p><strong>달성소프트</strong> · <a href="mailto:dalseongsoft@gmail.com">dalseongsoft@gmail.com</a></p>
 
 <hr>
 
 <h1 id="en">Memokan Privacy Policy</h1>
 <p class="muted">
-  Last updated: November 28, 2026 · Effective: November 28, 2026<br>
-  App: Memokan (메모칸) · Bundle ID / package: <code>com.dalseongsoft.mynote</code> · Developer: Dalseongsoft
+  Last updated: December 6, 2026 · Effective: December 6, 2026<br>
+  App: Memokan (메모칸) · Bundle ID / package: <code>com.dalseongsoft.mynote</code> · Developer: Dalseongsoft<br>
+  Applies to: the Memokan Android and iPhone apps and the Windows PC version
 </p>
 
 <div class="box">
   <strong>Summary</strong><br>
   Memokan <strong>does not collect your notes, to-dos, events, photos, or recordings.</strong> Everything you create
-  is stored only on your device, and the developer cannot see it. There is no sign-up and no login.
+  is stored on your device, and the developer cannot see it. There is no Memokan account to sign up for.
+  If you turn on <strong>sync</strong>, your content is stored in <strong>your own Google Drive</strong>, locked with a password you choose (section 4-3);
+  it still does not pass through any Dalseongsoft server.
   The app talks to a server run by Dalseongsoft <strong>only to verify Harukan perks and purchases</strong>; what is sent and kept is listed in section 1
   (your content is never sent). Rewarded ads that you choose to watch are provided by Google (AdMob), and subscriptions and purchases are processed by the
   Apple App Store or Google Play.
@@ -165,7 +201,7 @@ This information is used only to verify perks and purchases. It is not used for 
 It is kept for as long as it is needed to verify the perk; to have it deleted, email us with your perk code.
 Data exchanged with the server is sent over an encrypted connection (HTTPS).</p>
 
-<h2>2. Information stored only on your device</h2>
+<h2>2. Information stored on your device</h2>
 <table>
   <tr><th>What is stored</th><th>Used for</th></tr>
   <tr><td>Notes, notebooks, shelves, to-dos, alarms, mind maps</td><td>Display, search, on-device notifications</td></tr>
@@ -173,7 +209,7 @@ Data exchanged with the server is sent over an encrypted connection (HTTPS).</p>
   <tr><td>Audio recordings and transcribed text</td><td>Attaching to notes</td></tr>
   <tr><td>App settings (theme, font, language), ink count, trial, subscription and Harukan perk status</td><td>Layout and unlocking features</td></tr>
 </table>
-<p>Deleting the app deletes this information from your device. Data leaves the device only when you export or share it yourself, to the destination you choose.</p>
+<p>Deleting the app deletes this information from your device. Data leaves the device only when you export or share it yourself, or turn on sync (4-3) or an automatic backup folder (5), and only to the destination you choose.</p>
 
 <h2>3. Device permissions</h2>
 <table>
@@ -204,17 +240,47 @@ Details: <a href="https://policies.google.com/technologies/partner-sites">How Go
 <p>Subscriptions (monthly, yearly) and the lifetime purchase are processed by Apple or Google. The developer does not receive payment details
 such as card numbers. The app checks purchase status with the store, and on Android also runs the purchase check described in section 1.</p>
 
-<h2>5. Children's privacy</h2>
+<h3>4-3. Google Drive sync (only if you turn it on)</h3>
+<p>Sync is an optional feature that lets you see the same notes on phones, tablets, and PCs connected to the same Google account. If you don't turn it on, none of the following takes place.</p>
+<table>
+  <tr><th>Item</th><th>Details</th></tr>
+  <tr><td>Sign-in</td><td>When you tap "Connect Google account," Google handles the sign-in on its own sign-in page. Memokan never sees your Google password.
+      The connected account's email address and account ID, and the Drive access token, are stored <strong>only on that device</strong> to show which account is connected and to sync.</td></tr>
+  <tr><td>Permission requested</td><td><code>drive.file</code>: access only to files that Memokan itself created. Memokan does not see any other files in your Drive.</td></tr>
+  <tr><td>What is uploaded</td><td>Notes, notebooks, shelves, to-dos, photos, scanned documents, recordings, and your templates, stored in the "Memokan" folder in your Google Drive.</td></tr>
+  <tr><td>Encryption</td><td>Before upload, everything is locked on your device with the <strong>sync password</strong> you choose (AES-256-GCM, with the key derived from your password using PBKDF2-SHA256).
+      Neither Google nor Dalseongsoft knows this password or can read the locked content. If you forget the password, you need to delete the Drive copy and start over.</td></tr>
+  <tr><td>What is not uploaded</td><td>Device settings (theme, font, language), ink and subscription status, earlier versions of notes, and text recognized in photos</td></tr>
+  <tr><td>Deleting</td><td>Use Settings › Sync › "Delete Drive copy" in the app, or delete the Memokan folder in Google Drive.
+      "Disconnect" stops sync on that device only, and your notes stay. To remove Memokan's Drive access entirely, remove Memokan under Google Account › Security › Third-party apps &amp; services.</td></tr>
+</table>
+<p>The copy in your Drive is kept by the Google Drive service under Google's privacy policy.
+In the Android app, sync is free for 7 days from the day you first connect; after that, a subscription is required (the PC version is free). When a subscription ends, nothing is deleted from your device or your Drive.</p>
+
+<h2>5. Windows PC version</h2>
+<p>Everything above also applies to the PC version, with these additions and differences:</p>
+<ul>
+  <li>Your content is stored in your user folder on that PC (<code>%APPDATA%\Dalseongsoft\Memokan</code>) and stays there even if you uninstall the program.</li>
+  <li>There are no ads or payments, and no Harukan perk or purchase checks.</li>
+  <li>Alarms are shown as Windows notifications on that PC only. PDFs and printouts are created on the PC using the Microsoft Edge already installed on it, without opening a window.</li>
+  <li>If you turn on "Automatic backup folder," backup files are created in the folder you choose. If that folder syncs with a cloud service such as OneDrive, that service's policy applies.</li>
+  <li>Opening a locked note uses Windows Hello (PIN, fingerprint, or face). Windows performs the check; Memokan only receives whether it succeeded.</li>
+  <li>Memokan reads only images you paste from the clipboard, files you drag in, and files you choose to import.</li>
+  <li>For Google Drive sync, you sign in on Google's page in your PC's default browser, and the access token is stored only in Memokan's settings on that PC.</li>
+  <li>If you got Memokan from the Microsoft Store, installation and updates are handled by the Microsoft Store.</li>
+</ul>
+
+<h2>6. Children's privacy</h2>
 <p>Memokan is not directed at children and does not knowingly collect personal data from children.</p>
 
-<h2>6. Your rights</h2>
+<h2>7. Your rights</h2>
 <p>The only data the developer keeps is the Harukan perk device IDs and check records in section 1. To access or delete them, email us with your perk code. You can delete on-device
-records inside the app or by deleting the app. Ad-related information processed by Google can be managed in your device's ad settings and your Google account.</p>
+records inside the app or by deleting the app. You can delete the sync copy in your Google Drive yourself as described in 4-3. Ad-related information processed by Google can be managed in your device's ad settings and your Google account.</p>
 
-<h2>7. Changes to this policy</h2>
+<h2>8. Changes to this policy</h2>
 <p>If this policy changes, the updated version will be posted on this page with a new "last updated" date.</p>
 
-<h2>8. Contact</h2>
+<h2>9. Contact</h2>
 <p><strong>Dalseongsoft</strong> · <a href="mailto:dalseongsoft@gmail.com">dalseongsoft@gmail.com</a></p>
 
 </body>
