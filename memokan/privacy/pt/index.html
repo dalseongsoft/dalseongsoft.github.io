@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade do Memokan</title>
+<link rel="canonical" href="https://dalseongsoft.github.io/memokan/privacy/pt/">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    max-width: 720px; margin: 0 auto; padding: 28px 20px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Roboto, sans-serif;
+    line-height: 1.75; color: #23201c; background: #fdfbf8;
+    word-break: keep-all; overflow-wrap: anywhere;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e3dc; background: #17150f; }
+    .box { background: #221f18 !important; border-color: #3a352b !important; }
+    th { background: #221f18 !important; }
+    td, th { border-color: #3a352b !important; }
+    a { color: #e0a071 !important; }
+    hr { border-color: #3a352b !important; }
+    .muted { color: #9b9184 !important; }
+  }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; letter-spacing: -.02em; }
+  h2 { font-size: 1.15rem; margin: 34px 0 10px; padding-top: 10px; border-top: 1px solid #e7e0d6; }
+  h3 { font-size: 1rem; margin: 20px 0 6px; }
+  .muted { color: #7c7465; font-size: .9rem; }
+  .box { background: #f4efe7; border: 1px solid #e7e0d6; border-radius: 12px; padding: 14px 16px; margin: 16px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: .93rem; }
+  th, td { border: 1px solid #e7e0d6; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f4efe7; font-weight: 700; }
+  ul { padding-left: 20px; }
+  li { margin: 5px 0; }
+  a { color: #b4652f; }
+  code { background: rgba(128,128,128,.15); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+  hr { border: 0; border-top: 1px solid #e7e0d6; margin: 48px 0 32px; }
+  .lang { font-size: .9rem; margin-bottom: 22px; }
+</style>
+</head>
+<body>
+<div class="lang"><a href="../#ko" hreflang="ko" lang="ko">한국어</a> · <a href="../#en" hreflang="en" lang="en">English</a> · <a href="../ja/" hreflang="ja" lang="ja">日本語</a> · <a href="../zh/" hreflang="zh" lang="zh">简体中文</a> · <a href="../es/" hreflang="es" lang="es">Español</a> · <strong>Português</strong> · <a href="../fr/" hreflang="fr" lang="fr">Français</a> · <a href="../de/" hreflang="de" lang="de">Deutsch</a> · <a href="../nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../pl/" hreflang="pl" lang="pl">Polski</a> · <a href="../ro/" hreflang="ro" lang="ro">Română</a> · <a href="../tr/" hreflang="tr" lang="tr">Türkçe</a> · <a href="../th/" hreflang="th" lang="th">ไทย</a> · <a href="../ar/" hreflang="ar" lang="ar">العربية</a></div>
+
+<h1 id="pt">Política de Privacidade do Memokan</h1>
+<p class="muted">
+  Última atualização: 9 de dezembro de 2026 · Em vigor desde: 9 de dezembro de 2026<br>
+  Aplicativo: Memokan (메모칸) · Bundle ID / nome do pacote: <code>com.dalseongsoft.mynote</code> · Desenvolvedor: Dalseongsoft<br>
+  Aplica-se a: apps do Memokan para Android e iPhone e versão para PC com Windows
+</p>
+
+<div class="box">
+  <strong>Resumo</strong><br>
+  O Memokan <strong>não coleta suas notas, tarefas, eventos, fotos nem gravações.</strong> Tudo o que você cria
+  fica armazenado no seu dispositivo, e o desenvolvedor não consegue ver esse conteúdo. Não existe cadastro nem conta no Memokan.
+  Se você ativar a <strong>sincronização</strong>, seu conteúdo será armazenado <strong>no seu próprio Google Drive</strong>, protegido por uma senha escolhida por você (seção 4-3);
+  mesmo assim, ele não passa por nenhum servidor da Dalseongsoft.
+  O app se comunica com um servidor operado pela Dalseongsoft <strong>apenas para verificar benefícios Harukan e compras e para receber as opiniões que você decidir enviar</strong>; o que é enviado e o que fica guardado estão descritos na seção 1
+  (seu conteúdo nunca é enviado). Os anúncios intercalados nas listas e exibidos na tela de salvamento dos apps para Android e iPhone são fornecidos pelo Google (AdMob) e não aparecem se você for assinante ou tiver um benefício Harukan; assinaturas e compras são processadas pela
+  Apple App Store ou pelo Google Play.
+  O app para Android se comunica com o servidor de atualizações da Shorebird para receber pequenas correções; seu conteúdo e seu nome não são enviados (seção 4-4).
+</div>
+
+<h2>1. Dados coletados pelo desenvolvedor</h2>
+<p>O Memokan não coleta informações que identifiquem você, como nome, dados de contato ou e-mail. A única exceção é o endereço de e-mail que você mesmo informa ao enviar uma opinião, para que possamos responder, conforme mostrado na tabela abaixo (o nome que você informa para o app chamar você fica salvo apenas no seu dispositivo, como descrito na seção 2).
+O desenvolvedor nunca recebe suas notas, tarefas, lembretes, eventos, fotos, gravações ou configurações. O app não contém nenhuma ferramenta de análise.</p>
+<p>No entanto, três recursos se comunicam com um servidor operado pela Dalseongsoft (hospedado no Supabase).</p>
+<table>
+  <tr><th>Recurso</th><th>O que é enviado ao servidor</th><th>O que fica guardado no servidor</th></tr>
+  <tr><td>Verificação do benefício Harukan<br>(quando você insere um código de benefício que libera o Memokan para usuários do Harukan e, depois disso, sempre que abre o app)</td>
+      <td>O código do benefício e um ID de dispositivo aleatório que o app cria no primeiro uso (não é um ID de hardware nem o ID de publicidade)</td>
+      <td>Os IDs de dispositivo vinculados ao código (até 2 por código), quando o código foi usado pela primeira vez e quando foi verificado, com o resultado</td></tr>
+  <tr><td>Verificação de compra<br>(no Android, quando você compra uma assinatura ou um acesso vitalício do Memokan, para impedir pagamentos falsos)</td>
+      <td>O nome do produto e o token de compra do Google Play</td>
+      <td>Nada. O servidor pergunta ao Google Play se a compra é válida e apenas devolve a resposta ao app.</td></tr>
+  <tr><td>Enviar opinião<br>(somente quando você mesmo escreve uma opinião em Configurações › Sobre › Enviar opinião e toca em “Enviar opinião”)</td>
+      <td>O tipo de opinião, sua mensagem, um endereço de e-mail para resposta (somente se você informar), a versão do app, o idioma do app e o tipo de sistema operacional (por exemplo, android)</td>
+      <td>O que você enviou e quando. Suas notas, tarefas, fotos e outros conteúdos, os IDs de dispositivo e o nome pelo qual o app chama você não são enviados.</td></tr>
+</table>
+<p>Se você instalar o Memokan por meio de “Obter o Memokan” no app Harukan, o código do benefício será lido das informações de instalação do Google Play e inserido automaticamente na primeira vez que você abrir o app.
+Se você não usar um código de benefício, nenhuma verificação de benefício será feita.
+As informações de benefício e de compra são usadas apenas para essas verificações, e as opiniões, apenas para responder a você e melhorar o app. Nada disso é usado para anúncios ou para qualquer outra finalidade, e nada é repassado a outras empresas.
+As informações de benefício são mantidas enquanto forem necessárias para verificar o benefício, e as opiniões, enquanto forem necessárias para responder e tomar as devidas providências. Para pedir a exclusão, envie um e-mail informando seu código de benefício ou a data em que enviou a opinião.
+Os dados trocados com o servidor são enviados por uma conexão criptografada (HTTPS).</p>
+
+<h2>2. Informações armazenadas no seu dispositivo</h2>
+<table>
+  <tr><th>O que é armazenado</th><th>Para que é usado</th></tr>
+  <tr><td>Notas, cadernos, estantes, tarefas, lembretes, mapas mentais</td><td>Exibição, busca, notificações no dispositivo</td></tr>
+  <tr><td>Fotos que você escolhe ou tira, documentos escaneados, fotos escolhidas como capa de caderno</td><td>Anexar a notas, capas de cadernos</td></tr>
+  <tr><td>Gravações de áudio e texto transcrito</td><td>Anexar a notas</td></tr>
+  <tr><td>Configurações do app (tema, fonte, idioma), status da assinatura, do benefício Harukan e do teste da sincronização</td><td>Layout e liberação de recursos</td></tr>
+  <tr><td>O nome pelo qual o app chama você (somente se você informar)</td><td>Saudação na tela Início e dica nas notas vazias</td></tr>
+</table>
+<p>O app pede esse nome uma única vez, na primeira vez que você o abre; você pode pular essa etapa e usar todos os recursos normalmente. O nome fica salvo apenas no seu dispositivo, nunca é enviado ao desenvolvedor e não é incluído na sincronização (4-3). Você pode alterá-lo ou apagá-lo a qualquer momento em Configurações › Nome.</p>
+<p>Ao excluir o app, essas informações são apagadas do seu dispositivo. Os dados só saem do dispositivo quando você mesmo os exporta ou compartilha, ou quando ativa a sincronização (4-3) ou uma pasta de backup automático (5), e somente para o destino que você escolher.
+No entanto, se o backup do dispositivo Android (backup da Conta do Google) estiver ativado, o Android pode incluir os dados do Memokan armazenados no dispositivo no backup da sua própria Conta do Google, assim como faz com outros apps. Esse backup é gerenciado pelo Google, e o desenvolvedor não tem acesso a ele.</p>
+
+<h2>3. Permissões do dispositivo</h2>
+<table>
+  <tr><th>Permissão</th><th>Quando é usada</th></tr>
+  <tr><td>Câmera</td><td>Para tirar uma foto para uma nota ou escanear um documento</td></tr>
+  <tr><td>Fotos</td><td>Para adicionar a uma nota as fotos que você selecionar</td></tr>
+  <tr><td>Microfone</td><td>Para anexar uma gravação ou ditar</td></tr>
+  <tr><td>Reconhecimento de fala</td><td>Para transformar fala em texto</td></tr>
+  <tr><td>Calendário</td><td>Para mostrar os eventos do calendário do seu dispositivo no calendário do Memokan e adicionar tarefas ou notas como eventos</td></tr>
+  <tr><td>Notificações</td><td>Para avisos de lembretes e de tarefas</td></tr>
+</table>
+<p>Cada permissão é solicitada na primeira vez que você usa o recurso. Se você recusar, o restante do app continua funcionando. O conteúdo lido por meio dessas permissões não é enviado para fora do dispositivo.</p>
+
+<h3>Sobre o reconhecimento de fala</h3>
+<p>O ditado usa o reconhecimento de fala do seu dispositivo (o reconhecimento de fala da Apple no iPhone e o serviço de fala do dispositivo no Android).
+Dependendo do seu dispositivo e das configurações de idioma, o áudio pode ser enviado à Apple ou ao Google para processamento, de acordo com as políticas de cada empresa.
+A transcrição de arquivos gravados e a identificação de quem está falando são feitas no dispositivo. Os arquivos de modelo necessários para isso são baixados
+da internet (Hugging Face e GitHub) no primeiro uso; nenhum conteúdo seu é transmitido nesse processo.</p>
+
+<h2>4. Serviços de terceiros</h2>
+<h3>4-1. Google AdMob (anúncios)</h3>
+<p>Nos apps para Android e iPhone, <strong>um anúncio em formato de cartão (anúncio nativo) identificado como “Anúncio”</strong> aparece em cada uma das telas Início, Estantes e Tarefas e nas listas de notas. Quando você sai de uma nota depois de editá-la, o mesmo tipo de anúncio aparece em uma tela “Salvando…” por cerca de 5 segundos (você pode fechá-la na hora com Voltar). Nenhum anúncio é exibido se você for assinante ou tiver um benefício Harukan, e a versão para PC com Windows não tem anúncios. No Espaço Econômico Europeu, no Reino Unido e na Suíça, a tela de consentimento do Google aparece primeiro, e anúncios personalizados ou não personalizados são exibidos de acordo com a sua escolha. Para exibir anúncios, o Google pode tratar informações do dispositivo e do app,
+localização aproximada (com base no endereço IP), registros de interação com anúncios e dados de diagnóstico. No Android, o ID de publicidade pode ser usado.
+No iPhone, o app não solicita permissão de rastreamento e não rastreia você usando o identificador de publicidade (IDFA).
+Esse tratamento é realizado pelo SDK de anúncios do Google; o desenvolvedor não recebe nem armazena essas informações.
+Detalhes: <a href="https://policies.google.com/technologies/partner-sites">Como o Google usa as informações</a></p>
+<h3>4-2. Pagamentos (Apple App Store · Google Play)</h3>
+<p>As assinaturas (mensal e anual) são processadas pela Apple ou pelo Google (acessos vitalícios comprados anteriormente continuam válidos). O desenvolvedor não recebe dados de pagamento,
+como números de cartão. O app verifica o status da compra com a loja e, no Android, também faz a verificação de compra descrita na seção 1.</p>
+
+<h3>4-3. Sincronização com o Google Drive (somente se você ativar)</h3>
+<p>A sincronização é um recurso opcional que permite ver as mesmas notas em celulares, tablets e PCs conectados à mesma Conta do Google. Se você não a ativar, nada do que está descrito abaixo acontece.</p>
+<table>
+  <tr><th>Item</th><th>Detalhes</th></tr>
+  <tr><td>Login</td><td>Quando você toca em “Conectar Conta do Google”, o próprio Google cuida do login na página de login dele. O Memokan nunca vê sua senha do Google.
+      O endereço de e-mail e o ID da conta conectada, assim como o token de acesso ao Drive, ficam armazenados <strong>apenas nesse dispositivo</strong>, para mostrar qual conta está conectada e para sincronizar.</td></tr>
+  <tr><td>Permissão solicitada</td><td><code>drive.file</code>: acesso apenas aos arquivos criados pelo próprio Memokan. O Memokan não vê nenhum outro arquivo do seu Drive.</td></tr>
+  <tr><td>O que é enviado</td><td>Notas, cadernos, estantes, tarefas, fotos, documentos escaneados, gravações, fotos de capa de cadernos e seus modelos, armazenados na pasta “Memokan” do seu Google Drive.</td></tr>
+  <tr><td>Criptografia</td><td>Antes do envio, tudo é protegido no seu dispositivo com a <strong>senha de sincronização</strong> que você escolher (AES-256-GCM, com a chave derivada da sua senha por PBKDF2-SHA256).
+      Nem o Google nem a Dalseongsoft conhecem essa senha ou conseguem ler o conteúdo protegido. Se você esquecer a senha, será necessário excluir a cópia no Drive e começar de novo.</td></tr>
+  <tr><td>O que não é enviado</td><td>Configurações do dispositivo (tema, fonte, idioma), status da assinatura, versões anteriores das notas e texto reconhecido em fotos</td></tr>
+  <tr><td>Exclusão</td><td>Use Configurações › Sincronização › “Excluir cópia no Drive” no app ou exclua a pasta Memokan no Google Drive.
+      “Desconectar” interrompe a sincronização apenas nesse dispositivo, e suas notas continuam lá. Para remover totalmente o acesso do Memokan ao Drive, remova o Memokan em Conta do Google › Segurança › Apps e serviços de terceiros.</td></tr>
+</table>
+<p>A cópia no seu Drive é mantida pelo serviço Google Drive, de acordo com a Política de Privacidade do Google.
+No app para Android, a sincronização é gratuita por 7 dias a partir do dia da primeira conexão; depois disso, é necessária uma assinatura (a versão para PC é gratuita). Quando uma assinatura termina, nada é apagado do seu dispositivo nem do seu Drive.</p>
+
+<h3>4-4. Atualizações silenciosas (Shorebird, app para Android)</h3>
+<p>Para receber pequenas correções sem esperar uma atualização da loja, o app para Android usa o servidor de atualizações da Shorebird (Shorebird, Inc., EUA).
+Quando o app é iniciado, ele verifica se há uma correção disponível; se houver, ela é baixada em segundo plano e aplicada na próxima vez que você abrir o app.
+Nesse processo, o app envia o ID do app, a versão do app e o número da correção em uso, o nome do pacote, o tipo de dispositivo (Android e tipo de CPU) e um ID de instalação aleatório que o app cria na primeira execução;
+quando uma correção é baixada ou aplicada (ou falha), também envia o resultado e o horário.
+Seu nome, suas notas ou outros conteúdos, IDs de hardware, o ID de publicidade e sua localização não são enviados. Essas informações são usadas apenas para entregar correções e contar instalações.
+Detalhes: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">O que a Shorebird coleta</a></p>
+
+<h2>5. Versão para PC com Windows</h2>
+<p>Tudo o que foi descrito acima também se aplica à versão para PC, com os seguintes acréscimos e diferenças:</p>
+<ul>
+  <li>Seu conteúdo é armazenado na sua pasta de usuário nesse PC (<code>%APPDATA%\Dalseongsoft\Memokan</code>) e permanece lá mesmo se você desinstalar o programa.</li>
+  <li>Não há anúncios nem pagamentos, nem verificações de benefício Harukan ou de compra.</li>
+  <li>Os lembretes são exibidos como notificações do Windows somente nesse PC. PDFs e impressões são gerados no próprio PC usando o Microsoft Edge já instalado nele, sem abrir nenhuma janela.</li>
+  <li>Se você ativar “Backup automático”, os arquivos de backup serão criados na pasta que você escolher. Se essa pasta for sincronizada com um serviço de nuvem como o OneDrive, valerá a política desse serviço.</li>
+  <li>Para abrir uma nota bloqueada, é usado o Windows Hello (PIN, impressão digital ou rosto). A verificação é feita pelo Windows; o Memokan recebe apenas a informação de que ela foi bem-sucedida ou não.</li>
+  <li>O Memokan lê apenas as imagens que você cola da área de transferência, os arquivos que você arrasta para o app e os arquivos que você escolhe importar.</li>
+  <li>Na sincronização com o Google Drive, o login é feito na página do Google no navegador padrão do seu PC, e o token de acesso fica armazenado apenas nas configurações do Memokan nesse PC.</li>
+  <li>Se você obteve o Memokan na Microsoft Store, a instalação e as atualizações são feitas pela Microsoft Store.</li>
+</ul>
+
+<h2>6. Privacidade de crianças</h2>
+<p>O Memokan não é direcionado a crianças e não coleta intencionalmente dados pessoais de crianças.</p>
+
+<h2>7. Seus direitos</h2>
+<p>Os únicos dados mantidos pelo desenvolvedor são os IDs de dispositivo e os registros de verificação do benefício Harukan descritos na seção 1 e as opiniões que você envia. Para acessar ou excluir esses dados, envie um e-mail informando seu código de benefício ou a data em que enviou a opinião. Você pode excluir os registros
+armazenados no dispositivo dentro do app ou excluindo o app. Você mesmo pode excluir a cópia sincronizada no seu Google Drive, como descrito em 4-3. As informações relacionadas a anúncios tratadas pelo Google podem ser gerenciadas nas configurações de anúncios do seu dispositivo e na sua Conta do Google.</p>
+
+<h2>8. Alterações nesta política</h2>
+<p>Se esta política mudar, a versão atualizada será publicada nesta página com uma nova data de “última atualização”.</p>
+
+<h2>9. Contato</h2>
+<p><strong>Dalseongsoft</strong> · <a href="mailto:dalseongsoft@gmail.com">dalseongsoft@gmail.com</a></p>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memokan Gizlilik Politikası</title>
+<link rel="canonical" href="https://dalseongsoft.github.io/memokan/privacy/tr/">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    max-width: 720px; margin: 0 auto; padding: 28px 20px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", Roboto, sans-serif;
+    line-height: 1.75; color: #23201c; background: #fdfbf8;
+    word-break: keep-all; overflow-wrap: anywhere;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e3dc; background: #17150f; }
+    .box { background: #221f18 !important; border-color: #3a352b !important; }
+    th { background: #221f18 !important; }
+    td, th { border-color: #3a352b !important; }
+    a { color: #e0a071 !important; }
+    hr { border-color: #3a352b !important; }
+    .muted { color: #9b9184 !important; }
+  }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; letter-spacing: -.02em; }
+  h2 { font-size: 1.15rem; margin: 34px 0 10px; padding-top: 10px; border-top: 1px solid #e7e0d6; }
+  h3 { font-size: 1rem; margin: 20px 0 6px; }
+  .muted { color: #7c7465; font-size: .9rem; }
+  .box { background: #f4efe7; border: 1px solid #e7e0d6; border-radius: 12px; padding: 14px 16px; margin: 16px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: .93rem; }
+  th, td { border: 1px solid #e7e0d6; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f4efe7; font-weight: 700; }
+  ul { padding-left: 20px; }
+  li { margin: 5px 0; }
+  a { color: #b4652f; }
+  code { background: rgba(128,128,128,.15); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+  hr { border: 0; border-top: 1px solid #e7e0d6; margin: 48px 0 32px; }
+  .lang { font-size: .9rem; margin-bottom: 22px; }
+</style>
+</head>
+<body>
+<div class="lang"><a href="../#ko" hreflang="ko" lang="ko">한국어</a> · <a href="../#en" hreflang="en" lang="en">English</a> · <a href="../ja/" hreflang="ja" lang="ja">日本語</a> · <a href="../zh/" hreflang="zh" lang="zh">简体中文</a> · <a href="../es/" hreflang="es" lang="es">Español</a> · <a href="../pt/" hreflang="pt" lang="pt">Português</a> · <a href="../fr/" hreflang="fr" lang="fr">Français</a> · <a href="../de/" hreflang="de" lang="de">Deutsch</a> · <a href="../nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../pl/" hreflang="pl" lang="pl">Polski</a> · <a href="../ro/" hreflang="ro" lang="ro">Română</a> · <strong>Türkçe</strong> · <a href="../th/" hreflang="th" lang="th">ไทย</a> · <a href="../ar/" hreflang="ar" lang="ar">العربية</a></div>
+
+<h1 id="tr">Memokan Gizlilik Politikası</h1>
+<p class="muted">
+  Son güncelleme: 9 Aralık 2026 · Yürürlük tarihi: 9 Aralık 2026<br>
+  Uygulama: Memokan (메모칸) · Bundle ID / paket adı: <code>com.dalseongsoft.mynote</code> · Geliştirici: Dalseongsoft<br>
+  Kapsam: Memokan Android ve iPhone uygulamaları ile Windows PC sürümü
+</p>
+
+<div class="box">
+  <strong>Özet</strong><br>
+  Memokan <strong>notlarınızı, görevlerinizi, etkinliklerinizi, fotoğraflarınızı veya ses kayıtlarınızı toplamaz.</strong> Oluşturduğunuz her şey
+  cihazınızda saklanır ve geliştirici bunları göremez. Memokan için kaydolmanız gereken bir hesap yoktur.
+  <strong>Senkronizasyonu</strong> açarsanız içeriğiniz, belirlediğiniz bir şifreyle kilitlenerek <strong>kendi Google Drive’ınızda</strong> saklanır (bölüm 4-3);
+  bu durumda da hiçbir Dalseongsoft sunucusundan geçmez.
+  Uygulama, Dalseongsoft’un işlettiği bir sunucuyla <strong>yalnızca Harukan avantajlarını ve satın alımları doğrulamak ve göndermeyi seçtiğiniz görüşleri almak için</strong> iletişim kurar; gönderilen ve saklanan bilgiler bölüm 1’de listelenmiştir
+  (içeriğiniz hiçbir zaman gönderilmez). Android ve iPhone uygulamalarında liste öğelerinin arasında ve kaydetme ekranında gösterilen reklamlar Google (AdMob) tarafından sağlanır; abone olduysanız veya Harukan avantajınız varsa reklam gösterilmez. Abonelikler ve satın alımlar
+  Apple App Store veya Google Play tarafından işlenir.
+  Android uygulaması, küçük düzeltmeleri almak için Shorebird güncelleme sunucusuyla iletişim kurar; içeriğiniz ve adınız gönderilmez (bölüm 4-4).
+</div>
+
+<h2>1. Geliştiricinin topladığı veriler</h2>
+<p>Memokan; adınız, iletişim bilgileriniz veya e-posta adresiniz gibi sizi tanımlayan bilgileri toplamaz. Tek istisna, aşağıdaki tabloda gösterildiği gibi, görüş gönderirken size yanıt verebilmemiz için kendiniz girdiğiniz e-posta adresidir (uygulamanın size hitap etmesi için girdiğiniz ad ise bölüm 2’de açıklandığı gibi yalnızca cihazınızda saklanır).
+Geliştirici notlarınızı, görevlerinizi, hatırlatıcılarınızı, etkinliklerinizi, fotoğraflarınızı, ses kayıtlarınızı veya ayarlarınızı hiçbir zaman almaz. Uygulamada hiçbir analiz aracı yoktur.</p>
+<p>Ancak üç özellik, Dalseongsoft’un işlettiği bir sunucuyla (Supabase üzerinde barındırılan) iletişim kurar.</p>
+<table>
+  <tr><th>Özellik</th><th>Sunucuya gönderilenler</th><th>Sunucuda saklananlar</th></tr>
+  <tr><td>Harukan avantajı doğrulaması<br>(Harukan kullanıcıları için Memokan’ın kilidini açan bir avantaj kodu girdiğinizde ve sonrasında uygulamayı açtığınızda)</td>
+      <td>Avantaj kodu ve uygulamanın ilk kullanımda oluşturduğu rastgele bir cihaz kimliği (donanım kimliği veya reklam kimliği değildir)</td>
+      <td>Koda bağlı cihaz kimlikleri (kod başına en fazla 2), kodun ilk kullanıldığı zaman ile doğrulamanın yapıldığı zaman ve sonucu</td></tr>
+  <tr><td>Satın alma doğrulaması<br>(Android’de, sahte ödemeleri engellemek için Memokan aboneliği veya ömür boyu kullanım hakkı satın aldığınızda)</td>
+      <td>Ürün adı ve Google Play satın alma jetonu</td>
+      <td>Hiçbir şey. Sunucu, satın almanın geçerli olup olmadığını Google Play’e sorar ve uygulamaya yalnızca yanıtı iletir.</td></tr>
+  <tr><td>Görüş gönder<br>(yalnızca Ayarlar › Hakkında › Görüş gönder bölümünde görüşünüzü kendiniz yazıp “Görüş gönder”e dokunduğunuzda)</td>
+      <td>Görüş türü, mesajınız, yanıt için bir e-posta adresi (yalnızca girdiyseniz), uygulama sürümü, uygulama dili ve işletim sistemi türü (ör. android)</td>
+      <td>Gönderdikleriniz ve gönderme zamanı. Notlarınız, görevleriniz, fotoğraflarınız ve diğer içerikleriniz, cihaz kimlikleri ve uygulamanın size hitap ettiği ad gönderilmez.</td></tr>
+</table>
+<p>Memokan’ı Harukan uygulamasındaki “Memokan’ı indir” düğmesiyle yüklerseniz avantaj kodu Google Play yükleme bilgilerinden okunur ve uygulamayı ilk açtığınızda otomatik olarak girilir.
+Avantaj kodu kullanmazsanız avantaj doğrulaması yapılmaz.
+Avantaj ve satın alma bilgileri yalnızca bu doğrulamalar için, görüşler ise yalnızca size yanıt vermek ve uygulamayı geliştirmek için kullanılır. Bunların hiçbiri reklam veya başka bir amaçla kullanılmaz ve hiçbiri başka şirketlere verilmez.
+Avantaj bilgileri avantajın doğrulanması için gerekli olduğu sürece, görüşler ise yanıt verilmesi ve gereğinin yapılması için gerekli olduğu sürece saklanır. Silinmesini istiyorsanız avantaj kodunuzu veya görüşü gönderdiğiniz tarihi belirterek bize e-posta gönderin.
+Sunucuyla paylaşılan veriler şifreli bir bağlantı (HTTPS) üzerinden iletilir.</p>
+
+<h2>2. Cihazınızda saklanan bilgiler</h2>
+<table>
+  <tr><th>Saklananlar</th><th>Kullanım amacı</th></tr>
+  <tr><td>Notlar, defterler, raflar, görevler, hatırlatıcılar, zihin haritaları</td><td>Görüntüleme, arama, cihaz içi bildirimler</td></tr>
+  <tr><td>Seçtiğiniz veya çektiğiniz fotoğraflar, taranan belgeler, defter kapağı olarak seçtiğiniz fotoğraflar</td><td>Notlara ekleme, defter kapakları</td></tr>
+  <tr><td>Ses kayıtları ve bunlardan dönüştürülen metinler</td><td>Notlara ekleme</td></tr>
+  <tr><td>Uygulama ayarları (tema, yazı tipi, dil), abonelik, Harukan avantajı ve senkronizasyon deneme süresi durumu</td><td>Ekran düzeni ve özelliklerin kilidini açma</td></tr>
+  <tr><td>Uygulamanın size hitap ettiği ad (yalnızca girdiyseniz)</td><td>Ana sayfadaki selamlama ve boş notlardaki ipucu</td></tr>
+</table>
+<p>Uygulama bu adı, ilk açtığınızda bir kez sorar; bu adımı atlayabilir ve yine de tüm özellikleri kullanabilirsiniz. Ad yalnızca cihazınızda saklanır, geliştiriciye hiçbir zaman gönderilmez ve senkronizasyona (4-3) dahil edilmez. Adı istediğiniz zaman Ayarlar › Ad bölümünden değiştirebilir veya silebilirsiniz.</p>
+<p>Uygulamayı silerseniz bu bilgiler cihazınızdan silinir. Veriler cihazdan yalnızca kendiniz dışa aktardığınızda veya paylaştığınızda ya da senkronizasyonu (4-3) veya otomatik yedekleme klasörünü (5) açtığınızda ve yalnızca seçtiğiniz hedefe çıkar.
+Ancak Android cihaz yedeklemesi (Google hesabı yedeklemesi) açıksa Android, diğer uygulamalarda olduğu gibi Memokan’ın cihazdaki verilerini kendi Google hesabınızın yedeğine dahil edebilir. Bu yedekleme Google tarafından işlenir ve geliştirici bunu göremez.</p>
+
+<h2>3. Cihaz izinleri</h2>
+<table>
+  <tr><th>İzin</th><th>Ne zaman kullanılır</th></tr>
+  <tr><td>Kamera</td><td>Not için fotoğraf çekerken veya belge tararken</td></tr>
+  <tr><td>Fotoğraflar</td><td>Seçtiğiniz fotoğrafları nota eklerken</td></tr>
+  <tr><td>Mikrofon</td><td>Ses kaydı eklerken veya dikte ederken</td></tr>
+  <tr><td>Konuşma tanıma</td><td>Konuşmayı metne dönüştürürken</td></tr>
+  <tr><td>Takvimler</td><td>Cihaz takviminizdeki etkinlikleri Memokan takviminde gösterirken ve görevleri veya notları etkinlik olarak eklerken</td></tr>
+  <tr><td>Bildirimler</td><td>Hatırlatıcı ve görev bildirimleri için</td></tr>
+</table>
+<p>Her izin, ilgili özelliği ilk kullandığınızda istenir. İzni vermezseniz uygulamanın geri kalanı çalışmaya devam eder. Bu izinlerle okunan içerik cihaz dışına gönderilmez.</p>
+
+<h3>Konuşma tanıma hakkında</h3>
+<p>Dikte, cihazınızın konuşma tanıma özelliğini kullanır (iPhone’da Apple konuşma tanıma, Android’de cihazın konuşma hizmeti).
+Cihazınıza ve dil ayarlarınıza bağlı olarak ses, işlenmek üzere Apple’a veya Google’a gönderilebilir; bu işlem ilgili şirketin politikalarına tabidir.
+Kaydedilen dosyaları metne dönüştürme ve konuşanları ayırt etme işlemleri cihazda yapılır. Bunun için gereken model dosyaları ilk kullanımda
+internetten (Hugging Face ve GitHub) indirilir; bu sırada içeriğinizden hiçbir şey aktarılmaz.</p>
+
+<h2>4. Üçüncü taraf hizmetler</h2>
+<h3>4-1. Google AdMob (reklamlar)</h3>
+<p>Android ve iPhone uygulamalarında Ana sayfa, Raflar, Görevler ve not listelerinin her birinde <strong>“Reklam” etiketli, kart biçiminde bir reklam (yerel reklam)</strong> gösterilir. Düzenlediğiniz bir nottan çıktığınızda aynı türde bir reklam, “Kaydediliyor…” ekranında yaklaşık 5 saniye gösterilir (Geri ile hemen kapatabilirsiniz). Abone olduysanız veya Harukan avantajınız varsa reklam gösterilmez; Windows PC sürümünde ise reklam yoktur. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de önce Google’ın izin ekranı görünür ve seçiminize göre kişiselleştirilmiş veya kişiselleştirilmemiş reklamlar gösterilir. Google, reklam sunmak için cihaz ve uygulama
+bilgilerini, yaklaşık konumu (IP adresine dayalı), reklam etkileşimi kayıtlarını ve tanılama verilerini işleyebilir. Android’de reklam kimliği kullanılabilir.
+iPhone’da uygulama izleme izni istemez ve reklam tanımlayıcısını (IDFA) kullanarak sizi izlemez.
+Bu işleme Google’ın reklam SDK’sı tarafından gerçekleştirilir; geliştirici bu bilgileri almaz ve saklamaz.
+Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites">Google bilgileri nasıl kullanır?</a></p>
+<h3>4-2. Ödemeler (Apple App Store · Google Play)</h3>
+<p>Abonelikler (aylık, yıllık) Apple veya Google tarafından işlenir (daha önce satın alınmış ömür boyu kullanım hakları geçerliliğini korur). Geliştirici, kart numarası gibi ödeme bilgilerini
+almaz. Uygulama satın alma durumunu mağaza üzerinden kontrol eder; Android’de ayrıca bölüm 1’de açıklanan satın alma doğrulamasını da yapar.</p>
+
+<h3>4-3. Google Drive senkronizasyonu (yalnızca açarsanız)</h3>
+<p>Senkronizasyon, aynı Google hesabına bağlı telefon, tablet ve bilgisayarlarda aynı notları görmenizi sağlayan isteğe bağlı bir özelliktir. Açmazsanız aşağıdakilerin hiçbiri gerçekleşmez.</p>
+<table>
+  <tr><th>Konu</th><th>Ayrıntılar</th></tr>
+  <tr><td>Oturum açma</td><td>“Google hesabını bağla”ya dokunduğunuzda oturum açma işlemini Google kendi oturum açma sayfasında yürütür. Memokan, Google şifrenizi hiçbir zaman görmez.
+      Bağlı hesabın e-posta adresi ve hesap kimliği ile Drive erişim jetonu, hangi hesabın bağlı olduğunu göstermek ve senkronizasyon yapmak için <strong>yalnızca o cihazda</strong> saklanır.</td></tr>
+  <tr><td>İstenen izin</td><td><code>drive.file</code>: yalnızca Memokan’ın kendi oluşturduğu dosyalara erişim. Memokan, Drive’ınızdaki diğer dosyaları görmez.</td></tr>
+  <tr><td>Yüklenenler</td><td>Notlar, defterler, raflar, görevler, fotoğraflar, taranan belgeler, ses kayıtları, defter kapağı fotoğrafları ve şablonlarınız; bunlar Google Drive’ınızdaki “Memokan” klasöründe saklanır.</td></tr>
+  <tr><td>Şifreleme</td><td>Yüklemeden önce her şey, belirlediğiniz <strong>senkronizasyon şifresiyle</strong> cihazınızda kilitlenir (AES-256-GCM; anahtar, şifrenizden PBKDF2-SHA256 ile türetilir).
+      Bu şifreyi Google da Dalseongsoft da bilmez ve kilitli içeriği okuyamaz. Şifrenizi unutursanız Drive’daki kopyayı silip baştan başlamanız gerekir.</td></tr>
+  <tr><td>Yüklenmeyenler</td><td>Cihaz ayarları (tema, yazı tipi, dil), abonelik durumu, notların önceki sürümleri ve fotoğraflarda tanınan metinler</td></tr>
+  <tr><td>Silme</td><td>Uygulamada Ayarlar › Senkronizasyon › “Drive’daki kopyayı sil” seçeneğini kullanın veya Google Drive’daki Memokan klasörünü silin.
+      “Bağlantıyı kes” yalnızca o cihazda senkronizasyonu durdurur; notlarınız olduğu gibi kalır. Memokan’ın Drive erişimini tamamen kaldırmak için Google Hesabı › Güvenlik › Üçüncü taraf uygulamalar ve hizmetler bölümünden Memokan’ı kaldırın.</td></tr>
+</table>
+<p>Drive’ınızdaki kopya, Google’ın gizlilik politikası kapsamında Google Drive hizmeti tarafından saklanır.
+Android uygulamasında senkronizasyon, ilk bağlandığınız günden itibaren 7 gün boyunca ücretsizdir; sonrasında abonelik gerekir (PC sürümü ücretsizdir). Abonelik sona erdiğinde cihazınızdan veya Drive’ınızdan hiçbir şey silinmez.</p>
+
+<h3>4-4. Sessiz güncellemeler (Shorebird, Android uygulaması)</h3>
+<p>Android uygulaması, mağaza güncellemesini beklemeden küçük düzeltmeleri alabilmek için Shorebird (Shorebird, Inc., ABD) güncelleme sunucusunu kullanır.
+Uygulama açılırken bir düzeltme olup olmadığını sorar; varsa düzeltmeyi arka planda indirir ve uygulamayı bir sonraki açışınızda uygular.
+Bu süreçte uygulama; uygulama kimliğini, uygulama sürümünü ve şu anda kullanılan düzeltme numarasını, paket adını, cihaz türünü (Android ve CPU türü) ve uygulamanın ilk açılışta oluşturduğu rastgele bir kurulum kimliğini gönderir;
+bir düzeltme indirildiğinde veya uygulandığında (ya da bu işlem başarısız olduğunda) sonucu ve zamanını da gönderir.
+Adınız, notlarınız veya diğer içerikleriniz, donanım kimlikleri, reklam kimliği ve konumunuz gönderilmez. Bu bilgiler yalnızca düzeltmeleri ulaştırmak ve kurulumları saymak için kullanılır.
+Ayrıntılar: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">What Shorebird Collects</a></p>
+
+<h2>5. Windows PC sürümü</h2>
+<p>Yukarıdakilerin tümü PC sürümü için de geçerlidir. Ek ve farklı olan noktalar şunlardır:</p>
+<ul>
+  <li>İçeriğiniz o bilgisayardaki kullanıcı klasörünüzde (<code>%APPDATA%\Dalseongsoft\Memokan</code>) saklanır ve programı kaldırsanız bile orada kalır.</li>
+  <li>Reklam ve ödeme yoktur; Harukan avantajı veya satın alma doğrulaması da yapılmaz.</li>
+  <li>Hatırlatıcılar yalnızca o bilgisayarda Windows bildirimi olarak gösterilir. PDF’ler ve çıktılar, bilgisayarda zaten yüklü olan Microsoft Edge kullanılarak, herhangi bir pencere açılmadan bilgisayarda oluşturulur.</li>
+  <li>“Otomatik yedekleme”yi açarsanız yedek dosyaları seçtiğiniz klasörde oluşturulur. Bu klasör OneDrive gibi bir bulut hizmetiyle eşitleniyorsa o hizmetin politikası geçerlidir.</li>
+  <li>Kilitli bir notu açarken Windows Hello (PIN, parmak izi veya yüz) kullanılır. Doğrulamayı Windows yapar; Memokan yalnızca doğrulamanın başarılı olup olmadığını öğrenir.</li>
+  <li>Memokan yalnızca panodan yapıştırdığınız görselleri, sürükleyip bıraktığınız dosyaları ve içe aktarmak için seçtiğiniz dosyaları okur.</li>
+  <li>Google Drive senkronizasyonu için oturumu, bilgisayarınızın varsayılan tarayıcısında açılan Google sayfasında açarsınız; erişim jetonu yalnızca o bilgisayardaki Memokan ayarlarında saklanır.</li>
+  <li>Memokan’ı Microsoft Store’dan edindiyseniz kurulum ve güncellemeler Microsoft Store tarafından yürütülür.</li>
+</ul>
+
+<h2>6. Çocukların gizliliği</h2>
+<p>Memokan çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplamaz.</p>
+
+<h2>7. Haklarınız</h2>
+<p>Geliştiricinin sakladığı veriler yalnızca bölüm 1’de belirtilen Harukan avantajı cihaz kimlikleri ve doğrulama kayıtları ile gönderdiğiniz görüşlerdir. Bunlara erişmek veya bunları sildirmek için avantaj kodunuzu ya da görüşü gönderdiğiniz tarihi belirterek bize e-posta gönderin. Cihazdaki
+kayıtlarınızı uygulamanın içinden ya da uygulamayı silerek silebilirsiniz. Google Drive’ınızdaki senkronizasyon kopyasını 4-3’te açıklandığı şekilde kendiniz silebilirsiniz. Google’ın işlediği reklamla ilgili bilgileri cihazınızın reklam ayarlarından ve Google hesabınızdan yönetebilirsiniz.</p>
+
+<h2>8. Bu politikadaki değişiklikler</h2>
+<p>Bu politika değişirse güncellenmiş sürüm, yeni bir “son güncelleme” tarihiyle bu sayfada yayımlanır.</p>
+
+<h2>9. İletişim</h2>
+<p><strong>Dalseongsoft</strong> · <a href="mailto:dalseongsoft@gmail.com">dalseongsoft@gmail.com</a></p>
+
+</body>
+</html>
