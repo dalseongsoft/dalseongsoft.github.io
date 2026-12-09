@@ -43,7 +43,7 @@
 
 <h1 id="ko">메모칸 개인정보처리방침</h1>
 <p class="muted">
-  최종 수정일: 2026년 12월 6일 · 시행일: 2026년 12월 6일<br>
+  최종 수정일: 2026년 12월 9일 · 시행일: 2026년 12월 9일<br>
   앱 이름: 메모칸 (Memokan) · 번들 ID / 패키지명: <code>com.dalseongsoft.mynote</code> · 개발자: 달성소프트<br>
   적용 대상: 메모칸 안드로이드·아이폰 앱과 Windows PC 판
 </p>
@@ -57,10 +57,11 @@
   <strong>하루칸 혜택 확인과 구매 확인을 위해서만</strong> 달성소프트가 운영하는 서버와 통신하며, 이때 보내고 남는 것은
   1번에 적었습니다(기록 내용은 보내지 않습니다). 안드로이드·아이폰 앱의 목록 사이와 저장 화면에 나오는 광고는 구글(AdMob)이 제공하며(구독하거나 하루칸 혜택이 있으면 나오지 않습니다),
   구독·구매 결제는 Apple App Store 또는 Google Play 가 처리합니다.
+  안드로이드 앱은 작은 고침을 받기 위해 Shorebird 의 업데이트 서버와 통신하며, 이때 기록 내용이나 이름은 보내지 않습니다(4-4).
 </div>
 
 <h2>1. 개발자가 수집하는 정보</h2>
-<p>메모칸은 이름·연락처·이메일처럼 이용자를 알아볼 수 있는 정보를 수집하지 않습니다.
+<p>메모칸은 이름·연락처·이메일처럼 이용자를 알아볼 수 있는 정보를 수집하지 않습니다(이용자가 적은 부르는 이름은 2번처럼 기기 안에만 저장합니다).
 개발자는 이용자가 쓴 메모, 할 일, 알람, 일정, 사진, 녹음, 설정값을 어떤 형태로도 전달받지 않습니다.
 사용 통계(분석 도구)도 넣지 않았습니다.</p>
 <p>다만 아래 두 기능은 달성소프트가 운영하는 확인 서버(Supabase 에 둔 서버)와 통신합니다.</p>
@@ -86,8 +87,11 @@
   <tr><td>이용자가 고르거나 찍은 사진, 스캔한 문서</td><td>메모에 첨부</td></tr>
   <tr><td>녹음 파일과 받아쓴 글</td><td>메모에 첨부</td></tr>
   <tr><td>앱 설정(테마, 글꼴, 언어 등), 구독·하루칸 혜택·동기화 체험 상태</td><td>화면 구성, 기능 열기</td></tr>
+  <tr><td>부르는 이름(이용자가 적은 경우만)</td><td>홈 인사와 메모 빈칸 안내에 「OO님」으로 표시</td></tr>
 </table>
-<p>앱을 삭제하면 위 정보는 기기에서 함께 삭제됩니다. 이용자가 직접 내보내기·공유를 실행했거나 동기화(4-3)·자동 백업 폴더(5)를 켠 경우에만 이용자가 고른 곳으로 나갑니다.</p>
+<p>부르는 이름은 처음 켤 때 한 번 묻고, 적지 않아도 모든 기능을 쓸 수 있습니다. 이름은 기기 안에만 저장되며 개발자에게 보내지 않고 동기화(4-3)에도 담지 않습니다. 설정 › 이름에서 언제든 바꾸거나 지울 수 있습니다.</p>
+<p>앱을 삭제하면 위 정보는 기기에서 함께 삭제됩니다. 이용자가 직접 내보내기·공유를 실행했거나 동기화(4-3)·자동 백업 폴더(5)를 켠 경우에만 이용자가 고른 곳으로 나갑니다.
+다만 안드로이드 기기의 백업(구글 계정 백업)이 켜져 있으면, 안드로이드가 다른 앱과 마찬가지로 메모칸의 기기 안 정보를 이용자 본인의 구글 계정 백업에 담을 수 있습니다. 이 백업은 구글이 처리하며 개발자는 볼 수 없습니다.</p>
 
 <h2>3. 기기 권한</h2>
 <table>
@@ -117,6 +121,14 @@
 <h3>4-2. 결제 (Apple App Store · Google Play)</h3>
 <p>구독(1개월·1년) 결제는 Apple 또는 Google 이 처리합니다(예전에 산 평생 이용권도 그대로 인정합니다). 개발자는 카드 번호 등 결제 정보를 받지 않습니다.
 앱은 구매 여부를 스토어에서 확인하고, 안드로이드에서는 1번의 구매 확인을 한 번 더 거칩니다.</p>
+
+<h3>4-4. 조용한 업데이트 (Shorebird, 안드로이드 앱)</h3>
+<p>안드로이드 앱은 스토어 업데이트를 기다리지 않고 작은 고침을 받기 위해 Shorebird(미국 Shorebird 사)의 업데이트 서버를 씁니다.
+앱을 켤 때 고친 내용이 있는지 묻고, 있으면 뒤에서 받아 두었다가 다음에 켤 때 적용합니다.
+이때 보내는 것은 앱 번호, 앱 버전과 지금 쓰는 고침 번호, 패키지명, 기기 종류(안드로이드, CPU 종류), 앱이 처음 켤 때 만든 무작위 설치 번호이며,
+고침을 받거나 적용했을 때(또는 실패했을 때)는 그 결과와 시각을 보냅니다.
+이용자의 이름, 메모 등 기록 내용, 기기 고유 번호, 광고 ID, 위치는 보내지 않습니다. 이 정보는 고침을 전달하고 설치 수를 세는 데에만 쓰입니다.
+자세한 내용: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">What Shorebird Collects</a></p>
 
 <h3>4-3. 구글 드라이브 동기화 (이용자가 켰을 때만)</h3>
 <p>동기화는 같은 구글 계정으로 연결한 폰·태블릿·PC 에서 같은 메모를 보기 위한 선택 기능입니다. 켜지 않으면 아래 통신은 일어나지 않습니다.</p>
@@ -166,7 +178,7 @@
 
 <h1 id="en">Memokan Privacy Policy</h1>
 <p class="muted">
-  Last updated: December 6, 2026 · Effective: December 6, 2026<br>
+  Last updated: December 9, 2026 · Effective: December 9, 2026<br>
   App: Memokan (메모칸) · Bundle ID / package: <code>com.dalseongsoft.mynote</code> · Developer: Dalseongsoft<br>
   Applies to: the Memokan Android and iPhone apps and the Windows PC version
 </p>
@@ -180,10 +192,11 @@
   The app talks to a server run by Dalseongsoft <strong>only to verify Harukan perks and purchases</strong>; what is sent and kept is listed in section 1
   (your content is never sent). Ads shown between lists and on the save screen in the Android and iPhone apps are provided by Google (AdMob) and do not appear if you subscribe or have a Harukan perk; subscriptions and purchases are processed by the
   Apple App Store or Google Play.
+  The Android app talks to Shorebird's update server to receive small fixes; your content and name are not sent (section 4-4).
 </div>
 
 <h2>1. Data collected by the developer</h2>
-<p>Memokan does not collect information that identifies you, such as your name, contact details, or email.
+<p>Memokan does not collect information that identifies you, such as your name, contact details, or email (a name you enter for the app to call you by is stored only on your device, as described in section 2).
 The developer never receives your notes, to-dos, alarms, events, photos, recordings, or settings. The app contains no analytics tools.</p>
 <p>Two features, however, talk to a verification server run by Dalseongsoft (hosted on Supabase).</p>
 <table>
@@ -208,8 +221,11 @@ Data exchanged with the server is sent over an encrypted connection (HTTPS).</p>
   <tr><td>Photos you pick or take, scanned documents</td><td>Attaching to notes</td></tr>
   <tr><td>Audio recordings and transcribed text</td><td>Attaching to notes</td></tr>
   <tr><td>App settings (theme, font, language), subscription, Harukan perk and sync trial status</td><td>Layout and unlocking features</td></tr>
+  <tr><td>The name the app calls you by (only if you enter one)</td><td>Greeting on Home and the hint in empty notes</td></tr>
 </table>
-<p>Deleting the app deletes this information from your device. Data leaves the device only when you export or share it yourself, or turn on sync (4-3) or an automatic backup folder (5), and only to the destination you choose.</p>
+<p>The app asks for this name once when you first open it; you can skip it and still use every feature. The name is stored only on your device, is never sent to the developer, and is not included in sync (4-3). You can change or delete it anytime under Settings › Name.</p>
+<p>Deleting the app deletes this information from your device. Data leaves the device only when you export or share it yourself, or turn on sync (4-3) or an automatic backup folder (5), and only to the destination you choose.
+However, if Android device backup (Google account backup) is turned on, Android may include Memokan's on-device data in your own Google account backup, as it does for other apps. That backup is handled by Google, and the developer cannot see it.</p>
 
 <h2>3. Device permissions</h2>
 <table>
@@ -239,6 +255,14 @@ Details: <a href="https://policies.google.com/technologies/partner-sites">How Go
 <h3>4-2. Payments (Apple App Store · Google Play)</h3>
 <p>Subscriptions (monthly, yearly) are processed by Apple or Google (lifetime passes bought earlier remain valid). The developer does not receive payment details
 such as card numbers. The app checks purchase status with the store, and on Android also runs the purchase check described in section 1.</p>
+
+<h3>4-4. Silent updates (Shorebird, Android app)</h3>
+<p>To receive small fixes without waiting for a store update, the Android app uses the update server of Shorebird (Shorebird, Inc., USA).
+When the app starts, it asks whether a fix is available; if there is one, it downloads it in the background and applies it the next time you open the app.
+In this process the app sends the app ID, the app version and the fix number currently in use, the package name, the device type (Android and CPU type), and a random install ID the app creates on first launch;
+when a fix is downloaded or applied (or fails), it also sends the result and the time.
+Your name, your notes or other content, hardware IDs, the advertising ID, and your location are not sent. This information is used only to deliver fixes and count installs.
+Details: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">What Shorebird Collects</a></p>
 
 <h3>4-3. Google Drive sync (only if you turn it on)</h3>
 <p>Sync is an optional feature that lets you see the same notes on phones, tablets, and PCs connected to the same Google account. If you don't turn it on, none of the following takes place.</p>
