@@ -122,14 +122,6 @@
 <p>구독(1개월·1년) 결제는 Apple 또는 Google 이 처리합니다(예전에 산 평생 이용권도 그대로 인정합니다). 개발자는 카드 번호 등 결제 정보를 받지 않습니다.
 앱은 구매 여부를 스토어에서 확인하고, 안드로이드에서는 1번의 구매 확인을 한 번 더 거칩니다.</p>
 
-<h3>4-4. 조용한 업데이트 (Shorebird, 안드로이드 앱)</h3>
-<p>안드로이드 앱은 스토어 업데이트를 기다리지 않고 작은 고침을 받기 위해 Shorebird(미국 Shorebird 사)의 업데이트 서버를 씁니다.
-앱을 켤 때 고친 내용이 있는지 묻고, 있으면 뒤에서 받아 두었다가 다음에 켤 때 적용합니다.
-이때 보내는 것은 앱 번호, 앱 버전과 지금 쓰는 고침 번호, 패키지명, 기기 종류(안드로이드, CPU 종류), 앱이 처음 켤 때 만든 무작위 설치 번호이며,
-고침을 받거나 적용했을 때(또는 실패했을 때)는 그 결과와 시각을 보냅니다.
-이용자의 이름, 메모 등 기록 내용, 기기 고유 번호, 광고 ID, 위치는 보내지 않습니다. 이 정보는 고침을 전달하고 설치 수를 세는 데에만 쓰입니다.
-자세한 내용: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">What Shorebird Collects</a></p>
-
 <h3>4-3. 구글 드라이브 동기화 (이용자가 켰을 때만)</h3>
 <p>동기화는 같은 구글 계정으로 연결한 폰·태블릿·PC 에서 같은 메모를 보기 위한 선택 기능입니다. 켜지 않으면 아래 통신은 일어나지 않습니다.</p>
 <table>
@@ -146,6 +138,14 @@
 </table>
 <p>드라이브에 저장된 사본은 구글 드라이브 서비스로 보관되며 구글의 개인정보처리방침을 따릅니다.
 안드로이드 앱에서 동기화는 처음 연결한 날부터 7일 동안 무료로 쓸 수 있고, 그 뒤에는 구독이 필요합니다(PC 판은 무료). 구독이 끝나도 기기와 드라이브의 기록은 지워지지 않습니다.</p>
+
+<h3>4-4. 조용한 업데이트 (Shorebird, 안드로이드 앱)</h3>
+<p>안드로이드 앱은 스토어 업데이트를 기다리지 않고 작은 고침을 받기 위해 Shorebird(미국 Shorebird 사)의 업데이트 서버를 씁니다.
+앱을 켤 때 고친 내용이 있는지 묻고, 있으면 뒤에서 받아 두었다가 다음에 켤 때 적용합니다.
+이때 보내는 것은 앱 번호, 앱 버전과 지금 쓰는 고침 번호, 패키지명, 기기 종류(안드로이드, CPU 종류), 앱이 처음 켤 때 만든 무작위 설치 번호이며,
+고침을 받거나 적용했을 때(또는 실패했을 때)는 그 결과와 시각을 보냅니다.
+이용자의 이름, 메모 등 기록 내용, 기기 고유 번호, 광고 ID, 위치는 보내지 않습니다. 이 정보는 고침을 전달하고 설치 수를 세는 데에만 쓰입니다.
+자세한 내용: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">What Shorebird Collects</a></p>
 
 <h2>5. Windows PC 판</h2>
 <p>PC 판도 위 내용과 같으며, 다음이 더해지거나 다릅니다.</p>
@@ -256,14 +256,6 @@ Details: <a href="https://policies.google.com/technologies/partner-sites">How Go
 <p>Subscriptions (monthly, yearly) are processed by Apple or Google (lifetime passes bought earlier remain valid). The developer does not receive payment details
 such as card numbers. The app checks purchase status with the store, and on Android also runs the purchase check described in section 1.</p>
 
-<h3>4-4. Silent updates (Shorebird, Android app)</h3>
-<p>To receive small fixes without waiting for a store update, the Android app uses the update server of Shorebird (Shorebird, Inc., USA).
-When the app starts, it asks whether a fix is available; if there is one, it downloads it in the background and applies it the next time you open the app.
-In this process the app sends the app ID, the app version and the fix number currently in use, the package name, the device type (Android and CPU type), and a random install ID the app creates on first launch;
-when a fix is downloaded or applied (or fails), it also sends the result and the time.
-Your name, your notes or other content, hardware IDs, the advertising ID, and your location are not sent. This information is used only to deliver fixes and count installs.
-Details: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">What Shorebird Collects</a></p>
-
 <h3>4-3. Google Drive sync (only if you turn it on)</h3>
 <p>Sync is an optional feature that lets you see the same notes on phones, tablets, and PCs connected to the same Google account. If you don't turn it on, none of the following takes place.</p>
 <table>
@@ -280,6 +272,14 @@ Details: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">Wh
 </table>
 <p>The copy in your Drive is kept by the Google Drive service under Google's privacy policy.
 In the Android app, sync is free for 7 days from the day you first connect; after that, a subscription is required (the PC version is free). When a subscription ends, nothing is deleted from your device or your Drive.</p>
+
+<h3>4-4. Silent updates (Shorebird, Android app)</h3>
+<p>To receive small fixes without waiting for a store update, the Android app uses the update server of Shorebird (Shorebird, Inc., USA).
+When the app starts, it asks whether a fix is available; if there is one, it downloads it in the background and applies it the next time you open the app.
+In this process the app sends the app ID, the app version and the fix number currently in use, the package name, the device type (Android and CPU type), and a random install ID the app creates on first launch;
+when a fix is downloaded or applied (or fails), it also sends the result and the time.
+Your name, your notes or other content, hardware IDs, the advertising ID, and your location are not sent. This information is used only to deliver fixes and count installs.
+Details: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">What Shorebird Collects</a></p>
 
 <h2>5. Windows PC version</h2>
 <p>Everything above also applies to the PC version, with these additions and differences:</p>
