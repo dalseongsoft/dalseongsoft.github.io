@@ -54,17 +54,17 @@
   기기 안에 저장되며, 개발자는 그 내용을 볼 수 없습니다. 메모칸에는 회원가입이 없습니다.
   이용자가 <strong>동기화</strong>를 켜면 기록이 <strong>이용자 본인의 구글 드라이브</strong>에 이용자가 정한 암호로 잠겨 저장되며(4-3),
   이때도 달성소프트 서버를 거치지 않습니다.
-  <strong>하루칸 혜택 확인과 구매 확인을 위해서만</strong> 달성소프트가 운영하는 서버와 통신하며, 이때 보내고 남는 것은
+  <strong>하루칸 혜택 확인, 구매 확인, 이용자가 직접 보낸 의견을 받을 때에만</strong> 달성소프트가 운영하는 서버와 통신하며, 이때 보내고 남는 것은
   1번에 적었습니다(기록 내용은 보내지 않습니다). 안드로이드·아이폰 앱의 목록 사이와 저장 화면에 나오는 광고는 구글(AdMob)이 제공하며(구독하거나 하루칸 혜택이 있으면 나오지 않습니다),
   구독·구매 결제는 Apple App Store 또는 Google Play 가 처리합니다.
   안드로이드 앱은 작은 고침을 받기 위해 Shorebird 의 업데이트 서버와 통신하며, 이때 기록 내용이나 이름은 보내지 않습니다(4-4).
 </div>
 
 <h2>1. 개발자가 수집하는 정보</h2>
-<p>메모칸은 이름·연락처·이메일처럼 이용자를 알아볼 수 있는 정보를 수집하지 않습니다(이용자가 적은 부르는 이름은 2번처럼 기기 안에만 저장합니다).
+<p>메모칸은 이름·연락처·이메일처럼 이용자를 알아볼 수 있는 정보를 수집하지 않습니다. 다만 의견을 보낼 때 이용자가 답장을 받으려고 직접 적은 이메일 주소는 아래 표처럼 받습니다(이용자가 적은 부르는 이름은 2번처럼 기기 안에만 저장합니다).
 개발자는 이용자가 쓴 메모, 할 일, 알람, 일정, 사진, 녹음, 설정값을 어떤 형태로도 전달받지 않습니다.
 사용 통계(분석 도구)도 넣지 않았습니다.</p>
-<p>다만 아래 두 기능은 달성소프트가 운영하는 확인 서버(Supabase 에 둔 서버)와 통신합니다.</p>
+<p>다만 아래 세 기능은 달성소프트가 운영하는 서버(Supabase 에 둔 서버)와 통신합니다.</p>
 <table>
   <tr><th>기능</th><th>서버로 보내는 것</th><th>서버에 남는 것</th></tr>
   <tr><td>하루칸 혜택 확인<br>(하루칸 이용자에게 메모칸을 열어 주는 혜택 코드를 넣었을 때와, 그 뒤 앱을 켤 때)</td>
@@ -73,18 +73,21 @@
   <tr><td>구매 확인<br>(안드로이드에서 메모칸 구독·평생 이용권을 샀을 때, 가짜 결제를 막기 위해)</td>
       <td>상품 이름, Google Play 구매 토큰</td>
       <td>남기지 않습니다. 서버는 Google Play 에 그 구매가 맞는지 묻고 결과만 앱에 돌려줍니다.</td></tr>
+  <tr><td>의견 보내기<br>(이용자가 설정 › 정보 › 의견 보내기에서 직접 쓰고 「보내기」를 눌렀을 때만)</td>
+      <td>의견 종류, 의견 글, 답장 받을 이메일 주소(적은 경우만), 앱 버전, 앱 언어, 운영체제 종류(예: android)</td>
+      <td>보낸 내용과 보낸 시각. 메모·할 일·사진 같은 기록, 기기 번호, 부르는 이름은 보내지 않습니다.</td></tr>
 </table>
 <p>하루칸 앱의 「메모칸 받기」로 메모칸을 설치하면, 처음 켤 때 Google Play 설치 정보에서 혜택 코드를 읽어 자동으로 넣습니다.
 혜택 코드를 쓰지 않으면 혜택 확인 통신은 일어나지 않습니다.
-이 정보는 혜택과 구매를 확인하는 데에만 쓰고, 광고 등 다른 목적에 쓰거나 다른 회사에 넘기지 않습니다.
-혜택 확인에 필요한 동안 보관하며, 지우기를 원하면 혜택 코드를 적어 아래 문의 메일로 보내 주세요.
+혜택·구매 정보는 그 확인에만, 의견은 답장과 앱을 고치는 데에만 쓰며, 광고 등 다른 목적에 쓰거나 다른 회사에 넘기지 않습니다.
+혜택 정보는 혜택 확인에 필요한 동안, 의견은 답장과 반영에 필요한 동안 보관합니다. 지우기를 원하면 혜택 코드 또는 의견을 보낸 날짜를 적어 아래 문의 메일로 보내 주세요.
 서버와 주고받는 내용은 암호화된 연결(HTTPS)로 전송됩니다.</p>
 
 <h2>2. 기기 안에 저장되는 정보</h2>
 <table>
   <tr><th>저장되는 것</th><th>쓰이는 곳</th></tr>
   <tr><td>메모·메모장·책장, 할 일, 알람, 마인드맵</td><td>화면 표시, 검색, 기기 내 알림</td></tr>
-  <tr><td>이용자가 고르거나 찍은 사진, 스캔한 문서</td><td>메모에 첨부</td></tr>
+  <tr><td>이용자가 고르거나 찍은 사진, 스캔한 문서, 메모장 표지로 고른 사진</td><td>메모에 첨부, 메모장 표지</td></tr>
   <tr><td>녹음 파일과 받아쓴 글</td><td>메모에 첨부</td></tr>
   <tr><td>앱 설정(테마, 글꼴, 언어 등), 구독·하루칸 혜택·동기화 체험 상태</td><td>화면 구성, 기능 열기</td></tr>
   <tr><td>부르는 이름(이용자가 적은 경우만)</td><td>홈 인사와 메모 빈칸 안내에 「OO님」으로 표시</td></tr>
@@ -129,7 +132,7 @@
   <tr><td>로그인</td><td>이용자가 「구글 계정 연결」을 누르면 구글 로그인 화면에서 구글이 직접 로그인을 처리합니다. 메모칸은 구글 비밀번호를 보지 않습니다.
       연결한 계정의 이메일 주소와 계정 번호, 드라이브 접근 권한(토큰)은 <strong>그 기기 안에만</strong> 저장해 어느 계정에 연결됐는지 보여 주고 동기화하는 데 씁니다.</td></tr>
   <tr><td>요청하는 권한</td><td><code>drive.file</code>: 메모칸이 만든 파일만 보고 고칠 수 있는 권한입니다. 드라이브의 다른 파일은 보지 않습니다.</td></tr>
-  <tr><td>올라가는 것</td><td>메모·메모장·책장, 할 일, 사진·스캔한 문서·녹음, 내 서식. 이용자의 구글 드라이브 「Memokan」 폴더에 저장됩니다.</td></tr>
+  <tr><td>올라가는 것</td><td>메모·메모장·책장, 할 일, 사진·스캔한 문서·녹음, 메모장 표지 사진, 내 서식. 이용자의 구글 드라이브 「Memokan」 폴더에 저장됩니다.</td></tr>
   <tr><td>잠금(암호화)</td><td>올리기 전에 기기 안에서 이용자가 정한 <strong>동기화 암호</strong>로 잠급니다(AES-256-GCM, 암호에서 PBKDF2-SHA256 으로 열쇠를 만듦).
       구글과 달성소프트는 이 암호를 모르며 잠긴 내용을 읽을 수 없습니다. 암호를 잊으면 드라이브 사본을 지우고 새로 시작해야 합니다.</td></tr>
   <tr><td>올라가지 않는 것</td><td>기기 설정(테마·글꼴·언어), 구독 상태, 메모의 이전 판, 사진 속 글자 인식 결과</td></tr>
@@ -164,7 +167,7 @@
 <p>메모칸은 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
 
 <h2>7. 이용자의 권리</h2>
-<p>개발자가 보관하는 것은 1번의 하루칸 혜택 기기 번호와 확인 기록뿐입니다. 열람이나 삭제를 원하면 혜택 코드를 적어 문의 메일로 보내 주세요.
+<p>개발자가 보관하는 것은 1번의 하루칸 혜택 기기 번호·확인 기록과 이용자가 보낸 의견뿐입니다. 열람이나 삭제를 원하면 혜택 코드 또는 의견을 보낸 날짜를 적어 문의 메일로 보내 주세요.
 기기 안의 기록은 앱 안에서 지우거나 앱을 삭제해 지울 수 있습니다. 구글 드라이브의 동기화 사본은 4-3 의 방법으로 이용자가 직접 지울 수 있습니다.
 구글이 처리하는 광고 관련 정보는 기기의 광고 설정과 구글 계정 설정에서 관리할 수 있습니다.</p>
 
@@ -189,16 +192,16 @@
   is stored on your device, and the developer cannot see it. There is no Memokan account to sign up for.
   If you turn on <strong>sync</strong>, your content is stored in <strong>your own Google Drive</strong>, locked with a password you choose (section 4-3);
   it still does not pass through any Dalseongsoft server.
-  The app talks to a server run by Dalseongsoft <strong>only to verify Harukan perks and purchases</strong>; what is sent and kept is listed in section 1
+  The app talks to a server run by Dalseongsoft <strong>only to verify Harukan perks and purchases and to receive feedback you choose to send</strong>; what is sent and kept is listed in section 1
   (your content is never sent). Ads shown between lists and on the save screen in the Android and iPhone apps are provided by Google (AdMob) and do not appear if you subscribe or have a Harukan perk; subscriptions and purchases are processed by the
   Apple App Store or Google Play.
   The Android app talks to Shorebird's update server to receive small fixes; your content and name are not sent (section 4-4).
 </div>
 
 <h2>1. Data collected by the developer</h2>
-<p>Memokan does not collect information that identifies you, such as your name, contact details, or email (a name you enter for the app to call you by is stored only on your device, as described in section 2).
+<p>Memokan does not collect information that identifies you, such as your name, contact details, or email. The only exception is an email address you enter yourself when sending feedback so we can reply, as shown in the table below (a name you enter for the app to call you by is stored only on your device, as described in section 2).
 The developer never receives your notes, to-dos, alarms, events, photos, recordings, or settings. The app contains no analytics tools.</p>
-<p>Two features, however, talk to a verification server run by Dalseongsoft (hosted on Supabase).</p>
+<p>Three features, however, talk to a server run by Dalseongsoft (hosted on Supabase).</p>
 <table>
   <tr><th>Feature</th><th>Sent to the server</th><th>Kept on the server</th></tr>
   <tr><td>Harukan perk check<br>(when you enter a perk code that unlocks Memokan for Harukan users, and when you open the app afterwards)</td>
@@ -207,18 +210,21 @@ The developer never receives your notes, to-dos, alarms, events, photos, recordi
   <tr><td>Purchase check<br>(on Android, when you buy a Memokan subscription or lifetime pass, to block fake payments)</td>
       <td>The product name and the Google Play purchase token</td>
       <td>Nothing. The server asks Google Play whether the purchase is valid and only returns the answer to the app.</td></tr>
+  <tr><td>Send feedback<br>(only when you write feedback yourself under Settings › About › Send feedback and tap "Send")</td>
+      <td>The feedback type, your message, an email address for a reply (only if you enter one), the app version, the app language, and the operating system type (e.g. android)</td>
+      <td>What you sent and when. Your notes, to-dos, photos and other content, device IDs, and the name the app calls you by are not sent.</td></tr>
 </table>
 <p>If you install Memokan from "Get Memokan" in the Harukan app, the perk code is read from the Google Play install information and entered automatically the first time you open the app.
 If you do not use a perk code, no perk check takes place.
-This information is used only to verify perks and purchases. It is not used for ads or any other purpose and is not given to other companies.
-It is kept for as long as it is needed to verify the perk; to have it deleted, email us with your perk code.
+Perk and purchase information is used only for those checks, and feedback only to reply to you and improve the app. None of it is used for ads or any other purpose, and none of it is given to other companies.
+Perk information is kept for as long as it is needed to verify the perk, and feedback for as long as it is needed to reply and act on it. To have it deleted, email us with your perk code or the date you sent the feedback.
 Data exchanged with the server is sent over an encrypted connection (HTTPS).</p>
 
 <h2>2. Information stored on your device</h2>
 <table>
   <tr><th>What is stored</th><th>Used for</th></tr>
   <tr><td>Notes, notebooks, shelves, to-dos, alarms, mind maps</td><td>Display, search, on-device notifications</td></tr>
-  <tr><td>Photos you pick or take, scanned documents</td><td>Attaching to notes</td></tr>
+  <tr><td>Photos you pick or take, scanned documents, photos you choose as notebook covers</td><td>Attaching to notes, notebook covers</td></tr>
   <tr><td>Audio recordings and transcribed text</td><td>Attaching to notes</td></tr>
   <tr><td>App settings (theme, font, language), subscription, Harukan perk and sync trial status</td><td>Layout and unlocking features</td></tr>
   <tr><td>The name the app calls you by (only if you enter one)</td><td>Greeting on Home and the hint in empty notes</td></tr>
@@ -263,7 +269,7 @@ such as card numbers. The app checks purchase status with the store, and on Andr
   <tr><td>Sign-in</td><td>When you tap "Connect Google account," Google handles the sign-in on its own sign-in page. Memokan never sees your Google password.
       The connected account's email address and account ID, and the Drive access token, are stored <strong>only on that device</strong> to show which account is connected and to sync.</td></tr>
   <tr><td>Permission requested</td><td><code>drive.file</code>: access only to files that Memokan itself created. Memokan does not see any other files in your Drive.</td></tr>
-  <tr><td>What is uploaded</td><td>Notes, notebooks, shelves, to-dos, photos, scanned documents, recordings, and your templates, stored in the "Memokan" folder in your Google Drive.</td></tr>
+  <tr><td>What is uploaded</td><td>Notes, notebooks, shelves, to-dos, photos, scanned documents, recordings, notebook cover photos, and your templates, stored in the "Memokan" folder in your Google Drive.</td></tr>
   <tr><td>Encryption</td><td>Before upload, everything is locked on your device with the <strong>sync password</strong> you choose (AES-256-GCM, with the key derived from your password using PBKDF2-SHA256).
       Neither Google nor Dalseongsoft knows this password or can read the locked content. If you forget the password, you need to delete the Drive copy and start over.</td></tr>
   <tr><td>What is not uploaded</td><td>Device settings (theme, font, language), subscription status, earlier versions of notes, and text recognized in photos</td></tr>
@@ -298,7 +304,7 @@ Details: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">Wh
 <p>Memokan is not directed at children and does not knowingly collect personal data from children.</p>
 
 <h2>7. Your rights</h2>
-<p>The only data the developer keeps is the Harukan perk device IDs and check records in section 1. To access or delete them, email us with your perk code. You can delete on-device
+<p>The only data the developer keeps is the Harukan perk device IDs and check records in section 1 and the feedback you send. To access or delete them, email us with your perk code or the date you sent the feedback. You can delete on-device
 records inside the app or by deleting the app. You can delete the sync copy in your Google Drive yourself as described in 4-3. Ad-related information processed by Google can be managed in your device's ad settings and your Google account.</p>
 
 <h2>8. Changes to this policy</h2>
