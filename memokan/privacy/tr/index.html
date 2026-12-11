@@ -44,14 +44,14 @@
 
 <h1 id="tr">Memokan Gizlilik Politikası</h1>
 <p class="muted">
-  Son güncelleme: 9 Aralık 2026 · Yürürlük tarihi: 9 Aralık 2026<br>
+  Son güncelleme: 11 Aralık 2026 · Yürürlük tarihi: 11 Aralık 2026<br>
   Uygulama: Memokan (메모칸) · Bundle ID / paket adı: <code>com.dalseongsoft.mynote</code> · Geliştirici: Dalseongsoft<br>
   Kapsam: Memokan Android ve iPhone uygulamaları ile Windows PC sürümü
 </p>
 
 <div class="box">
   <strong>Özet</strong><br>
-  Memokan <strong>notlarınızı, görevlerinizi, etkinliklerinizi, fotoğraflarınızı veya ses kayıtlarınızı toplamaz.</strong> Oluşturduğunuz her şey
+  Memokan <strong>notlarınızı, görevlerinizi, etkinliklerinizi, fotoğraflarınızı, ses kayıtlarınızı veya kartvizitlerinizi toplamaz.</strong> Oluşturduğunuz her şey
   cihazınızda saklanır ve geliştirici bunları göremez. Memokan için kaydolmanız gereken bir hesap yoktur.
   <strong>Senkronizasyonu</strong> açarsanız içeriğiniz, belirlediğiniz bir şifreyle kilitlenerek <strong>kendi Google Drive’ınızda</strong> saklanır (bölüm 4-3);
   bu durumda da hiçbir Dalseongsoft sunucusundan geçmez.
@@ -89,10 +89,13 @@ Sunucuyla paylaşılan veriler şifreli bir bağlantı (HTTPS) üzerinden iletil
   <tr><td>Notlar, defterler, raflar, görevler, hatırlatıcılar, zihin haritaları</td><td>Görüntüleme, arama, cihaz içi bildirimler</td></tr>
   <tr><td>Seçtiğiniz veya çektiğiniz fotoğraflar, taranan belgeler, defter kapağı olarak seçtiğiniz fotoğraflar</td><td>Notlara ekleme, defter kapakları</td></tr>
   <tr><td>Ses kayıtları ve bunlardan dönüştürülen metinler</td><td>Notlara ekleme</td></tr>
+  <tr><td>Kartvizitler (kartvizitin fotoğrafı ile onayladığınız ad, şirket, unvan, telefon numarası, e-posta, adres ve diğer alanlar)</td><td>Kartvizitler listesi ve arama, arama yapma, mesaj veya e-posta gönderme, kişilere kaydetme</td></tr>
   <tr><td>Uygulama ayarları (tema, yazı tipi, dil), abonelik, Harukan avantajı ve senkronizasyon deneme süresi durumu</td><td>Ekran düzeni ve özelliklerin kilidini açma</td></tr>
   <tr><td>Uygulamanın size hitap ettiği ad (yalnızca girdiyseniz)</td><td>Ana sayfadaki selamlama ve boş notlardaki ipucu</td></tr>
 </table>
 <p>Uygulama bu adı, ilk açtığınızda bir kez sorar; bu adımı atlayabilir ve yine de tüm özellikleri kullanabilirsiniz. Ad yalnızca cihazınızda saklanır, geliştiriciye hiçbir zaman gönderilmez ve senkronizasyona (4-3) dahil edilmez. Adı istediğiniz zaman Ayarlar › Ad bölümünden değiştirebilir veya silebilirsiniz.</p>
+<p>Bir kartvizitin fotoğrafını çektiğinizde, fotoğraftaki yazılar alanları doldurmak için <strong>cihazınızda</strong> okunur (fotoğrafı nota dönüştürme ve fotoğraflarda yazı arama da aynıdır). Yazı tanıma, cihazda Google ML Kit kullanır; kartvizit fotoğrafları ve tanınan yazılar ne geliştiriciye ne de Google’a gönderilir. ML Kit, çalışabilmek için Google sunucularından modeller ve düzeltmeler indirebilir ve kullanım ile performans istatistiklerini (cihaz ve uygulama bilgileri dahil) Google’a gönderebilir.
+“Kişilere kaydet”e dokunduğunuzda o tek kartvizit, kaydetmeniz için cihazın kişiler uygulamasına aktarılır. Memokan kişiler iznini istemez ve kişilerinizi okumaz. Kartvizitler de notlar gibi yedek dosyalarına ve eşitlemeye (4-3) dahildir.</p>
 <p>Uygulamayı silerseniz bu bilgiler cihazınızdan silinir. Veriler cihazdan yalnızca kendiniz dışa aktardığınızda veya paylaştığınızda ya da senkronizasyonu (4-3) veya otomatik yedekleme klasörünü (5) açtığınızda ve yalnızca seçtiğiniz hedefe çıkar.
 Ancak Android cihaz yedeklemesi (Google hesabı yedeklemesi) açıksa Android, diğer uygulamalarda olduğu gibi Memokan’ın cihazdaki verilerini kendi Google hesabınızın yedeğine dahil edebilir. Bu yedekleme Google tarafından işlenir ve geliştirici bunu göremez.</p>
 
@@ -132,7 +135,7 @@ almaz. Uygulama satın alma durumunu mağaza üzerinden kontrol eder; Android’
   <tr><td>Oturum açma</td><td>“Google hesabını bağla”ya dokunduğunuzda oturum açma işlemini Google kendi oturum açma sayfasında yürütür. Memokan, Google şifrenizi hiçbir zaman görmez.
       Bağlı hesabın e-posta adresi ve hesap kimliği ile Drive erişim jetonu, hangi hesabın bağlı olduğunu göstermek ve senkronizasyon yapmak için <strong>yalnızca o cihazda</strong> saklanır.</td></tr>
   <tr><td>İstenen izin</td><td><code>drive.file</code>: yalnızca Memokan’ın kendi oluşturduğu dosyalara erişim. Memokan, Drive’ınızdaki diğer dosyaları görmez.</td></tr>
-  <tr><td>Yüklenenler</td><td>Notlar, defterler, raflar, görevler, fotoğraflar, taranan belgeler, ses kayıtları, defter kapağı fotoğrafları ve şablonlarınız; bunlar Google Drive’ınızdaki “Memokan” klasöründe saklanır.</td></tr>
+  <tr><td>Yüklenenler</td><td>Notlar, defterler, raflar, görevler, kartvizitler, fotoğraflar, taranan belgeler, ses kayıtları, defter kapağı fotoğrafları ve şablonlarınız; bunlar Google Drive’ınızdaki “Memokan” klasöründe saklanır.</td></tr>
   <tr><td>Şifreleme</td><td>Yüklemeden önce her şey, belirlediğiniz <strong>senkronizasyon şifresiyle</strong> cihazınızda kilitlenir (AES-256-GCM; anahtar, şifrenizden PBKDF2-SHA256 ile türetilir).
       Bu şifreyi Google da Dalseongsoft da bilmez ve kilitli içeriği okuyamaz. Şifrenizi unutursanız Drive’daki kopyayı silip baştan başlamanız gerekir.</td></tr>
   <tr><td>Yüklenmeyenler</td><td>Cihaz ayarları (tema, yazı tipi, dil), abonelik durumu, notların önceki sürümleri ve fotoğraflarda tanınan metinler</td></tr>

@@ -44,14 +44,14 @@
 
 <h1 id="ro">Politica de confidențialitate Memokan</h1>
 <p class="muted">
-  Ultima actualizare: 9 decembrie 2026 · În vigoare de la: 9 decembrie 2026<br>
+  Ultima actualizare: 11 decembrie 2026 · În vigoare de la: 11 decembrie 2026<br>
   Aplicație: Memokan (메모칸) · Bundle ID / nume de pachet: <code>com.dalseongsoft.mynote</code> · Dezvoltator: Dalseongsoft<br>
   Se aplică: aplicațiilor Memokan pentru Android și iPhone și versiunii pentru PC cu Windows
 </p>
 
 <div class="box">
   <strong>Pe scurt</strong><br>
-  Memokan <strong>nu colectează notițele, sarcinile, evenimentele, fotografiile sau înregistrările tale.</strong> Tot ce creezi
+  Memokan <strong>nu colectează notițele, sarcinile, evenimentele, fotografiile, înregistrările sau cărțile de vizită ale tale.</strong> Tot ce creezi
   este stocat pe dispozitivul tău, iar dezvoltatorul nu poate vedea nimic din acest conținut. Pentru Memokan nu trebuie să îți creezi niciun cont.
   Dacă activezi <strong>sincronizarea</strong>, conținutul tău este stocat în <strong>propriul tău Google Drive</strong>, blocat cu o parolă aleasă de tine (secțiunea 4-3);
   nici în acest caz nu trece prin vreun server Dalseongsoft.
@@ -89,10 +89,13 @@ Datele schimbate cu serverul sunt transmise printr-o conexiune criptată (HTTPS)
   <tr><td>Notițe, caiete, rafturi, sarcini, mementouri, hărți mentale</td><td>Afișare, căutare, notificări pe dispozitiv</td></tr>
   <tr><td>Fotografiile pe care le alegi sau le faci, documentele scanate, fotografiile alese drept coperte de caiet</td><td>Atașare la notițe, coperte de caiet</td></tr>
   <tr><td>Înregistrările audio și textul transcris din ele</td><td>Atașare la notițe</td></tr>
+  <tr><td>Cărți de vizită (fotografia cărții și numele, firma, funcția, telefonul, e-mailul, adresa și alte câmpuri pe care le confirmi)</td><td>Lista și căutarea din Cărți de vizită, apeluri, mesaje sau e-mailuri, salvare în contacte</td></tr>
   <tr><td>Setările aplicației (temă, font, limbă), starea abonamentului, a beneficiului Harukan și a perioadei de probă pentru sincronizare</td><td>Aspectul aplicației și deblocarea funcțiilor</td></tr>
   <tr><td>Numele cu care ți se adresează aplicația (doar dacă îl introduci)</td><td>Salutul de pe ecranul Acasă și indicația din notițele goale</td></tr>
 </table>
 <p>Aplicația îți cere acest nume o singură dată, când o deschizi prima dată; poți sări peste acest pas și poți folosi în continuare toate funcțiile. Numele este stocat doar pe dispozitivul tău, nu este trimis niciodată dezvoltatorului și nu este inclus în sincronizare (4-3). Îl poți schimba sau șterge oricând din Setări › Nume.</p>
+<p>Când fotografiezi o carte de vizită, textul din fotografie este citit <strong>pe dispozitivul tău</strong> pentru a completa câmpurile (la fel și la transformarea unei fotografii în notiță și la căutarea textului din fotografii). Recunoașterea textului folosește Google ML Kit pe dispozitiv; fotografiile cărților de vizită și textul recunoscut nu sunt trimise nici dezvoltatorului, nici Google. Pentru a funcționa, ML Kit poate descărca modele și remedieri de pe serverele Google și poate trimite către Google statistici de utilizare și performanță (inclusiv informații despre dispozitiv și aplicație).
+Când atingi „Salvează în contacte”, acea carte de vizită este transmisă aplicației de contacte a dispozitivului ca s-o salvezi tu. Memokan nu cere permisiunea pentru contacte și nu îți citește contactele. La fel ca notițele, cărțile de vizită sunt incluse în fișierele de backup și în sincronizare (4-3).</p>
 <p>Dacă ștergi aplicația, aceste informații sunt șterse de pe dispozitiv. Datele părăsesc dispozitivul doar când le exporți sau le distribui chiar tu ori când activezi sincronizarea (4-3) sau un dosar pentru copii de rezervă automate (5), și doar către destinația pe care o alegi.
 Totuși, dacă backupul dispozitivului Android (backupul în contul Google) este activat, Android poate include datele Memokan de pe dispozitiv în backupul propriului tău cont Google, la fel ca în cazul altor aplicații. Acest backup este gestionat de Google, iar dezvoltatorul nu îl poate vedea.</p>
 
@@ -132,7 +135,7 @@ cum ar fi numerele cardurilor. Aplicația verifică la magazin starea achiziții
   <tr><td>Conectare</td><td>Când atingi „Conectează contul Google”, autentificarea este gestionată de Google, pe propria pagină de conectare. Memokan nu vede niciodată parola contului tău Google.
       Adresa de e-mail și ID-ul contului conectat, precum și tokenul de acces la Drive, sunt stocate <strong>doar pe acel dispozitiv</strong>, pentru a arăta ce cont este conectat și pentru sincronizare.</td></tr>
   <tr><td>Permisiunea solicitată</td><td><code>drive.file</code>: acces doar la fișierele create chiar de Memokan. Memokan nu vede niciun alt fișier din Drive-ul tău.</td></tr>
-  <tr><td>Ce se încarcă</td><td>Notițe, caiete, rafturi, sarcini, fotografii, documente scanate, înregistrări, fotografiile de copertă ale caietelor și șabloanele tale, stocate în dosarul „Memokan” din Google Drive-ul tău.</td></tr>
+  <tr><td>Ce se încarcă</td><td>Notițe, caiete, rafturi, sarcini, cărți de vizită, fotografii, documente scanate, înregistrări, fotografiile de copertă ale caietelor și șabloanele tale, stocate în dosarul „Memokan” din Google Drive-ul tău.</td></tr>
   <tr><td>Criptare</td><td>Înainte de încărcare, totul este blocat pe dispozitivul tău cu <strong>parola de sincronizare</strong> aleasă de tine (AES-256-GCM, cu cheia derivată din parolă prin PBKDF2-SHA256).
       Nici Google, nici Dalseongsoft nu cunosc această parolă și nu pot citi conținutul blocat. Dacă uiți parola, trebuie să ștergi copia din Drive și să o iei de la capăt.</td></tr>
   <tr><td>Ce nu se încarcă</td><td>Setările dispozitivului (temă, font, limbă), starea abonamentului, versiunile anterioare ale notițelor și textul recunoscut în fotografii</td></tr>

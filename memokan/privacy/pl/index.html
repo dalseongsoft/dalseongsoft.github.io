@@ -44,14 +44,14 @@
 
 <h1 id="pl">Polityka prywatności Memokan</h1>
 <p class="muted">
-  Ostatnia aktualizacja: 9 grudnia 2026 · Obowiązuje od: 9 grudnia 2026<br>
+  Ostatnia aktualizacja: 11 grudnia 2026 · Obowiązuje od: 11 grudnia 2026<br>
   Aplikacja: Memokan (메모칸) · Bundle ID / nazwa pakietu: <code>com.dalseongsoft.mynote</code> · Deweloper: Dalseongsoft<br>
   Dotyczy: aplikacji Memokan na Androida i iPhone’a oraz wersji na komputery z systemem Windows
 </p>
 
 <div class="box">
   <strong>Podsumowanie</strong><br>
-  Memokan <strong>nie zbiera Twoich notatek, zadań, wydarzeń, zdjęć ani nagrań.</strong> Wszystko, co tworzysz,
+  Memokan <strong>nie zbiera Twoich notatek, zadań, wydarzeń, zdjęć, nagrań ani wizytówek.</strong> Wszystko, co tworzysz,
   jest zapisywane na Twoim urządzeniu, a deweloper nie ma do tego wglądu. Nie ma konta Memokan, które trzeba zakładać.
   Jeśli włączysz <strong>synchronizację</strong>, Twoje treści są zapisywane na <strong>Twoim własnym Google Drive</strong>, zabezpieczone wybranym przez Ciebie hasłem (punkt 4-3);
   nawet wtedy nie przechodzą przez żaden serwer Dalseongsoft.
@@ -89,10 +89,13 @@ Dane wymieniane z serwerem są przesyłane szyfrowanym połączeniem (HTTPS).</p
   <tr><td>Notatki, notatniki, półki, zadania, przypomnienia, mapy myśli</td><td>Wyświetlanie, wyszukiwanie, powiadomienia na urządzeniu</td></tr>
   <tr><td>Zdjęcia wybrane lub zrobione przez Ciebie, zeskanowane dokumenty, zdjęcia wybrane jako okładki notatników</td><td>Dołączanie do notatek, okładki notatników</td></tr>
   <tr><td>Nagrania dźwiękowe i transkrybowany tekst</td><td>Dołączanie do notatek</td></tr>
+  <tr><td>Wizytówki (zdjęcie wizytówki oraz imię i nazwisko, firma, stanowisko, numer telefonu, e-mail, adres i inne pola, które potwierdzasz)</td><td>Lista i wyszukiwanie w Wizytowniku, dzwonienie, wysyłanie SMS-ów lub e-maili, zapisywanie w kontaktach</td></tr>
   <tr><td>Ustawienia aplikacji (motyw, czcionka, język), stan subskrypcji, bonusu Harukan i okresu próbnego synchronizacji</td><td>Układ ekranu i odblokowywanie funkcji</td></tr>
   <tr><td>Imię, którym zwraca się do Ciebie aplikacja (tylko jeśli je podasz)</td><td>Powitanie na karcie Główna i podpowiedź w pustych notatkach</td></tr>
 </table>
 <p>Aplikacja pyta o to imię jeden raz, przy pierwszym uruchomieniu; możesz to pominąć i nadal korzystać ze wszystkich funkcji. Imię jest zapisywane tylko na Twoim urządzeniu, nigdy nie jest wysyłane do dewelopera i nie jest objęte synchronizacją (4-3). Możesz je w każdej chwili zmienić lub usunąć w Ustawienia › Imię.</p>
+<p>Gdy fotografujesz wizytówkę, tekst ze zdjęcia jest odczytywany <strong>na Twoim urządzeniu</strong>, aby wypełnić pola (tak samo działa zamiana zdjęcia w notatkę i szukanie tekstu na zdjęciach). Rozpoznawanie tekstu korzysta z Google ML Kit na urządzeniu; zdjęcia wizytówek i rozpoznany tekst nie są wysyłane ani do dewelopera, ani do Google. Aby działać, ML Kit może pobierać modele i poprawki z serwerów Google oraz wysyłać do Google statystyki użycia i wydajności (w tym informacje o urządzeniu i aplikacji).
+Po stuknięciu „Zapisz w kontaktach” ta jedna wizytówka jest przekazywana do aplikacji kontaktów na urządzeniu, abyś mógł ją zapisać. Memokan nie prosi o uprawnienie do kontaktów i nie odczytuje Twoich kontaktów. Tak jak notatki, wizytówki są uwzględniane w plikach kopii zapasowej i w synchronizacji (4-3).</p>
 <p>Usunięcie aplikacji usuwa te informacje z urządzenia. Dane opuszczają urządzenie tylko wtedy, gdy samodzielnie je eksportujesz lub udostępniasz albo włączysz synchronizację (4-3) lub folder automatycznej kopii zapasowej (5), i trafiają wyłącznie do wybranego przez Ciebie miejsca.
 Jeśli jednak włączona jest kopia zapasowa urządzenia z Androidem (kopia zapasowa na koncie Google), Android może, tak jak w przypadku innych aplikacji, uwzględnić dane Memokan zapisane na urządzeniu w kopii zapasowej Twojego własnego konta Google. Tę kopię obsługuje Google, a deweloper nie ma do niej wglądu.</p>
 
@@ -132,7 +135,7 @@ takich jak numery kart. Aplikacja sprawdza stan zakupu w sklepie, a na Androidzi
   <tr><td>Logowanie</td><td>Gdy stukniesz „Połącz konto Google”, logowanie obsługuje Google na własnej stronie logowania. Memokan nigdy nie widzi Twojego hasła Google.
       Adres e-mail i identyfikator połączonego konta oraz token dostępu do Drive są zapisywane <strong>tylko na tym urządzeniu</strong>, aby pokazać, które konto jest połączone, i aby synchronizować dane.</td></tr>
   <tr><td>Wymagane uprawnienie</td><td><code>drive.file</code>: dostęp tylko do plików utworzonych przez sam Memokan. Memokan nie widzi żadnych innych plików na Twoim Google Drive.</td></tr>
-  <tr><td>Co jest przesyłane</td><td>Notatki, notatniki, półki, zadania, zdjęcia, zeskanowane dokumenty, nagrania, zdjęcia okładek notatników i Twoje szablony; są zapisywane w folderze „Memokan” na Twoim Google Drive.</td></tr>
+  <tr><td>Co jest przesyłane</td><td>Notatki, notatniki, półki, zadania, wizytówki, zdjęcia, zeskanowane dokumenty, nagrania, zdjęcia okładek notatników i Twoje szablony; są zapisywane w folderze „Memokan” na Twoim Google Drive.</td></tr>
   <tr><td>Szyfrowanie</td><td>Przed przesłaniem wszystko jest zabezpieczane na Twoim urządzeniu wybranym przez Ciebie <strong>hasłem synchronizacji</strong> (AES-256-GCM, z kluczem wyprowadzanym z hasła za pomocą PBKDF2-SHA256).
       Ani Google, ani Dalseongsoft nie znają tego hasła ani nie mogą odczytać zabezpieczonych treści. Jeśli zapomnisz hasła, musisz usunąć kopię na Google Drive i zacząć od nowa.</td></tr>
   <tr><td>Co nie jest przesyłane</td><td>Ustawienia urządzenia (motyw, czcionka, język), stan subskrypcji, wcześniejsze wersje notatek i tekst rozpoznany na zdjęciach</td></tr>

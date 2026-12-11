@@ -44,14 +44,14 @@
 
 <h1 id="nl">Privacybeleid van Memokan</h1>
 <p class="muted">
-  Laatst bijgewerkt: 9 december 2026 · Van kracht: 9 december 2026<br>
+  Laatst bijgewerkt: 11 december 2026 · Van kracht: 11 december 2026<br>
   App: Memokan (메모칸) · Bundle-ID / pakketnaam: <code>com.dalseongsoft.mynote</code> · Ontwikkelaar: Dalseongsoft<br>
   Van toepassing op: de Memokan-apps voor Android en iPhone en de Windows-pc-versie
 </p>
 
 <div class="box">
   <strong>Samenvatting</strong><br>
-  Memokan <strong>verzamelt je notities, taken, afspraken, foto’s en opnamen niet.</strong> Alles wat je maakt,
+  Memokan <strong>verzamelt je notities, taken, afspraken, foto’s, opnamen en visitekaartjes niet.</strong> Alles wat je maakt,
   wordt op je apparaat opgeslagen en de ontwikkelaar kan het niet zien. Er is geen Memokan-account waarvoor je je moet aanmelden.
   Als je <strong>synchroniseren</strong> aanzet, wordt je content opgeslagen in <strong>je eigen Google Drive</strong>, vergrendeld met een wachtwoord dat je zelf kiest (paragraaf 4-3);
   ook dan gaat het niet via een server van Dalseongsoft.
@@ -89,10 +89,13 @@ Gegevens die met de server worden uitgewisseld, worden via een versleutelde verb
   <tr><td>Notities, notitieboeken, planken, taken, herinneringen, mindmaps</td><td>Weergave, zoeken, meldingen op het apparaat</td></tr>
   <tr><td>Foto’s die je kiest of maakt, gescande documenten, foto’s die je als omslag van een notitieboek kiest</td><td>Toevoegen aan notities, omslagen van notitieboeken</td></tr>
   <tr><td>Geluidsopnamen en uitgeschreven tekst</td><td>Toevoegen aan notities</td></tr>
+  <tr><td>Visitekaartjes (de foto van het kaartje en de naam, het bedrijf, de functie, het telefoonnummer, het e-mailadres, het adres en andere velden die je bevestigt)</td><td>De lijst en het zoeken in Visitekaartjes, bellen, sms’en of mailen, opslaan in contacten</td></tr>
   <tr><td>App-instellingen (thema, lettertype, taal), status van abonnement, Harukan-voordeel en proefperiode voor synchroniseren</td><td>Weergave en ontgrendelen van functies</td></tr>
   <tr><td>De naam waarmee de app je aanspreekt (alleen als je er een invult)</td><td>Begroeting op Home en de hint in lege notities</td></tr>
 </table>
 <p>De app vraagt één keer naar deze naam wanneer je de app voor het eerst opent; je kunt dit overslaan en toch alle functies gebruiken. De naam wordt alleen op je apparaat opgeslagen, wordt nooit naar de ontwikkelaar gestuurd en wordt niet meegenomen in de synchronisatie (4-3). Je kunt hem altijd wijzigen of verwijderen via Instellingen › Naam.</p>
+<p>Als je een visitekaartje fotografeert, wordt de tekst in de foto <strong>op je apparaat</strong> gelezen om de velden in te vullen (hetzelfde geldt voor een foto omzetten naar een notitie en tekst zoeken in foto’s). Tekstherkenning gebruikt Google ML Kit op het apparaat; foto’s van kaartjes en de herkende tekst worden niet naar de ontwikkelaar of naar Google gestuurd. Om te werken kan ML Kit modellen en oplossingen van servers van Google downloaden en gebruiks- en prestatiestatistieken (inclusief apparaat- en app-informatie) naar Google sturen.
+Als je op ‘Opslaan in contacten’ tikt, wordt dat ene kaartje doorgegeven aan de contacten-app van het apparaat zodat je het kunt opslaan. Memokan vraagt geen toestemming voor contacten en leest je contacten niet. Net als notities worden visitekaartjes meegenomen in back-upbestanden en in synchronisatie (4-3).</p>
 <p>Als je de app verwijdert, wordt deze informatie van je apparaat verwijderd. Gegevens verlaten het apparaat alleen als je ze zelf exporteert of deelt, of synchroniseren (4-3) of een automatische back-upmap (5) aanzet, en dan alleen naar de bestemming die je kiest.
 Als de Android-apparaatback-up (back-up in je Google-account) aanstaat, kan Android de gegevens van Memokan op je apparaat echter, net als bij andere apps, opnemen in de back-up van je eigen Google-account. Die back-up wordt door Google verwerkt en de ontwikkelaar kan hem niet zien.</p>
 
@@ -132,7 +135,7 @@ zoals kaartnummers. De app controleert de aankoopstatus bij de store en voert op
   <tr><td>Inloggen</td><td>Als je op ‘Google-account koppelen’ tikt, regelt Google het inloggen op zijn eigen inlogpagina. Memokan ziet je Google-wachtwoord nooit.
       Het e-mailadres en de account-ID van het gekoppelde account en het toegangstoken voor Drive worden <strong>alleen op dat apparaat</strong> opgeslagen, om te tonen welk account is gekoppeld en om te synchroniseren.</td></tr>
   <tr><td>Gevraagde toestemming</td><td><code>drive.file</code>: alleen toegang tot bestanden die Memokan zelf heeft gemaakt. Memokan ziet geen andere bestanden in je Drive.</td></tr>
-  <tr><td>Wat wordt geüpload</td><td>Notities, notitieboeken, planken, taken, foto’s, gescande documenten, opnamen, omslagfoto’s van notitieboeken en je sjablonen, opgeslagen in de map ‘Memokan’ in je Google Drive.</td></tr>
+  <tr><td>Wat wordt geüpload</td><td>Notities, notitieboeken, planken, taken, visitekaartjes, foto’s, gescande documenten, opnamen, omslagfoto’s van notitieboeken en je sjablonen, opgeslagen in de map ‘Memokan’ in je Google Drive.</td></tr>
   <tr><td>Versleuteling</td><td>Vóór het uploaden wordt alles op je apparaat vergrendeld met het <strong>synchronisatiewachtwoord</strong> dat je kiest (AES-256-GCM, met een sleutel die met PBKDF2-SHA256 uit je wachtwoord wordt afgeleid).
       Google noch Dalseongsoft kent dit wachtwoord of kan de vergrendelde inhoud lezen. Als je het wachtwoord vergeet, moet je de kopie in Drive verwijderen en opnieuw beginnen.</td></tr>
   <tr><td>Wat niet wordt geüpload</td><td>Apparaatinstellingen (thema, lettertype, taal), abonnementsstatus, eerdere versies van notities en tekst die in foto’s is herkend</td></tr>

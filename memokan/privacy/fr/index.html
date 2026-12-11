@@ -44,14 +44,14 @@
 
 <h1 id="fr">Politique de confidentialité de Memokan</h1>
 <p class="muted">
-  Dernière mise à jour : 9 décembre 2026 · Entrée en vigueur : 9 décembre 2026<br>
+  Dernière mise à jour : 11 décembre 2026 · Entrée en vigueur : 11 décembre 2026<br>
   Application : Memokan (메모칸) · Bundle ID / nom du package : <code>com.dalseongsoft.mynote</code> · Développeur : Dalseongsoft<br>
   Champ d’application : les applications Memokan pour Android et iPhone, et la version pour PC Windows
 </p>
 
 <div class="box">
   <strong>En résumé</strong><br>
-  Memokan <strong>ne collecte pas vos notes, tâches, événements, photos ni enregistrements.</strong> Tout ce que vous créez
+  Memokan <strong>ne collecte pas vos notes, tâches, événements, photos, enregistrements ni cartes de visite.</strong> Tout ce que vous créez
   est stocké sur votre appareil, et le développeur ne peut pas le consulter. Memokan ne nécessite ni inscription ni compte.
   Si vous activez la <strong>synchronisation</strong>, votre contenu est stocké dans <strong>votre propre Google Drive</strong>, protégé par un mot de passe que vous choisissez (section 4-3) ;
   même dans ce cas, il ne transite par aucun serveur de Dalseongsoft.
@@ -89,10 +89,13 @@ Les données échangées avec le serveur sont transmises via une connexion chiff
   <tr><td>Notes, carnets, étagères, tâches, rappels, cartes mentales</td><td>Affichage, recherche, notifications sur l’appareil</td></tr>
   <tr><td>Photos que vous choisissez ou prenez, documents scannés, photos choisies comme couverture de carnet</td><td>Pièces jointes aux notes, couvertures de carnets</td></tr>
   <tr><td>Enregistrements audio et texte transcrit</td><td>Pièces jointes aux notes</td></tr>
+  <tr><td>Cartes de visite (la photo de la carte et le nom, la société, le poste, le téléphone, l’e-mail, l’adresse et les autres champs que vous confirmez)</td><td>La liste et la recherche des Cartes de visite, appeler, envoyer un SMS ou un e-mail, enregistrer dans les contacts</td></tr>
   <tr><td>Paramètres de l’application (thème, police, langue), état de l’abonnement, de l’avantage Harukan et de l’essai de la synchronisation</td><td>Mise en page et déblocage des fonctionnalités</td></tr>
   <tr><td>Le prénom par lequel l’application vous appelle (uniquement si vous en saisissez un)</td><td>Message d’accueil sur l’écran Accueil et indication dans les notes vides</td></tr>
 </table>
 <p>L’application vous demande ce prénom une seule fois, à la première ouverture ; vous pouvez passer cette étape et utiliser malgré tout toutes les fonctionnalités. Le prénom est enregistré uniquement sur votre appareil, n’est jamais envoyé au développeur et n’est pas inclus dans la synchronisation (4-3). Vous pouvez le modifier ou le supprimer à tout moment dans Paramètres › Prénom.</p>
+<p>Lorsque vous photographiez une carte de visite, le texte de la photo est lu <strong>sur votre appareil</strong> pour remplir les champs (il en va de même pour la conversion d’une photo en note et la recherche de texte dans les photos). La reconnaissance de texte utilise Google ML Kit sur l’appareil ; les photos des cartes et le texte reconnu ne sont envoyés ni au développeur ni à Google. Pour fonctionner, ML Kit peut télécharger des modèles et des correctifs depuis les serveurs de Google et envoyer à Google des statistiques d’utilisation et de performances (y compris des informations sur l’appareil et l’application).
+En touchant « Enregistrer dans les contacts », cette carte est transmise à l’application Contacts de l’appareil pour que vous l’enregistriez. Memokan ne demande pas l’autorisation d’accès aux contacts et ne lit pas vos contacts. Comme les notes, les cartes de visite sont incluses dans les fichiers de sauvegarde et dans la synchronisation (4-3).</p>
 <p>La suppression de l’application efface ces informations de votre appareil. Les données ne quittent l’appareil que si vous les exportez ou les partagez vous-même, ou si vous activez la synchronisation (4-3) ou un dossier de sauvegarde automatique (5), et uniquement vers la destination que vous choisissez.
 Toutefois, si la sauvegarde de l’appareil Android (sauvegarde du compte Google) est activée, Android peut inclure les données de Memokan stockées sur l’appareil dans la sauvegarde de votre propre compte Google, comme il le fait pour les autres applications. Cette sauvegarde est gérée par Google, et le développeur ne peut pas la consulter.</p>
 
@@ -132,7 +135,7 @@ comme les numéros de carte. L’application vérifie l’état des achats aupr�
   <tr><td>Connexion</td><td>Lorsque vous appuyez sur « Connecter un compte Google », Google gère lui-même la connexion sur sa propre page de connexion. Memokan ne voit jamais votre mot de passe Google.
       L’adresse e-mail et l’identifiant du compte connecté, ainsi que le jeton d’accès à Drive, sont stockés <strong>uniquement sur cet appareil</strong> afin d’indiquer quel compte est connecté et de synchroniser.</td></tr>
   <tr><td>Autorisation demandée</td><td><code>drive.file</code> : accès uniquement aux fichiers créés par Memokan lui-même. Memokan ne voit aucun autre fichier de votre Drive.</td></tr>
-  <tr><td>Données envoyées</td><td>Notes, carnets, étagères, tâches, photos, documents scannés, enregistrements, photos de couverture des carnets et vos modèles, stockés dans le dossier « Memokan » de votre Google Drive.</td></tr>
+  <tr><td>Données envoyées</td><td>Notes, carnets, étagères, tâches, cartes de visite, photos, documents scannés, enregistrements, photos de couverture des carnets et vos modèles, stockés dans le dossier « Memokan » de votre Google Drive.</td></tr>
   <tr><td>Chiffrement</td><td>Avant l’envoi, tout est verrouillé sur votre appareil avec le <strong>mot de passe de synchronisation</strong> que vous choisissez (AES-256-GCM, la clé étant dérivée de votre mot de passe avec PBKDF2-SHA256).
       Ni Google ni Dalseongsoft ne connaissent ce mot de passe ni ne peuvent lire le contenu verrouillé. Si vous oubliez le mot de passe, vous devrez supprimer la copie sur Drive et repartir de zéro.</td></tr>
   <tr><td>Données non envoyées</td><td>Paramètres de l’appareil (thème, police, langue), état de l’abonnement, versions antérieures des notes et texte reconnu dans les photos</td></tr>
