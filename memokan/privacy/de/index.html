@@ -44,27 +44,27 @@
 
 <h1 id="de">Datenschutzerklärung für Memokan</h1>
 <p class="muted">
-  Zuletzt aktualisiert: 11. Dezember 2026 · Gültig ab: 11. Dezember 2026<br>
+  Zuletzt aktualisiert: 12. Dezember 2026 · Gültig ab: 12. Dezember 2026<br>
   App: Memokan (메모칸) · Bundle-ID / Paketname: <code>com.dalseongsoft.mynote</code> · Entwickler: Dalseongsoft<br>
   Gilt für: die Memokan-Apps für Android und iPhone sowie die Windows-PC-Version
 </p>
 
 <div class="box">
   <strong>Zusammenfassung</strong><br>
-  Memokan <strong>erfasst deine Notizen, Aufgaben, Termine, Fotos, Aufnahmen und Visitenkarten nicht.</strong> Alles, was du erstellst,
+  Memokan <strong>erfasst deine Notizen, Aufgaben, Termine, Fotos, Aufnahmen und Visitenkarten nicht.</strong> Die einzige Ausnahme ist Notiztext, den du mit dem <strong>KI-Assistenten</strong> senden möchtest: Er wird zur Verarbeitung gesendet, und Dalseongsoft speichert ihn nicht (Abschnitt 4-5). Alles, was du erstellst,
   wird auf deinem Gerät gespeichert, und der Entwickler kann es nicht sehen. Es gibt kein Memokan-Konto, für das du dich registrieren müsstest.
   Wenn du die <strong>Synchronisierung</strong> einschaltest, werden deine Inhalte in <strong>deinem eigenen Google Drive</strong> gespeichert, gesperrt mit einem Passwort, das du selbst festlegst (Abschnitt 4-3);
   auch dann laufen sie über keinen Server von Dalseongsoft.
-  Die App kommuniziert mit einem von Dalseongsoft betriebenen Server <strong>nur, um Harukan-Vorteile und Käufe zu prüfen und Feedback zu empfangen, das du selbst sendest</strong>; was dabei gesendet und gespeichert wird, steht in Abschnitt 1
-  (deine Inhalte werden nie gesendet). Die Werbung zwischen Listeneinträgen und auf dem Speicherbildschirm der Android- und iPhone-Apps stammt von Google (AdMob) und erscheint nicht, wenn du ein Abo oder einen Harukan-Vorteil hast; Abos und Käufe werden über den
+  Die App kommuniziert mit einem von Dalseongsoft betriebenen Server <strong>nur, um Harukan-Vorteile und Käufe zu prüfen, Feedback zu empfangen, das du selbst sendest, und wenn du den KI-Assistenten nutzt</strong>; was dabei gesendet und gespeichert wird, steht in Abschnitt 1
+  (außer dem Text, den du im KI-Assistenten auswählst, werden deine Inhalte nie gesendet). Text für den KI-Assistenten wird von der Claude API von Anthropic in den USA verarbeitet (Abschnitt 4-5). Die Werbung zwischen Listeneinträgen und auf dem Speicherbildschirm der Android- und iPhone-Apps stammt von Google (AdMob) und erscheint nicht, wenn du ein Abo oder einen Harukan-Vorteil hast; Abos und Käufe werden über den
   Apple App Store oder Google Play abgewickelt.
   Die Android-App kommuniziert mit dem Update-Server von Shorebird, um kleine Korrekturen zu erhalten; deine Inhalte und dein Name werden dabei nicht gesendet (Abschnitt 4-4).
 </div>
 
 <h2>1. Vom Entwickler erhobene Daten</h2>
 <p>Memokan erhebt keine Informationen, die dich identifizieren, etwa deinen Namen, deine Kontaktdaten oder deine E-Mail-Adresse. Die einzige Ausnahme ist eine E-Mail-Adresse, die du beim Senden von Feedback selbst eingibst, damit wir dir antworten können, wie in der Tabelle unten aufgeführt (ein Name, mit dem dich die App ansprechen soll, wird nur auf deinem Gerät gespeichert, wie in Abschnitt 2 beschrieben).
-Der Entwickler erhält niemals deine Notizen, Aufgaben, Erinnerungen, Termine, Fotos, Aufnahmen oder Einstellungen. Die App enthält keine Analysetools.</p>
-<p>Drei Funktionen kommunizieren jedoch mit einem von Dalseongsoft betriebenen Server (gehostet bei Supabase).</p>
+Der Entwickler erhält niemals deine Notizen, Aufgaben, Erinnerungen, Termine, Fotos, Aufnahmen oder Einstellungen. Die einzige Ausnahme ist der KI-Assistent: Wenn du ihn nutzt, wird der Notiztext, den du auswählst, zur Verarbeitung über den Server gesendet, und der Server von Dalseongsoft speichert ihn nicht (siehe Tabelle unten und Abschnitt 4-5). Die App enthält keine Analysetools.</p>
+<p>Vier Funktionen kommunizieren jedoch mit einem von Dalseongsoft betriebenen Server (gehostet bei Supabase).</p>
 <table>
   <tr><th>Funktion</th><th>An den Server gesendet</th><th>Auf dem Server gespeichert</th></tr>
   <tr><td>Prüfung des Harukan-Vorteils<br>(wenn du einen Vorteilscode eingibst, der Memokan für Harukan-Nutzer freischaltet, und wenn du die App danach öffnest)</td>
@@ -76,11 +76,14 @@ Der Entwickler erhält niemals deine Notizen, Aufgaben, Erinnerungen, Termine, F
   <tr><td>Feedback senden<br>(nur wenn du selbst unter Einstellungen › Info › Feedback senden eine Nachricht schreibst und auf „Feedback senden“ tippst)</td>
       <td>Die Art des Feedbacks, deine Nachricht, eine E-Mail-Adresse für eine Antwort (nur wenn du eine eingibst), die App-Version, die App-Sprache und der Typ des Betriebssystems (z. B. android)</td>
       <td>Was du gesendet hast und wann. Deine Notizen, Aufgaben, Fotos und anderen Inhalte, Geräte-IDs und der Name, mit dem dich die App anspricht, werden nicht gesendet.</td></tr>
+  <tr><td>KI-Assistent<br>(nur wenn du im Bearbeitungsbildschirm einer Notiz auf die KI-Taste tippst und zustimmst, Abschnitt 4-5)</td>
+      <td>Der Notiztext, den du markierst (ist nichts markiert, der Text dieser Notiz), die gewählte Aufgabe (überarbeiten, zusammenfassen oder Aufgaben herausziehen), die App-Sprache, das heutige Datum und der Wochentag, die von der App erstellte Geräte-ID sowie bei Abonnenten und Nutzern mit Harukan-Vorteil die Kaufbestätigungsdaten oder der Vorteilscode</td>
+      <td>Text und KI-Ergebnis werden nicht gespeichert. Gespeichert werden nur die Anzahl der Nutzungen im laufenden Monat pro Geräte-ID, Nutzungsprotokolle wie Art der Aufgabe, Ergebnis (erfolgreich oder nicht), Textmenge (Anzahl der Tokens) und Modellname sowie die als Hash (nicht umkehrbarer Wert) gespeicherten Kaufbestätigungsdaten; all das wird nach 1 Jahr gelöscht.</td></tr>
 </table>
 <p>Wenn du Memokan über „Memokan holen“ in der Harukan-App installierst, wird der Vorteilscode aus den Installationsinformationen von Google Play gelesen und beim ersten Öffnen der App automatisch eingetragen.
 Wenn du keinen Vorteilscode verwendest, findet keine Vorteilsprüfung statt.
-Vorteils- und Kaufinformationen werden nur für diese Prüfungen verwendet, Feedback nur, um dir zu antworten und die App zu verbessern. Nichts davon wird für Werbung oder andere Zwecke verwendet, und nichts davon wird an andere Unternehmen weitergegeben.
-Vorteilsinformationen werden so lange gespeichert, wie sie für die Prüfung des Vorteils nötig sind, Feedback so lange, wie es für eine Antwort und die Umsetzung nötig ist. Wenn du die Löschung wünschst, schreib uns eine E-Mail mit deinem Vorteilscode oder dem Datum, an dem du das Feedback gesendet hast.
+Vorteils- und Kaufinformationen werden nur für diese Prüfungen verwendet, Feedback nur, um dir zu antworten und die App zu verbessern, und Daten des KI-Assistenten nur, um das Ergebnis zu erzeugen und zurückzugeben sowie Gratis-Nutzungen, Nutzungsgrenzen und Abos zu prüfen. Nichts davon wird für Werbung oder andere Zwecke verwendet, und abgesehen von der Verarbeitung des KI-Assistenten-Texts durch Anthropic in unserem Auftrag (Abschnitt 4-5) wird nichts davon an andere Unternehmen weitergegeben.
+Vorteilsinformationen werden so lange gespeichert, wie sie für die Prüfung des Vorteils nötig sind, Feedback so lange, wie es für eine Antwort und die Umsetzung nötig ist, und Nutzungsprotokolle des KI-Assistenten 1 Jahr lang. Wenn du die Löschung wünschst, schreib uns eine E-Mail mit deinem Vorteilscode oder dem Datum, an dem du das Feedback gesendet hast.
 Daten, die mit dem Server ausgetauscht werden, werden über eine verschlüsselte Verbindung (HTTPS) übertragen.</p>
 
 <h2>2. Auf deinem Gerät gespeicherte Informationen</h2>
@@ -90,12 +93,13 @@ Daten, die mit dem Server ausgetauscht werden, werden über eine verschlüsselte
   <tr><td>Fotos, die du auswählst oder aufnimmst, gescannte Dokumente, Fotos, die du als Notizbuch-Einband auswählst</td><td>Anhängen an Notizen, Notizbuch-Einbände</td></tr>
   <tr><td>Audioaufnahmen und transkribierter Text</td><td>Anhängen an Notizen</td></tr>
   <tr><td>Visitenkarten (das Foto der Karte sowie Name, Firma, Position, Telefonnummer, E-Mail, Adresse und weitere Felder, die du bestätigst)</td><td>Liste und Suche der Visitenkarten, anrufen, SMS oder E-Mail senden, in Kontakten speichern</td></tr>
+  <tr><td>Welche Karte mit welchem Kontakt verknüpft ist (nur wenn du „Mit Kontakten abgleichen“ einschaltest)</td><td>Den verknüpften Kontakt mit aktualisieren, wenn du eine Karte speicherst oder bearbeitest</td></tr>
   <tr><td>App-Einstellungen (Design, Schriftart, Sprache), Status von Abo, Harukan-Vorteil und Synchronisierungs-Testphase</td><td>Darstellung und Freischalten von Funktionen</td></tr>
   <tr><td>Der Name, mit dem dich die App anspricht (nur wenn du einen eingibst)</td><td>Begrüßung auf der Startseite und Hinweis in leeren Notizen</td></tr>
 </table>
 <p>Die App fragt beim ersten Öffnen einmal nach diesem Namen; du kannst die Frage überspringen und trotzdem alle Funktionen nutzen. Der Name wird nur auf deinem Gerät gespeichert, nie an den Entwickler gesendet und nicht in die Synchronisierung (4-3) einbezogen. Du kannst ihn jederzeit unter Einstellungen › Name ändern oder löschen.</p>
 <p>Wenn du eine Visitenkarte fotografierst, wird der Text im Foto <strong>auf deinem Gerät</strong> gelesen, um die Felder auszufüllen (dasselbe gilt für „Foto in Notiz umwandeln“ und die Textsuche in Fotos). Die Texterkennung nutzt Google ML Kit auf dem Gerät; Kartenfotos und erkannter Text werden weder an den Entwickler noch an Google gesendet. Damit es funktioniert, kann ML Kit Modelle und Korrekturen von Google-Servern herunterladen und Nutzungs- und Leistungsstatistiken (einschließlich Geräte- und App-Informationen) an Google senden.
-Wenn du auf „In Kontakten speichern“ tippst, wird diese eine Karte an die Kontakte-App des Geräts übergeben, damit du sie speichern kannst. Memokan fragt nicht nach der Kontakte-Berechtigung und liest deine Kontakte nicht. Wie Notizen sind Visitenkarten in Sicherungsdateien und in der Synchronisierung (4-3) enthalten.</p>
+Wenn du unter Visitenkarten „Mit Kontakten abgleichen“ einschaltest, fragt Memokan in diesem Moment nach der Kontakte-Berechtigung. Ist die Option an, fügt Memokan deine Karten zu den Kontakten des Geräts hinzu und aktualisiert den Kontakt jedes Mal mit, wenn du eine Karte speicherst oder bearbeitest. Um zu prüfen, ob dieselbe Person schon vorhanden ist, kann Memokan auch die Kontakte des Geräts lesen. Welche Karte mit welchem Kontakt verknüpft ist, wird nur auf deinem Gerät gespeichert, und Kontaktdaten verlassen das Gerät nie. Wenn du eine Karte löschst, wird der Kontakt nicht gelöscht. Ist die Option aus, fragt Memokan nicht nach der Kontakte-Berechtigung, und „In Kontakten speichern“ übergibt eine einzelne Karte an die Kontakte-App, damit du sie selbst speicherst. Wie Notizen sind Visitenkarten in Sicherungsdateien und in der Synchronisierung (4-3) enthalten.</p>
 <p>Wenn du die App löschst, werden diese Informationen von deinem Gerät gelöscht. Daten verlassen das Gerät nur, wenn du sie selbst exportierst oder teilst oder die Synchronisierung (4-3) bzw. einen automatischen Backup-Ordner (5) einschaltest, und nur an das Ziel, das du auswählst.
 Wenn jedoch die Android-Gerätesicherung (Sicherung im Google-Konto) aktiviert ist, kann Android die auf dem Gerät gespeicherten Daten von Memokan wie bei anderen Apps in die Sicherung deines eigenen Google-Kontos aufnehmen. Diese Sicherung wird von Google verwaltet, und der Entwickler kann sie nicht einsehen.</p>
 
@@ -107,6 +111,7 @@ Wenn jedoch die Android-Gerätesicherung (Sicherung im Google-Konto) aktiviert i
   <tr><td>Mikrofon</td><td>Eine Aufnahme anhängen oder diktieren</td></tr>
   <tr><td>Spracherkennung</td><td>Gesprochenes in Text umwandeln</td></tr>
   <tr><td>Kalender</td><td>Termine aus dem Kalender deines Geräts im Memokan-Kalender anzeigen und Aufgaben oder Notizen als Termine hinzufügen</td></tr>
+  <tr><td>Kontakte (lesen und schreiben)</td><td>Wenn du unter Visitenkarten „Mit Kontakten abgleichen“ einschaltest, um Karten zu den Kontakten hinzuzufügen und sie zu aktualisieren (auch Lesen, um zu prüfen, ob dieselbe Person schon vorhanden ist)</td></tr>
   <tr><td>Benachrichtigungen</td><td>Benachrichtigungen für Erinnerungen und Aufgaben</td></tr>
 </table>
 <p>Jede Berechtigung wird erst angefragt, wenn du die jeweilige Funktion zum ersten Mal nutzt. Wenn du sie ablehnst, funktioniert der Rest der App weiterhin. Inhalte, die über diese Berechtigungen gelesen werden, verlassen das Gerät nicht.</p>
@@ -153,9 +158,24 @@ wenn eine Korrektur heruntergeladen oder angewendet wird (oder dies fehlschlägt
 Dein Name, deine Notizen oder andere Inhalte, Hardware-IDs, die Werbe-ID und dein Standort werden nicht gesendet. Diese Informationen werden nur verwendet, um Korrekturen auszuliefern und Installationen zu zählen.
 Details: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">What Shorebird Collects</a></p>
 
+<h3>4-5. KI-Assistent (Anthropic Claude, nur mit deiner Zustimmung)</h3>
+<p>Der KI-Assistent wird nur verwendet, wenn du im Bearbeitungsbildschirm einer Notiz auf die KI-Taste tippst und zustimmst. Bei der ersten Nutzung bittet die App um deine Einwilligung in die Erhebung und Nutzung personenbezogener Daten. Wenn du nicht zustimmst, wird nichts gesendet, und alle anderen Funktionen bleiben nutzbar. Tippst du erneut auf die KI-Taste, ohne zugestimmt zu haben, erscheint das Einwilligungsfenster wieder.</p>
+<table>
+  <tr><th>Punkt</th><th>Details</th></tr>
+  <tr><td>Was gesendet wird</td><td>Der Notiztext, den du markierst (ist nichts markiert, der Text dieser Notiz). Fotos, Aufnahmen, Anhänge, andere Notizen und gesperrte Notizen werden nicht gesendet.</td></tr>
+  <tr><td>Was zusätzlich gesendet wird</td><td>Die gewählte Aufgabe (überarbeiten, zusammenfassen oder Aufgaben herausziehen), die App-Sprache, das heutige Datum und der Wochentag (zur Berechnung von Aufgabendaten), die von der App erstellte Geräte-ID (zum Zählen der Gratis-Nutzungen) sowie bei Abonnenten und Nutzern mit Harukan-Vorteil die Kaufbestätigungsdaten oder der Vorteilscode</td></tr>
+  <tr><td>Zweck</td><td>Überarbeiteten Text, Zusammenfassungen und herausgezogene Aufgaben erzeugen und zurückgeben; Gratis-Nutzungen (5 pro Monat) und Nutzungsgrenzen verwalten; Abos prüfen</td></tr>
+  <tr><td>Auftragsverarbeitung und Übermittlung ins Ausland</td><td>Der Text läuft über eine Serverfunktion von Dalseongsoft (Supabase) und wird zur Verarbeitung an die Claude API von <strong>Anthropic, PBC (USA)</strong> (privacy@anthropic.com) gesendet, die wir mit der KI-Verarbeitung beauftragt haben. Wann und wie: bei jedem Tippen auf die KI-Taste, über eine verschlüsselte Verbindung (HTTPS).
+      Anthropic verwendet über die API erhaltene Texte und Ergebnisse nicht zum Training und löscht sie innerhalb von 30 Tagen nach Erhalt (zur Prüfung von Verstößen gegen die Nutzungsrichtlinien oder wenn es gesetzlich vorgeschrieben ist, kann Anthropic sie länger aufbewahren).</td></tr>
+  <tr><td>Speicherung</td><td>Der Server von Dalseongsoft speichert weder den Text noch das KI-Ergebnis. Er speichert nur die Anzahl der Nutzungen im laufenden Monat pro Geräte-ID und Nutzungsprotokolle wie Art der Aufgabe, Ergebnis (erfolgreich oder nicht), Textmenge (Anzahl der Tokens) und Modellname; Kaufbestätigungsdaten werden nur als Hash (nicht umkehrbarer Wert) gespeichert. Diese Protokolle werden nach 1 Jahr gelöscht.</td></tr>
+  <tr><td>Melden</td><td>Wenn du unter einer KI-Antwort auf „Melden“ tippst, werden diese KI-Antwort und dein Grund wie Feedback an Dalseongsoft gesendet (nur wenn du tippst).</td></tr>
+  <tr><td>Recht auf Ablehnung</td><td>Du kannst die Einwilligung verweigern. Dann ist nur der KI-Assistent nicht verfügbar.</td></tr>
+</table>
+
 <h2>5. Windows-PC-Version</h2>
 <p>Alles oben Gesagte gilt auch für die PC-Version, mit folgenden Ergänzungen und Unterschieden:</p>
 <ul>
+  <li>Der KI-Assistent (4-5) und die Verknüpfung von Visitenkarten mit Kontakten sind in der PC-Version nicht enthalten. Die PC-Version sendet keine Texte an einen KI-Anbieter und greift nicht auf Kontakte zu.</li>
   <li>Deine Inhalte werden in deinem Benutzerordner auf diesem PC (<code>%APPDATA%\Dalseongsoft\Memokan</code>) gespeichert und bleiben dort, auch wenn du das Programm deinstallierst.</li>
   <li>Es gibt keine Werbung und keine Zahlungen und weder Prüfungen von Harukan-Vorteilen noch Kaufprüfungen.</li>
   <li>Erinnerungen werden nur auf diesem PC als Windows-Benachrichtigungen angezeigt. PDFs und Ausdrucke werden auf dem PC mit dem dort bereits installierten Microsoft Edge erstellt, ohne dass ein Fenster geöffnet wird.</li>
@@ -170,7 +190,7 @@ Details: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">Wh
 <p>Memokan richtet sich nicht an Kinder und erhebt nicht wissentlich personenbezogene Daten von Kindern.</p>
 
 <h2>7. Deine Rechte</h2>
-<p>Die einzigen Daten, die der Entwickler speichert, sind die Geräte-IDs und Prüfprotokolle zu Harukan-Vorteilen aus Abschnitt 1 sowie das Feedback, das du sendest. Wenn du sie einsehen oder löschen lassen möchtest, schreib uns eine E-Mail mit deinem Vorteilscode oder dem Datum, an dem du das Feedback gesendet hast. Daten auf dem Gerät
+<p>Die einzigen Daten, die der Entwickler speichert, sind die Geräte-IDs und Prüfprotokolle zu Harukan-Vorteilen aus Abschnitt 1, das Feedback, das du sendest, sowie Nutzungsprotokolle des KI-Assistenten (ohne Text und KI-Ergebnisse, Löschung nach 1 Jahr). Wenn du sie einsehen oder löschen lassen möchtest, schreib uns eine E-Mail mit deinem Vorteilscode oder dem Datum, an dem du das Feedback gesendet hast. Daten auf dem Gerät
 kannst du in der App oder durch Löschen der App entfernen. Die Synchronisierungskopie in deinem Google Drive kannst du wie in 4-3 beschrieben selbst löschen. Werbebezogene Informationen, die Google verarbeitet, kannst du in den Werbeeinstellungen deines Geräts und in deinem Google-Konto verwalten.</p>
 
 <h2>8. Änderungen dieser Erklärung</h2>
