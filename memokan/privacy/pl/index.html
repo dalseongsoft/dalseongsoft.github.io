@@ -44,7 +44,7 @@
 
 <h1 id="pl">Polityka prywatności Memokan</h1>
 <p class="muted">
-  Ostatnia aktualizacja: 12 grudnia 2026 · Obowiązuje od: 12 grudnia 2026<br>
+  Ostatnia aktualizacja: 16 grudnia 2026 · Obowiązuje od: 16 grudnia 2026<br>
   Aplikacja: Memokan (메모칸) · Bundle ID / nazwa pakietu: <code>com.dalseongsoft.mynote</code> · Deweloper: Dalseongsoft<br>
   Dotyczy: aplikacji Memokan na Androida i iPhone’a oraz wersji na komputery z systemem Windows
 </p>
@@ -55,7 +55,7 @@
   jest zapisywane na Twoim urządzeniu, a deweloper nie ma do tego wglądu. Nie ma konta Memokan, które trzeba zakładać.
   Jeśli włączysz <strong>synchronizację</strong>, Twoje treści są zapisywane na <strong>Twoim własnym Google Drive</strong>, zabezpieczone wybranym przez Ciebie hasłem (punkt 4-3);
   nawet wtedy nie przechodzą przez żaden serwer Dalseongsoft.
-  Aplikacja łączy się z serwerem prowadzonym przez Dalseongsoft <strong>wyłącznie w celu sprawdzenia bonusów Harukan i zakupów, odebrania opinii, które wysyłasz z własnej inicjatywy, oraz gdy korzystasz z asystenta AI</strong>; co jest wtedy wysyłane i przechowywane, opisano w punkcie 1
+  Aplikacja łączy się z serwerem prowadzonym przez Dalseongsoft <strong>wyłącznie w celu sprawdzenia bonusów Harukan i zakupów, odebrania opinii, które wysyłasz z własnej inicjatywy, gdy korzystasz z asystenta AI oraz w celu wysłania statystyk użycia (można je wyłączyć w Ustawieniach)</strong>; co jest wtedy wysyłane i przechowywane, opisano w punkcie 1
   (poza tekstem wybranym przez Ciebie w asystencie AI Twoje treści nigdy nie są wysyłane). Tekst dla asystenta AI jest przetwarzany przez Claude API firmy Anthropic w USA (punkt 4-5). Reklamy wyświetlane między pozycjami list i na ekranie zapisywania w aplikacjach na Androida i iPhone’a dostarcza Google (AdMob); nie pojawiają się, jeśli masz subskrypcję lub bonus Harukan. Subskrypcje i zakupy obsługuje
   Apple App Store lub Google Play.
   Aplikacja na Androida łączy się z serwerem aktualizacji Shorebird, aby otrzymywać drobne poprawki; Twoje treści i imię nie są przy tym wysyłane (punkt 4-4).
@@ -63,8 +63,8 @@
 
 <h2>1. Dane zbierane przez dewelopera</h2>
 <p>Memokan nie zbiera informacji, które pozwalają Cię zidentyfikować, takich jak imię i nazwisko, dane kontaktowe czy adres e-mail. Jedynym wyjątkiem jest adres e-mail, który podajesz z własnej woli przy wysyłaniu opinii, abyśmy mogli odpowiedzieć, jak pokazano w tabeli poniżej (imię, którym aplikacja ma się do Ciebie zwracać, jest zapisywane tylko na Twoim urządzeniu, jak opisano w punkcie 2).
-Deweloper nigdy nie otrzymuje Twoich notatek, zadań, przypomnień, wydarzeń, zdjęć, nagrań ani ustawień. Jedynym wyjątkiem jest asystent AI: gdy z niego korzystasz, wybrany przez Ciebie tekst notatki jest wysyłany przez serwer do przetworzenia, a serwer Dalseongsoft go nie przechowuje (zob. tabela poniżej i punkt 4-5). Aplikacja nie zawiera narzędzi analitycznych.</p>
-<p>Cztery funkcje łączą się jednak z serwerem prowadzonym przez Dalseongsoft (hostowanym w Supabase).</p>
+Deweloper nigdy nie otrzymuje Twoich notatek, zadań, przypomnień, wydarzeń, zdjęć, nagrań ani ustawień. Jedynym wyjątkiem jest asystent AI: gdy z niego korzystasz, wybrany przez Ciebie tekst notatki jest wysyłany przez serwer do przetworzenia, a serwer Dalseongsoft go nie przechowuje (zob. tabela poniżej i punkt 4-5). Aplikacja nie zawiera zewnętrznych narzędzi analitycznych; na serwer Dalseongsoft wysyła tylko „Statystyki użycia” z tabeli poniżej (ile razy używana jest każda funkcja, same liczby), a wysyłanie można wyłączyć w Ustawieniach.</p>
+<p>Pięć funkcji łączy się jednak z serwerem prowadzonym przez Dalseongsoft (hostowanym w Supabase).</p>
 <table>
   <tr><th>Funkcja</th><th>Wysyłane na serwer</th><th>Przechowywane na serwerze</th></tr>
   <tr><td>Sprawdzanie bonusu Harukan<br>(gdy wpisujesz kod bonusu, który odblokowuje Memokan dla użytkowników Harukan, oraz gdy później otwierasz aplikację)</td>
@@ -79,11 +79,14 @@ Deweloper nigdy nie otrzymuje Twoich notatek, zadań, przypomnień, wydarzeń, z
   <tr><td>Asystent AI<br>(tylko gdy na ekranie edycji notatki stukniesz przycisk AI i wyrazisz zgodę, punkt 4-5)</td>
       <td>Zaznaczony przez Ciebie tekst notatki (jeśli nic nie zaznaczono – tekst tej notatki), wybrane zadanie (dopracowanie, streszczenie lub wyodrębnienie zadań), język aplikacji, dzisiejsza data i dzień tygodnia, identyfikator urządzenia utworzony przez aplikację, a w przypadku subskrybentów i użytkowników z bonusem Harukan – dane weryfikacji zakupu lub kod bonusu</td>
       <td>Tekst i wynik AI nie są przechowywane. Przechowywane są tylko liczba użyć w bieżącym miesiącu dla danego identyfikatora urządzenia, zapisy użycia, takie jak rodzaj zadania, wynik (powodzenie lub nie), ilość tekstu (liczba tokenów) i nazwa modelu, oraz dane weryfikacji zakupu zamienione na skrót (hash, wartość nieodwracalna); wszystko to jest usuwane po roku.</td></tr>
+  <tr><td>Statystyki użycia<br>(aplikacje na Androida i iPhone’a; liczby z danego dnia są wysyłane razem, gdy otwierasz aplikację lub do niej wracasz. Można je wyłączyć w Ustawienia › Informacje › Wysyłaj statystyki użycia)</td>
+      <td>Losowy numer tworzony przez aplikację wyłącznie w tym celu (nie jest to identyfikator sprzętowy ani identyfikator reklamowy i różni się od identyfikatora urządzenia z wierszy powyżej), daty, liczba użyć każdej funkcji w danym dniu (na przykład otwarcie aplikacji, nowe notatki i mapy myśli, korzystanie z zadań, wizytówek i asystenta AI, otwarcie ekranu Plus (subskrypcja), stuknięcie przycisku subskrypcji, zakończone zakupy, zastosowany bonus Harukan i zeskanowane dokumenty), liczba notatek jako przedział (np. 1–5), źródło instalacji (wartości utm z informacji o instalacji w Google Play), wersja aplikacji, język aplikacji, ustawienie regionu urządzenia, system operacyjny oraz to, czy jesteś subskrybentem, użytkownikiem z bonusem Harukan czy użytkownikiem bezpłatnym. Treść ani tytuły notatek, zadań, wizytówek, zdjęć i nagrań, imię i nazwisko, kontakty, konto, identyfikator reklamowy ani lokalizacja nie są wysyłane.</td>
+      <td>Dokładnie to, co zostało wysłane (bez treści). Usuwane po roku. Adresy IP nie są zapisywane.</td></tr>
 </table>
 <p>Jeśli zainstalujesz Memokan przyciskiem „Pobierz Memokan” w aplikacji Harukan, kod bonusu zostanie odczytany z informacji o instalacji w Google Play i wpisany automatycznie przy pierwszym otwarciu aplikacji.
 Jeśli nie używasz kodu bonusu, sprawdzanie bonusu się nie odbywa.
-Informacje o bonusach i zakupach służą wyłącznie do tych weryfikacji, opinie wyłącznie do udzielenia odpowiedzi i ulepszania aplikacji, a dane asystenta AI wyłącznie do przygotowania i zwrócenia wyniku oraz do kontroli darmowych użyć, limitów użycia i subskrypcji. Żadne z tych danych nie są wykorzystywane do reklam ani innych celów i poza powierzeniem firmie Anthropic przetwarzania tekstu asystenta AI (punkt 4-5) nie są przekazywane innym firmom.
-Informacje o bonusie są przechowywane tak długo, jak jest to potrzebne do jego weryfikacji, opinie tak długo, jak jest to potrzebne do udzielenia odpowiedzi i ich uwzględnienia, a zapisy użycia asystenta AI przez rok. Aby poprosić o ich usunięcie, napisz do nas e-mail z kodem bonusu lub datą wysłania opinii.
+Informacje o bonusach i zakupach służą wyłącznie do tych weryfikacji, opinie wyłącznie do udzielenia odpowiedzi i ulepszania aplikacji, dane asystenta AI wyłącznie do przygotowania i zwrócenia wyniku oraz do kontroli darmowych użyć, limitów użycia i subskrypcji, a statystyki użycia wyłącznie do sprawdzenia, które funkcje są używane, ulepszania aplikacji i mierzenia skuteczności źródeł instalacji. Żadne z tych danych nie są wykorzystywane do reklam ani innych celów i poza powierzeniem firmie Anthropic przetwarzania tekstu asystenta AI (punkt 4-5) nie są przekazywane innym firmom.
+Informacje o bonusie są przechowywane tak długo, jak jest to potrzebne do jego weryfikacji, opinie tak długo, jak jest to potrzebne do udzielenia odpowiedzi i ich uwzględnienia, a zapisy użycia asystenta AI i statystyki użycia przez rok. Aby poprosić o ich usunięcie, napisz do nas e-mail z kodem bonusu lub datą wysłania opinii.
 Dane wymieniane z serwerem są przesyłane szyfrowanym połączeniem (HTTPS).</p>
 
 <h2>2. Informacje zapisywane na Twoim urządzeniu</h2>
@@ -94,7 +97,7 @@ Dane wymieniane z serwerem są przesyłane szyfrowanym połączeniem (HTTPS).</p
   <tr><td>Nagrania dźwiękowe i transkrybowany tekst</td><td>Dołączanie do notatek</td></tr>
   <tr><td>Wizytówki (zdjęcie wizytówki oraz imię i nazwisko, firma, stanowisko, numer telefonu, e-mail, adres i inne pola, które potwierdzasz)</td><td>Lista i wyszukiwanie w Wizytowniku, dzwonienie, wysyłanie SMS-ów lub e-maili, zapisywanie w kontaktach</td></tr>
   <tr><td>To, która wizytówka jest powiązana z którym kontaktem (tylko jeśli włączysz „Synchronizuj z kontaktami”)</td><td>Aktualizowanie powiązanego kontaktu przy zapisywaniu lub edytowaniu wizytówki</td></tr>
-  <tr><td>Ustawienia aplikacji (motyw, czcionka, język), stan subskrypcji, bonusu Harukan i okresu próbnego synchronizacji</td><td>Układ ekranu i odblokowywanie funkcji</td></tr>
+  <tr><td>Ustawienia aplikacji (motyw, czcionka, język), stan subskrypcji, bonusu Harukan i okresu próbnego synchronizacji, losowy numer do statystyk użycia i jeszcze niewysłane liczniki funkcji</td><td>Układ ekranu, odblokowywanie funkcji i wysyłanie statystyk użycia</td></tr>
   <tr><td>Imię, którym zwraca się do Ciebie aplikacja (tylko jeśli je podasz)</td><td>Powitanie na karcie Główna i podpowiedź w pustych notatkach</td></tr>
 </table>
 <p>Aplikacja pyta o to imię jeden raz, przy pierwszym uruchomieniu; możesz to pominąć i nadal korzystać ze wszystkich funkcji. Imię jest zapisywane tylko na Twoim urządzeniu, nigdy nie jest wysyłane do dewelopera i nie jest objęte synchronizacją (4-3). Możesz je w każdej chwili zmienić lub usunąć w Ustawienia › Imię.</p>
@@ -175,7 +178,7 @@ Szczegóły: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/
 <h2>5. Wersja na komputery z systemem Windows</h2>
 <p>Wszystko powyżej dotyczy także wersji na komputery, z następującymi uzupełnieniami i różnicami:</p>
 <ul>
-  <li>Asystent AI (4-5) i łączenie wizytówek z kontaktami nie są dostępne w wersji na PC. Wersja na PC nie wysyła tekstu do dostawcy AI i nie ma dostępu do kontaktów.</li>
+  <li>Asystent AI (4-5) i łączenie wizytówek z kontaktami nie są dostępne w wersji na PC. Wersja na PC nie wysyła tekstu do dostawcy AI i nie ma dostępu do kontaktów. Wersja na PC obecnie nie wysyła też statystyk użycia (punkt 1).</li>
   <li>Twoje treści są zapisywane w Twoim folderze użytkownika na tym komputerze (<code>%APPDATA%\Dalseongsoft\Memokan</code>) i pozostają tam nawet po odinstalowaniu programu.</li>
   <li>Nie ma reklam ani płatności, nie ma też sprawdzania bonusu Harukan ani weryfikacji zakupów.</li>
   <li>Przypomnienia są wyświetlane jako powiadomienia Windows tylko na tym komputerze. Pliki PDF i wydruki są tworzone na komputerze za pomocą zainstalowanej już na nim przeglądarki Microsoft Edge, bez otwierania okna.</li>
@@ -190,7 +193,7 @@ Szczegóły: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/
 <p>Memokan nie jest skierowany do dzieci i nie zbiera świadomie danych osobowych dzieci.</p>
 
 <h2>7. Twoje prawa</h2>
-<p>Jedyne dane przechowywane przez dewelopera to identyfikatory urządzeń i zapisy sprawdzeń bonusu Harukan z punktu 1, wysłane przez Ciebie opinie oraz zapisy użycia asystenta AI (bez tekstu i wyników AI, usuwane po roku). Aby uzyskać do nich dostęp lub je usunąć, napisz do nas e-mail z kodem bonusu lub datą wysłania opinii. Dane zapisane na urządzeniu
+<p>Jedyne dane przechowywane przez dewelopera to identyfikatory urządzeń i zapisy sprawdzeń bonusu Harukan z punktu 1, wysłane przez Ciebie opinie, zapisy użycia asystenta AI (bez tekstu i wyników AI, usuwane po roku) oraz statystyki użycia (same liczby, np. ile razy używano funkcji, usuwane po roku). Wysyłanie statystyk użycia jest domyślnie włączone; jeśli wyłączysz je w Ustawienia › Informacje › Wysyłaj statystyki użycia, od tej chwili nic nie jest liczone ani wysyłane, a jeszcze niewysłane liczniki są usuwane. Aby uzyskać do nich dostęp lub je usunąć, napisz do nas e-mail z kodem bonusu lub datą wysłania opinii. Dane zapisane na urządzeniu
 możesz usunąć w aplikacji lub usuwając aplikację. Kopię synchronizacji na Twoim Google Drive możesz samodzielnie usunąć w sposób opisany w punkcie 4-3. Informacjami związanymi z reklamami, które przetwarza Google, możesz zarządzać w ustawieniach reklam na urządzeniu i na swoim koncie Google.</p>
 
 <h2>8. Zmiany tej polityki</h2>

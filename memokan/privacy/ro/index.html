@@ -44,7 +44,7 @@
 
 <h1 id="ro">Politica de confidențialitate Memokan</h1>
 <p class="muted">
-  Ultima actualizare: 12 decembrie 2026 · În vigoare de la: 12 decembrie 2026<br>
+  Ultima actualizare: 16 decembrie 2026 · În vigoare de la: 16 decembrie 2026<br>
   Aplicație: Memokan (메모칸) · Bundle ID / nume de pachet: <code>com.dalseongsoft.mynote</code> · Dezvoltator: Dalseongsoft<br>
   Se aplică: aplicațiilor Memokan pentru Android și iPhone și versiunii pentru PC cu Windows
 </p>
@@ -55,7 +55,7 @@
   este stocat pe dispozitivul tău, iar dezvoltatorul nu poate vedea nimic din acest conținut. Pentru Memokan nu trebuie să îți creezi niciun cont.
   Dacă activezi <strong>sincronizarea</strong>, conținutul tău este stocat în <strong>propriul tău Google Drive</strong>, blocat cu o parolă aleasă de tine (secțiunea 4-3);
   nici în acest caz nu trece prin vreun server Dalseongsoft.
-  Aplicația comunică cu un server administrat de Dalseongsoft <strong>doar pentru a verifica beneficiile Harukan și achizițiile, pentru a primi părerile pe care alegi să ni le trimiți și atunci când folosești asistentul AI</strong>; ce se trimite și ce se păstrează este descris în secțiunea 1
+  Aplicația comunică cu un server administrat de Dalseongsoft <strong>doar pentru a verifica beneficiile Harukan și achizițiile, pentru a primi părerile pe care alegi să ni le trimiți, atunci când folosești asistentul AI și pentru a trimite statisticile de utilizare (le poți dezactiva din Setări)</strong>; ce se trimite și ce se păstrează este descris în secțiunea 1
   (în afară de textul pe care îl alegi în asistentul AI, conținutul tău nu este trimis niciodată). Textul pentru asistentul AI este procesat de API-ul Claude al Anthropic, în SUA (secțiunea 4-5). Reclamele afișate între elementele listelor și pe ecranul de salvare din aplicațiile pentru Android și iPhone sunt furnizate de Google (AdMob) și nu apar dacă ai abonament sau un beneficiu Harukan; abonamentele și achizițiile sunt procesate de
   Apple App Store sau de Google Play.
   Aplicația Android comunică cu serverul de actualizări Shorebird pentru a primi mici remedieri; conținutul și numele tău nu sunt trimise (secțiunea 4-4).
@@ -63,8 +63,8 @@
 
 <h2>1. Date colectate de dezvoltator</h2>
 <p>Memokan nu colectează informații care te identifică, precum numele, datele de contact sau adresa de e-mail. Singura excepție este adresa de e-mail pe care o introduci tu când ne trimiți o părere, ca să-ți putem răspunde, așa cum arată tabelul de mai jos (numele cu care vrei să ți se adreseze aplicația este stocat doar pe dispozitivul tău, după cum se explică în secțiunea 2).
-Dezvoltatorul nu primește niciodată notițele, sarcinile, mementourile, evenimentele, fotografiile, înregistrările sau setările tale. Singura excepție este asistentul AI: când îl folosești, textul din notiță pe care îl alegi este trimis prin server pentru procesare, iar serverul Dalseongsoft nu îl stochează (vezi tabelul de mai jos și secțiunea 4-5). Aplicația nu conține niciun instrument de analiză.</p>
-<p>Totuși, patru funcții comunică cu un server administrat de Dalseongsoft (găzduit pe Supabase).</p>
+Dezvoltatorul nu primește niciodată notițele, sarcinile, mementourile, evenimentele, fotografiile, înregistrările sau setările tale. Singura excepție este asistentul AI: când îl folosești, textul din notiță pe care îl alegi este trimis prin server pentru procesare, iar serverul Dalseongsoft nu îl stochează (vezi tabelul de mai jos și secțiunea 4-5). Aplicația nu conține instrumente de analiză de la terți; trimite la serverul Dalseongsoft doar „Statisticile de utilizare” din tabelul de mai jos (de câte ori este folosită fiecare funcție, doar numere), iar trimiterea lor se poate dezactiva din Setări.</p>
+<p>Totuși, cinci funcții comunică cu un server administrat de Dalseongsoft (găzduit pe Supabase).</p>
 <table>
   <tr><th>Funcție</th><th>Ce se trimite serverului</th><th>Ce se păstrează pe server</th></tr>
   <tr><td>Verificarea beneficiului Harukan<br>(când introduci un cod de beneficiu care deblochează Memokan pentru utilizatorii Harukan și, ulterior, când deschizi aplicația)</td>
@@ -79,11 +79,14 @@ Dezvoltatorul nu primește niciodată notițele, sarcinile, mementourile, evenim
   <tr><td>Asistentul AI<br>(doar când atingi butonul AI pe ecranul de editare a unei notițe și îți dai acordul, secțiunea 4-5)</td>
       <td>Textul din notiță pe care îl selectezi (dacă nu ai selectat nimic, textul acelei notițe), sarcina aleasă (șlefuire, rezumat sau extragerea sarcinilor), limba aplicației, data și ziua săptămânii de azi, ID-ul de dispozitiv creat de aplicație și, pentru abonați și utilizatorii cu beneficiu Harukan, informațiile de verificare a achiziției sau codul beneficiului</td>
       <td>Textul și rezultatul AI nu sunt păstrate. Se păstrează doar numărul de utilizări din luna curentă pentru fiecare ID de dispozitiv, înregistrări de utilizare precum tipul sarcinii, rezultatul (reușit sau nu), cantitatea de text (numărul de tokenuri) și numele modelului, precum și informațiile de verificare a achiziției transformate într-un hash (o valoare ireversibilă); toate se șterg după 1 an.</td></tr>
+  <tr><td>Statistici de utilizare<br>(aplicațiile pentru Android și iPhone; cifrele fiecărei zile sunt trimise împreună când deschizi aplicația sau revii în ea. Se pot dezactiva din Setări › Despre › Trimite statistici de utilizare)</td>
+      <td>Un număr aleatoriu creat de aplicație doar în acest scop (nu este un ID hardware și nici un ID de publicitate și este diferit de ID-ul de dispozitiv din rândurile de mai sus), date calendaristice, de câte ori a fost folosită fiecare funcție în fiecare zi (de exemplu deschiderea aplicației, notițe și hărți mentale noi, folosirea sarcinilor, a cărților de vizită și a asistentului AI, deschiderea ecranului Plus (abonament), atingerea unui buton de abonare, achiziții finalizate, beneficiu Harukan aplicat și documente scanate), numărul de notițe pe intervale (de ex. 1–5), sursa instalării (valorile utm din informațiile de instalare Google Play), versiunea aplicației, limba aplicației, setarea de regiune a dispozitivului, sistemul de operare și dacă ești abonat, utilizator cu beneficiu Harukan sau utilizator gratuit. Nu se trimit conținutul sau titlurile notițelor, sarcinilor, cărților de vizită, fotografiilor și înregistrărilor, numele, contactele, contul, ID-ul de publicitate sau locația.</td>
+      <td>Exact ce a fost trimis (fără conținut). Șterse după 1 an. Adresele IP nu sunt stocate.</td></tr>
 </table>
 <p>Dacă instalezi Memokan din butonul „Descarcă Memokan” din aplicația Harukan, codul beneficiului este citit din informațiile de instalare Google Play și introdus automat la prima deschidere a aplicației.
 Dacă nu folosești un cod de beneficiu, nu are loc nicio verificare a beneficiului.
-Informațiile despre beneficii și achiziții sunt folosite doar pentru aceste verificări, părerile doar pentru a-ți răspunde și pentru a îmbunătăți aplicația, iar informațiile asistentului AI doar pentru a crea și a returna rezultatul și pentru a gestiona utilizările gratuite, limitele de utilizare și verificarea abonamentului. Niciuna dintre aceste informații nu este folosită pentru reclame sau în alt scop și, în afară de procesarea textului asistentului AI încredințată companiei Anthropic (secțiunea 4-5), niciuna nu este transmisă altor companii.
-Informațiile despre beneficiu sunt păstrate cât timp sunt necesare pentru verificarea beneficiului, părerile cât timp sunt necesare pentru a răspunde și a ține cont de ele, iar înregistrările de utilizare ale asistentului AI timp de 1 an. Dacă vrei să fie șterse, trimite-ne un e-mail cu codul beneficiului sau cu data la care ai trimis părerea.
+Informațiile despre beneficii și achiziții sunt folosite doar pentru aceste verificări, părerile doar pentru a-ți răspunde și pentru a îmbunătăți aplicația, informațiile asistentului AI doar pentru a crea și a returna rezultatul și pentru a gestiona utilizările gratuite, limitele de utilizare și verificarea abonamentului, iar statisticile de utilizare doar pentru a vedea ce funcții sunt folosite, pentru a îmbunătăți aplicația și pentru a măsura eficiența fiecărei surse de instalare. Niciuna dintre aceste informații nu este folosită pentru reclame sau în alt scop și, în afară de procesarea textului asistentului AI încredințată companiei Anthropic (secțiunea 4-5), niciuna nu este transmisă altor companii.
+Informațiile despre beneficiu sunt păstrate cât timp sunt necesare pentru verificarea beneficiului, părerile cât timp sunt necesare pentru a răspunde și a ține cont de ele, iar înregistrările de utilizare ale asistentului AI și statisticile de utilizare timp de 1 an. Dacă vrei să fie șterse, trimite-ne un e-mail cu codul beneficiului sau cu data la care ai trimis părerea.
 Datele schimbate cu serverul sunt transmise printr-o conexiune criptată (HTTPS).</p>
 
 <h2>2. Informații stocate pe dispozitivul tău</h2>
@@ -94,7 +97,7 @@ Datele schimbate cu serverul sunt transmise printr-o conexiune criptată (HTTPS)
   <tr><td>Înregistrările audio și textul transcris din ele</td><td>Atașare la notițe</td></tr>
   <tr><td>Cărți de vizită (fotografia cărții și numele, firma, funcția, telefonul, e-mailul, adresa și alte câmpuri pe care le confirmi)</td><td>Lista și căutarea din Cărți de vizită, apeluri, mesaje sau e-mailuri, salvare în contacte</td></tr>
   <tr><td>Ce carte de vizită este legată de ce contact (doar dacă activezi „Sincronizează cu contactele”)</td><td>Actualizarea contactului legat atunci când salvezi sau editezi o carte de vizită</td></tr>
-  <tr><td>Setările aplicației (temă, font, limbă), starea abonamentului, a beneficiului Harukan și a perioadei de probă pentru sincronizare</td><td>Aspectul aplicației și deblocarea funcțiilor</td></tr>
+  <tr><td>Setările aplicației (temă, font, limbă), starea abonamentului, a beneficiului Harukan și a perioadei de probă pentru sincronizare, numărul aleatoriu pentru statisticile de utilizare și contorizările încă netrimise</td><td>Aspectul aplicației, deblocarea funcțiilor și trimiterea statisticilor de utilizare</td></tr>
   <tr><td>Numele cu care ți se adresează aplicația (doar dacă îl introduci)</td><td>Salutul de pe ecranul Acasă și indicația din notițele goale</td></tr>
 </table>
 <p>Aplicația îți cere acest nume o singură dată, când o deschizi prima dată; poți sări peste acest pas și poți folosi în continuare toate funcțiile. Numele este stocat doar pe dispozitivul tău, nu este trimis niciodată dezvoltatorului și nu este inclus în sincronizare (4-3). Îl poți schimba sau șterge oricând din Setări › Nume.</p>
@@ -175,7 +178,7 @@ Detalii: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">Wh
 <h2>5. Versiunea pentru PC cu Windows</h2>
 <p>Tot ce este descris mai sus se aplică și versiunii pentru PC, cu următoarele completări și diferențe:</p>
 <ul>
-  <li>Asistentul AI (4-5) și asocierea cărților de vizită cu contactele nu sunt disponibile în versiunea pentru PC. Versiunea pentru PC nu trimite text către un furnizor de AI și nu accesează contactele.</li>
+  <li>Asistentul AI (4-5) și asocierea cărților de vizită cu contactele nu sunt disponibile în versiunea pentru PC. Versiunea pentru PC nu trimite text către un furnizor de AI și nu accesează contactele. Deocamdată, nici statisticile de utilizare (secțiunea 1) nu sunt trimise din versiunea pentru PC.</li>
   <li>Conținutul tău este stocat în dosarul tău de utilizator de pe acel PC (<code>%APPDATA%\Dalseongsoft\Memokan</code>) și rămâne acolo chiar dacă dezinstalezi programul.</li>
   <li>Nu există reclame sau plăți și nici verificări ale beneficiului Harukan sau ale achizițiilor.</li>
   <li>Mementourile apar ca notificări Windows doar pe acel PC. Fișierele PDF și documentele tipărite sunt create pe PC cu ajutorul Microsoft Edge, deja instalat pe acesta, fără să se deschidă vreo fereastră.</li>
@@ -190,7 +193,7 @@ Detalii: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">Wh
 <p>Memokan nu se adresează copiilor și nu colectează în mod intenționat date personale de la copii.</p>
 
 <h2>7. Drepturile tale</h2>
-<p>Singurele date păstrate de dezvoltator sunt ID-urile de dispozitiv și înregistrările verificărilor pentru beneficiul Harukan, descrise în secțiunea 1, părerile pe care ni le trimiți, precum și înregistrările de utilizare ale asistentului AI (fără text și fără rezultatele AI, șterse după 1 an). Pentru a le accesa sau a cere ștergerea lor, trimite-ne un e-mail cu codul beneficiului sau cu data la care ai trimis părerea. Conținutul de pe dispozitiv
+<p>Singurele date păstrate de dezvoltator sunt ID-urile de dispozitiv și înregistrările verificărilor pentru beneficiul Harukan, descrise în secțiunea 1, părerile pe care ni le trimiți, înregistrările de utilizare ale asistentului AI (fără text și fără rezultatele AI, șterse după 1 an), precum și statisticile de utilizare (doar numere, de exemplu de câte ori sunt folosite funcțiile, șterse după 1 an). Trimiterea statisticilor de utilizare este activată implicit; dacă o dezactivezi din Setări › Despre › Trimite statistici de utilizare, din acel moment nu se mai numără și nu se mai trimite nimic, iar cifrele încă netrimise sunt șterse. Pentru a le accesa sau a cere ștergerea lor, trimite-ne un e-mail cu codul beneficiului sau cu data la care ai trimis părerea. Conținutul de pe dispozitiv
 îl poți șterge din aplicație sau ștergând aplicația. Copia sincronizată din Google Drive o poți șterge chiar tu, așa cum este descris în 4-3. Informațiile legate de reclame procesate de Google pot fi gestionate din setările de reclame ale dispozitivului și din contul tău Google.</p>
 
 <h2>8. Modificări ale acestei politici</h2>

@@ -43,7 +43,7 @@
 
 <h1 id="ko">메모칸 개인정보처리방침</h1>
 <p class="muted">
-  최종 수정일: 2026년 12월 12일 · 시행일: 2026년 12월 12일<br>
+  최종 수정일: 2026년 12월 16일 · 시행일: 2026년 12월 16일<br>
   앱 이름: 메모칸 (Memokan) · 번들 ID / 패키지명: <code>com.dalseongsoft.mynote</code> · 개발자: 달성소프트<br>
   적용 대상: 메모칸 안드로이드·아이폰 앱과 Windows PC 판
 </p>
@@ -54,7 +54,7 @@
   기기 안에 저장되며, 개발자는 그 내용을 볼 수 없습니다. 메모칸에는 회원가입이 없습니다.
   이용자가 <strong>동기화</strong>를 켜면 기록이 <strong>이용자 본인의 구글 드라이브</strong>에 이용자가 정한 암호로 잠겨 저장되며(4-3),
   이때도 달성소프트 서버를 거치지 않습니다.
-  <strong>하루칸 혜택 확인, 구매 확인, 이용자가 직접 보낸 의견을 받을 때, 이용자가 AI 도우미를 쓸 때에만</strong> 달성소프트가 운영하는 서버와 통신하며, 이때 보내고 남는 것은
+  <strong>하루칸 혜택 확인, 구매 확인, 이용자가 직접 보낸 의견을 받을 때, 이용자가 AI 도우미를 쓸 때, 사용 기록을 보낼 때(설정에서 끌 수 있음)에만</strong> 달성소프트가 운영하는 서버와 통신하며, 이때 보내고 남는 것은
   1번에 적었습니다(AI 도우미에서 이용자가 고른 글 말고는 기록 내용을 보내지 않습니다). AI 도우미의 글은 Anthropic(미국)의 Claude API 에서 처리됩니다(4-5). 안드로이드·아이폰 앱의 목록 사이와 저장 화면에 나오는 광고는 구글(AdMob)이 제공하며(구독하거나 하루칸 혜택이 있으면 나오지 않습니다),
   구독·구매 결제는 Apple App Store 또는 Google Play 가 처리합니다.
   안드로이드 앱은 작은 고침을 받기 위해 Shorebird 의 업데이트 서버와 통신하며, 이때 기록 내용이나 이름은 보내지 않습니다(4-4).
@@ -63,8 +63,8 @@
 <h2>1. 개발자가 수집하는 정보</h2>
 <p>메모칸은 이름·연락처·이메일처럼 이용자를 알아볼 수 있는 정보를 수집하지 않습니다. 다만 의견을 보낼 때 이용자가 답장을 받으려고 직접 적은 이메일 주소는 아래 표처럼 받습니다(이용자가 적은 부르는 이름은 2번처럼 기기 안에만 저장합니다).
 개발자는 이용자가 쓴 메모, 할 일, 알람, 일정, 사진, 녹음, 설정값을 어떤 형태로도 전달받지 않습니다. 다만 이용자가 AI 도우미를 쓰면 이용자가 고른 메모 글이 처리를 위해 서버를 거쳐 전송되며, 달성소프트 서버는 그 글을 저장하지 않습니다(아래 표와 4-5).
-사용 통계(분석 도구)도 넣지 않았습니다.</p>
-<p>다만 아래 네 기능은 달성소프트가 운영하는 서버(Supabase 에 둔 서버)와 통신합니다.</p>
+외부 분석 도구는 넣지 않았고, 아래 표의 「사용 기록」(기능별 사용 횟수, 숫자만)만 달성소프트 서버로 보냅니다. 설정에서 끌 수 있습니다.</p>
+<p>다만 아래 다섯 기능은 달성소프트가 운영하는 서버(Supabase 에 둔 서버)와 통신합니다.</p>
 <table>
   <tr><th>기능</th><th>서버로 보내는 것</th><th>서버에 남는 것</th></tr>
   <tr><td>하루칸 혜택 확인<br>(하루칸 이용자에게 메모칸을 열어 주는 혜택 코드를 넣었을 때와, 그 뒤 앱을 켤 때)</td>
@@ -79,11 +79,14 @@
   <tr><td>AI 도우미<br>(이용자가 메모 편집 화면에서 AI 단추를 누르고 동의했을 때만, 4-5)</td>
       <td>이용자가 고른 메모 글(고른 글이 없으면 그 메모의 글 부분), 고른 일(다듬기·요약·할 일 뽑기), 앱 언어, 오늘 날짜와 요일, 앱이 만든 기기 번호, 구독·하루칸 혜택 사용자는 구매 확인 정보 또는 혜택 코드</td>
       <td>글과 AI 결과는 남기지 않습니다. 기기 번호별 그달 사용 횟수, 일 종류·처리 결과(성공 여부)·글자 수(토큰 수)·모델 이름 같은 이용 기록, 해시(되돌릴 수 없는 값)로 바꾼 구매 확인 정보만 남기며 1년 뒤 지웁니다.</td></tr>
+  <tr><td>사용 기록<br>(안드로이드·아이폰 앱, 하루치를 묶어서 앱을 켜거나 다시 열 때 보냄. 설정 › 정보 › 사용 기록 보내기에서 끌 수 있음)</td>
+      <td>이 기능에만 쓰려고 앱이 만든 무작위 번호(기기 고유 번호나 광고 ID 가 아니며, 위 표의 기기 번호와도 다릅니다), 날짜, 날짜별 기능 사용 횟수(앱 열기, 새 메모·마인드맵, 할 일·명함·AI 도우미 쓰기, 플러스(구독) 화면 열기, 구독 단추 누르기, 결제 완료, 하루칸 혜택 적용, 문서 스캔 등), 메모 수 구간(예: 1~5개), 설치 경로(Google Play 설치 정보의 utm 값), 앱 버전, 앱 언어, 기기의 지역 설정, 운영체제 종류, 구독·하루칸 혜택·무료 사용자 구분. 메모·할 일·명함·사진·녹음의 내용과 제목, 이름, 연락처, 계정, 광고 ID, 위치는 보내지 않습니다.</td>
+      <td>보낸 그대로(내용 없음). 1년 뒤 지웁니다. IP 주소는 저장하지 않습니다.</td></tr>
 </table>
 <p>하루칸 앱의 「메모칸 받기」로 메모칸을 설치하면, 처음 켤 때 Google Play 설치 정보에서 혜택 코드를 읽어 자동으로 넣습니다.
 혜택 코드를 쓰지 않으면 혜택 확인 통신은 일어나지 않습니다.
-혜택·구매 정보는 그 확인에만, 의견은 답장과 앱을 고치는 데에만, AI 도우미 정보는 결과를 만들어 돌려주고 무료 횟수·이용 상한과 구독을 확인하는 데에만 쓰며, 광고 등 다른 목적에 쓰지 않습니다. AI 도우미의 글을 Anthropic 에 맡겨 처리하는 것(4-5) 말고는 다른 회사에 넘기지 않습니다.
-혜택 정보는 혜택 확인에 필요한 동안, 의견은 답장과 반영에 필요한 동안, AI 도우미 이용 기록은 1년 동안 보관합니다. 지우기를 원하면 혜택 코드 또는 의견을 보낸 날짜를 적어 아래 문의 메일로 보내 주세요.
+혜택·구매 정보는 그 확인에만, 의견은 답장과 앱을 고치는 데에만, AI 도우미 정보는 결과를 만들어 돌려주고 무료 횟수·이용 상한과 구독을 확인하는 데에만, 사용 기록은 어떤 기능이 쓰이는지 보고 앱을 고치고 설치 경로별 효과를 보는 데에만 쓰며, 광고 등 다른 목적에 쓰지 않습니다. AI 도우미의 글을 Anthropic 에 맡겨 처리하는 것(4-5) 말고는 다른 회사에 넘기지 않습니다.
+혜택 정보는 혜택 확인에 필요한 동안, 의견은 답장과 반영에 필요한 동안, AI 도우미 이용 기록과 사용 기록은 1년 동안 보관합니다. 지우기를 원하면 혜택 코드 또는 의견을 보낸 날짜를 적어 아래 문의 메일로 보내 주세요.
 서버와 주고받는 내용은 암호화된 연결(HTTPS)로 전송됩니다.</p>
 
 <h2>2. 기기 안에 저장되는 정보</h2>
@@ -94,7 +97,7 @@
   <tr><td>녹음 파일과 받아쓴 글</td><td>메모에 첨부</td></tr>
   <tr><td>명함(명함 사진과 이용자가 확인한 이름·회사·직함·전화번호·이메일·주소 등)</td><td>명함첩 목록과 검색, 전화·문자·메일 걸기, 연락처에 저장</td></tr>
   <tr><td>어느 명함이 어느 연락처와 이어졌는지(「연락처와 맞추기」를 켠 경우만)</td><td>명함을 저장하거나 고칠 때 이어진 연락처도 같이 고치기</td></tr>
-  <tr><td>앱 설정(테마, 글꼴, 언어 등), 구독·하루칸 혜택·동기화 체험 상태</td><td>화면 구성, 기능 열기</td></tr>
+  <tr><td>앱 설정(테마, 글꼴, 언어 등), 구독·하루칸 혜택·동기화 체험 상태, 사용 기록용 무작위 번호와 아직 보내지 않은 기능별 사용 횟수</td><td>화면 구성, 기능 열기, 사용 기록 보내기</td></tr>
   <tr><td>부르는 이름(이용자가 적은 경우만)</td><td>홈 인사와 메모 빈칸 안내에 「OO님」으로 표시</td></tr>
 </table>
 <p>부르는 이름은 처음 켤 때 한 번 묻고, 적지 않아도 모든 기능을 쓸 수 있습니다. 이름은 기기 안에만 저장되며 개발자에게 보내지 않고 동기화(4-3)에도 담지 않습니다. 설정 › 이름에서 언제든 바꾸거나 지울 수 있습니다.</p>
@@ -175,7 +178,7 @@
 <h2>5. Windows PC 판</h2>
 <p>PC 판도 위 내용과 같으며, 다음이 더해지거나 다릅니다.</p>
 <ul>
-  <li>AI 도우미(4-5)와 「연락처와 맞추기」는 PC 판에 없습니다. PC 판은 메모 글을 AI 처리 회사로 보내지 않고, 연락처에도 접근하지 않습니다.</li>
+  <li>AI 도우미(4-5)와 「연락처와 맞추기」는 PC 판에 없습니다. PC 판은 메모 글을 AI 처리 회사로 보내지 않고, 연락처에도 접근하지 않습니다. 사용 기록(1번)도 지금은 PC 판에서 보내지 않습니다.</li>
   <li>기록은 그 PC 의 사용자 폴더(<code>%APPDATA%\Dalseongsoft\Memokan</code>)에 저장되고, 프로그램을 제거해도 남습니다.</li>
   <li>광고와 결제가 없습니다. 하루칸 혜택 확인·구매 확인 통신도 하지 않습니다.</li>
   <li>알람은 Windows 알림으로 그 PC 에서만 울립니다. PDF 저장·인쇄는 PC 에 있는 Microsoft Edge 를 화면 없이 써서 PC 안에서 만듭니다.</li>
@@ -190,7 +193,7 @@
 <p>메모칸은 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
 
 <h2>7. 이용자의 권리</h2>
-<p>개발자가 보관하는 것은 1번의 하루칸 혜택 기기 번호·확인 기록, 이용자가 보낸 의견, AI 도우미 이용 기록(글과 AI 결과는 빼고, 1년 뒤 삭제)뿐입니다. 열람이나 삭제를 원하면 혜택 코드 또는 의견을 보낸 날짜를 적어 문의 메일로 보내 주세요.
+<p>개발자가 보관하는 것은 1번의 하루칸 혜택 기기 번호·확인 기록, 이용자가 보낸 의견, AI 도우미 이용 기록(글과 AI 결과는 빼고, 1년 뒤 삭제), 사용 기록(기능별 사용 횟수 같은 숫자만, 1년 뒤 삭제)뿐입니다. 사용 기록 보내기는 처음에 켜져 있으며, 설정 › 정보 › 사용 기록 보내기를 끄면 그때부터 세지도 보내지도 않고 아직 보내지 않은 숫자도 지웁니다. 열람이나 삭제를 원하면 혜택 코드 또는 의견을 보낸 날짜를 적어 문의 메일로 보내 주세요.
 기기 안의 기록은 앱 안에서 지우거나 앱을 삭제해 지울 수 있습니다. 구글 드라이브의 동기화 사본은 4-3 의 방법으로 이용자가 직접 지울 수 있습니다.
 구글이 처리하는 광고 관련 정보는 기기의 광고 설정과 구글 계정 설정에서 관리할 수 있습니다.</p>
 
@@ -204,7 +207,7 @@
 
 <h1 id="en">Memokan Privacy Policy</h1>
 <p class="muted">
-  Last updated: December 12, 2026 · Effective: December 12, 2026<br>
+  Last updated: December 16, 2026 · Effective: December 16, 2026<br>
   App: Memokan (메모칸) · Bundle ID / package: <code>com.dalseongsoft.mynote</code> · Developer: Dalseongsoft<br>
   Applies to: the Memokan Android and iPhone apps and the Windows PC version
 </p>
@@ -215,7 +218,7 @@
   is stored on your device, and the developer cannot see it. There is no Memokan account to sign up for.
   If you turn on <strong>sync</strong>, your content is stored in <strong>your own Google Drive</strong>, locked with a password you choose (section 4-3);
   it still does not pass through any Dalseongsoft server.
-  The app talks to a server run by Dalseongsoft <strong>only to verify Harukan perks and purchases, to receive feedback you choose to send, and when you use the AI assistant</strong>; what is sent and kept is listed in section 1
+  The app talks to a server run by Dalseongsoft <strong>only to verify Harukan perks and purchases, to receive feedback you choose to send, when you use the AI assistant, and to send usage stats (which you can turn off in Settings)</strong>; what is sent and kept is listed in section 1
   (apart from the text you choose in the AI assistant, your content is never sent). AI assistant text is processed by Anthropic's Claude API in the USA (section 4-5). Ads shown between lists and on the save screen in the Android and iPhone apps are provided by Google (AdMob) and do not appear if you subscribe or have a Harukan perk; subscriptions and purchases are processed by the
   Apple App Store or Google Play.
   The Android app talks to Shorebird's update server to receive small fixes; your content and name are not sent (section 4-4).
@@ -223,8 +226,8 @@
 
 <h2>1. Data collected by the developer</h2>
 <p>Memokan does not collect information that identifies you, such as your name, contact details, or email. The only exception is an email address you enter yourself when sending feedback so we can reply, as shown in the table below (a name you enter for the app to call you by is stored only on your device, as described in section 2).
-The developer never receives your notes, to-dos, alarms, events, photos, recordings, or settings in any form. The only exception is when you use the AI assistant: the note text you choose is sent through the server for processing, and Dalseongsoft's server does not store it (see the table below and section 4-5). The app contains no analytics tools.</p>
-<p>Four features, however, talk to a server run by Dalseongsoft (hosted on Supabase).</p>
+The developer never receives your notes, to-dos, alarms, events, photos, recordings, or settings in any form. The only exception is when you use the AI assistant: the note text you choose is sent through the server for processing, and Dalseongsoft's server does not store it (see the table below and section 4-5). The app contains no third-party analytics tools; it sends only the "Usage stats" in the table below (how often each feature is used, numbers only) to Dalseongsoft's server, and you can turn this off in Settings.</p>
+<p>Five features, however, talk to a server run by Dalseongsoft (hosted on Supabase).</p>
 <table>
   <tr><th>Feature</th><th>Sent to the server</th><th>Kept on the server</th></tr>
   <tr><td>Harukan perk check<br>(when you enter a perk code that unlocks Memokan for Harukan users, and when you open the app afterwards)</td>
@@ -239,11 +242,14 @@ The developer never receives your notes, to-dos, alarms, events, photos, recordi
   <tr><td>AI assistant<br>(only when you tap the AI button on the note editing screen and agree, section 4-5)</td>
       <td>The note text you select (or, if nothing is selected, the text of that note), the task you choose (polish, summarize, or pull out to-dos), the app language, today's date and day of the week, the device ID the app created, and, for subscribers and Harukan perk users, purchase verification information or the perk code</td>
       <td>The text and the AI result are not kept. Only the number of uses this month per device ID, usage records such as the task type, the result (success or failure), the amount of text (token count) and the model name, and purchase verification information converted to a hash (an irreversible value) are kept, and they are deleted after 1 year.</td></tr>
+  <tr><td>Usage stats<br>(Android and iPhone apps; each day's numbers are sent together when you open the app or return to it. You can turn this off under Settings › About › Send usage stats)</td>
+      <td>A random number the app creates only for this purpose (not a hardware ID or the advertising ID, and separate from the device ID in the rows above), dates, how often each feature was used each day (for example, opening the app, new notes and mind maps, using to-dos, business cards and the AI assistant, opening the Plus (subscription) screen, tapping a subscribe button, completed purchases, Harukan perk applied, and document scans), the number of notes as a range (e.g. 1–5), the install source (utm values from the Google Play install information), the app version, the app language, the device's region setting, the operating system, and whether you are a subscriber, a Harukan perk user, or a free user. The content or titles of your notes, to-dos, business cards, photos, and recordings, your name, contacts, account, advertising ID, and location are not sent.</td>
+      <td>Exactly what was sent (no content), deleted after 1 year. IP addresses are not stored.</td></tr>
 </table>
 <p>If you install Memokan from "Get Memokan" in the Harukan app, the perk code is read from the Google Play install information and entered automatically the first time you open the app.
 If you do not use a perk code, no perk check takes place.
-Perk and purchase information is used only for those checks, feedback only to reply to you and improve the app, and AI assistant information only to produce and return the result and to manage the free uses, usage limits and subscription checks. None of it is used for ads or any other purpose, and apart from having Anthropic process AI assistant text (section 4-5), none of it is given to other companies.
-Perk information is kept for as long as it is needed to verify the perk, feedback for as long as it is needed to reply and act on it, and AI assistant usage records for 1 year. To have it deleted, email us with your perk code or the date you sent the feedback.
+Perk and purchase information is used only for those checks, feedback only to reply to you and improve the app, AI assistant information only to produce and return the result and to manage the free uses, usage limits and subscription checks, and usage stats only to see which features are used so we can improve the app and to measure how well each install source works. None of it is used for ads or any other purpose, and apart from having Anthropic process AI assistant text (section 4-5), none of it is given to other companies.
+Perk information is kept for as long as it is needed to verify the perk, feedback for as long as it is needed to reply and act on it, and AI assistant usage records and usage stats for 1 year. To have it deleted, email us with your perk code or the date you sent the feedback.
 Data exchanged with the server is sent over an encrypted connection (HTTPS).</p>
 
 <h2>2. Information stored on your device</h2>
@@ -254,7 +260,7 @@ Data exchanged with the server is sent over an encrypted connection (HTTPS).</p>
   <tr><td>Audio recordings and transcribed text</td><td>Attaching to notes</td></tr>
   <tr><td>Business cards (the card photo and the name, company, title, phone number, email, address and other fields you confirm)</td><td>The Cards list and search, calling, texting or emailing, saving to contacts</td></tr>
   <tr><td>Which card is linked to which contact (only if you turn on "Sync with contacts")</td><td>Updating the linked contact when you save or edit a card</td></tr>
-  <tr><td>App settings (theme, font, language), subscription, Harukan perk and sync trial status</td><td>Layout and unlocking features</td></tr>
+  <tr><td>App settings (theme, font, language), subscription, Harukan perk and sync trial status, the random number for usage stats and feature counts not yet sent</td><td>Layout, unlocking features, sending usage stats</td></tr>
   <tr><td>The name the app calls you by (only if you enter one)</td><td>Greeting on Home and the hint in empty notes</td></tr>
 </table>
 <p>The app asks for this name once when you first open it; you can skip it and still use every feature. The name is stored only on your device, is never sent to the developer, and is not included in sync (4-3). You can change or delete it anytime under Settings › Name.</p>
@@ -335,7 +341,7 @@ Details: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">Wh
 <h2>5. Windows PC version</h2>
 <p>Everything above also applies to the PC version, with these additions and differences:</p>
 <ul>
-  <li>The AI assistant (4-5) and contact matching for business cards are not available in the PC version. The PC version does not send your text to an AI provider and does not access contacts.</li>
+  <li>The AI assistant (4-5) and contact matching for business cards are not available in the PC version. The PC version does not send your text to an AI provider and does not access contacts. Usage stats (section 1) are not currently sent from the PC version either.</li>
   <li>Your content is stored in your user folder on that PC (<code>%APPDATA%\Dalseongsoft\Memokan</code>) and stays there even if you uninstall the program.</li>
   <li>There are no ads or payments, and no Harukan perk or purchase checks.</li>
   <li>Alarms are shown as Windows notifications on that PC only. PDFs and printouts are created on the PC using the Microsoft Edge already installed on it, without opening a window.</li>
@@ -350,7 +356,7 @@ Details: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">Wh
 <p>Memokan is not directed at children and does not knowingly collect personal data from children.</p>
 
 <h2>7. Your rights</h2>
-<p>The only data the developer keeps is the Harukan perk device IDs and check records in section 1, the feedback you send, and AI assistant usage records (without the text or AI results, deleted after 1 year). To access or delete them, email us with your perk code or the date you sent the feedback. You can delete on-device
+<p>The only data the developer keeps is the Harukan perk device IDs and check records in section 1, the feedback you send, AI assistant usage records (without the text or AI results, deleted after 1 year), and usage stats (numbers only, such as how often features are used, deleted after 1 year). Sending usage stats is on by default; if you turn off Settings › About › Send usage stats, nothing is counted or sent from then on, and counts not yet sent are deleted. To access or delete them, email us with your perk code or the date you sent the feedback. You can delete on-device
 records inside the app or by deleting the app. You can delete the sync copy in your Google Drive yourself as described in 4-3. Ad-related information processed by Google can be managed in your device's ad settings and your Google account.</p>
 
 <h2>8. Changes to this policy</h2>

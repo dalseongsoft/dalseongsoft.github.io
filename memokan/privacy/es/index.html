@@ -44,7 +44,7 @@
 
 <h1 id="es">Política de privacidad de Memokan</h1>
 <p class="muted">
-  Última actualización: 12 de diciembre de 2026 · Entrada en vigor: 12 de diciembre de 2026<br>
+  Última actualización: 16 de diciembre de 2026 · Entrada en vigor: 16 de diciembre de 2026<br>
   Aplicación: Memokan (메모칸) · Bundle ID / nombre de paquete: <code>com.dalseongsoft.mynote</code> · Desarrollador: Dalseongsoft<br>
   Ámbito de aplicación: las apps de Memokan para Android y iPhone y la versión para PC con Windows
 </p>
@@ -55,7 +55,7 @@
   se guarda en su dispositivo, y el desarrollador no puede verlo. En Memokan no hay que registrarse ni crear ninguna cuenta.
   Si activa la <strong>sincronización</strong>, su contenido se guarda en <strong>su propio Google Drive</strong>, protegido con una contraseña que usted elige (apartado 4-3);
   aun así, no pasa por ningún servidor de Dalseongsoft.
-  La app se comunica con un servidor gestionado por Dalseongsoft <strong>únicamente para verificar las ventajas de Harukan y las compras, para recibir las opiniones que usted decida enviar y cuando usted usa el asistente de IA</strong>; lo que se envía y lo que se conserva se detalla en el apartado 1
+  La app se comunica con un servidor gestionado por Dalseongsoft <strong>únicamente para verificar las ventajas de Harukan y las compras, para recibir las opiniones que usted decida enviar, cuando usted usa el asistente de IA y para enviar las estadísticas de uso (que puede desactivar en Ajustes)</strong>; lo que se envía y lo que se conserva se detalla en el apartado 1
   (aparte del texto que usted elige en el asistente de IA, su contenido nunca se envía). El texto del asistente de IA lo procesa la API Claude de Anthropic, en EE. UU. (apartado 4-5). Los anuncios intercalados en las listas y los de la pantalla de guardado de las apps para Android y iPhone los proporciona Google (AdMob) y no se muestran si usted tiene una suscripción o una ventaja de Harukan; las suscripciones y las compras las procesan
   Apple App Store o Google Play.
   La app para Android se comunica con el servidor de actualizaciones de Shorebird para recibir pequeñas correcciones; no se envían ni su contenido ni su nombre (apartado 4-4).
@@ -63,8 +63,8 @@
 
 <h2>1. Datos que recopila el desarrollador</h2>
 <p>Memokan no recopila información que permita identificarle, como su nombre, sus datos de contacto o su correo electrónico. La única excepción es la dirección de correo electrónico que usted mismo introduce al enviar una opinión para que podamos responderle, como se indica en la tabla siguiente (el nombre que usted introduce para que la app se dirija a usted se guarda solo en su dispositivo, como se explica en el apartado 2).
-El desarrollador nunca recibe sus notas, tareas, recordatorios, eventos, fotos, grabaciones ni ajustes. La única excepción es cuando usted usa el asistente de IA: el texto de la nota que elige se envía a través del servidor para procesarlo, y el servidor de Dalseongsoft no lo guarda (véanse la tabla siguiente y el apartado 4-5). La app no incluye ninguna herramienta de análisis.</p>
-<p>No obstante, cuatro funciones se comunican con un servidor gestionado por Dalseongsoft (alojado en Supabase).</p>
+El desarrollador nunca recibe sus notas, tareas, recordatorios, eventos, fotos, grabaciones ni ajustes. La única excepción es cuando usted usa el asistente de IA: el texto de la nota que elige se envía a través del servidor para procesarlo, y el servidor de Dalseongsoft no lo guarda (véanse la tabla siguiente y el apartado 4-5). La app no incluye herramientas de análisis de terceros; solo envía al servidor de Dalseongsoft las “Estadísticas de uso” de la tabla siguiente (cuántas veces se usa cada función, solo números), y usted puede desactivarlas en Ajustes.</p>
+<p>No obstante, cinco funciones se comunican con un servidor gestionado por Dalseongsoft (alojado en Supabase).</p>
 <table>
   <tr><th>Función</th><th>Qué se envía al servidor</th><th>Qué se conserva en el servidor</th></tr>
   <tr><td>Comprobación de la ventaja de Harukan<br>(cuando introduce un código de ventaja que desbloquea Memokan para los usuarios de Harukan y, después, cada vez que abre la app)</td>
@@ -79,11 +79,14 @@ El desarrollador nunca recibe sus notas, tareas, recordatorios, eventos, fotos, 
   <tr><td>Asistente de IA<br>(solo cuando usted toca el botón de IA en la pantalla de edición de una nota y da su consentimiento; apartado 4-5)</td>
       <td>El texto de la nota que usted selecciona (si no selecciona nada, el texto de esa nota), la tarea que elige (pulir, resumir o extraer tareas), el idioma de la app, la fecha y el día de la semana de hoy, el identificador de dispositivo que creó la app y, en el caso de los suscriptores y de los usuarios con ventaja de Harukan, la información de verificación de compra o el código de ventaja</td>
       <td>No se conservan ni el texto ni el resultado de la IA. Solo se conservan el número de usos del mes por identificador de dispositivo, registros de uso como el tipo de tarea, el resultado (si funcionó o no), la cantidad de texto (número de tokens) y el nombre del modelo, y la información de verificación de compra convertida en un hash (un valor irreversible); todo ello se elimina al cabo de 1 año.</td></tr>
+  <tr><td>Estadísticas de uso<br>(apps para Android y iPhone; los números de cada día se envían juntos al abrir la app o al volver a ella. Puede desactivarlas en Ajustes › Información › Enviar estadísticas de uso)</td>
+      <td>Un número aleatorio que la app crea solo para este fin (no es un identificador de hardware ni el identificador de publicidad, y es distinto del identificador de dispositivo de las filas anteriores), fechas, cuántas veces se usó cada función cada día (por ejemplo, abrir la app, notas y mapas mentales nuevos, uso de tareas, tarjetas de visita y el asistente de IA, abrir la pantalla Plus (suscripción), tocar un botón de suscripción, compras completadas, ventaja de Harukan aplicada y documentos escaneados), el número de notas por tramos (p. ej., 1–5), el origen de la instalación (valores utm de la información de instalación de Google Play), la versión de la app, el idioma de la app, la configuración regional del dispositivo, el sistema operativo y si usted es suscriptor, usuario con ventaja de Harukan o usuario gratuito. No se envían el contenido ni los títulos de sus notas, tareas, tarjetas de visita, fotos o grabaciones, ni su nombre, contactos, cuenta, identificador de publicidad o ubicación.</td>
+      <td>Exactamente lo enviado (sin contenido). Se elimina al cabo de 1 año. No se guardan direcciones IP.</td></tr>
 </table>
 <p>Si instala Memokan desde “Obtener Memokan” en la app Harukan, el código de ventaja se lee de la información de instalación de Google Play y se introduce automáticamente la primera vez que abre la app.
 Si no utiliza ningún código de ventaja, no se realiza ninguna comprobación de ventaja.
-La información sobre ventajas y compras se utiliza únicamente para esas comprobaciones; las opiniones, solo para responderle y mejorar la app; y la información del asistente de IA, solo para generar y devolver el resultado y para gestionar los usos gratuitos, los límites de uso y la comprobación de la suscripción. Nada de ello se utiliza para publicidad ni para ningún otro fin y, salvo el encargo a Anthropic del procesamiento del texto del asistente de IA (apartado 4-5), nada se cede a otras empresas.
-La información sobre ventajas se conserva mientras sea necesaria para verificar la ventaja; las opiniones, mientras sean necesarias para responderle y tenerlas en cuenta; y los registros de uso del asistente de IA, durante 1 año. Para solicitar su eliminación, escríbanos por correo electrónico indicando su código de ventaja o la fecha en que envió la opinión.
+La información sobre ventajas y compras se utiliza únicamente para esas comprobaciones; las opiniones, solo para responderle y mejorar la app; la información del asistente de IA, solo para generar y devolver el resultado y para gestionar los usos gratuitos, los límites de uso y la comprobación de la suscripción; y las estadísticas de uso, solo para ver qué funciones se usan, mejorar la app y medir los resultados de cada origen de instalación. Nada de ello se utiliza para publicidad ni para ningún otro fin y, salvo el encargo a Anthropic del procesamiento del texto del asistente de IA (apartado 4-5), nada se cede a otras empresas.
+La información sobre ventajas se conserva mientras sea necesaria para verificar la ventaja; las opiniones, mientras sean necesarias para responderle y tenerlas en cuenta; y los registros de uso del asistente de IA y las estadísticas de uso, durante 1 año. Para solicitar su eliminación, escríbanos por correo electrónico indicando su código de ventaja o la fecha en que envió la opinión.
 Los datos que se intercambian con el servidor se envían mediante una conexión cifrada (HTTPS).</p>
 
 <h2>2. Información guardada en su dispositivo</h2>
@@ -94,7 +97,7 @@ Los datos que se intercambian con el servidor se envían mediante una conexión 
   <tr><td>Grabaciones de audio y texto transcrito</td><td>Adjuntarlos a notas</td></tr>
   <tr><td>Tarjetas de visita (la foto de la tarjeta y el nombre, la empresa, el cargo, el teléfono, el correo, la dirección y otros campos que usted confirma)</td><td>La lista y la búsqueda de Tarjetas de visita, llamar, enviar mensajes o correos, guardar en contactos</td></tr>
   <tr><td>Qué tarjeta está vinculada a qué contacto (solo si activa «Sincronizar con contactos»)</td><td>Actualizar también el contacto vinculado cuando guarda o edita una tarjeta</td></tr>
-  <tr><td>Ajustes de la app (tema, fuente, idioma), estado de la suscripción, de la ventaja de Harukan y de la prueba de sincronización</td><td>Diseño de la pantalla y desbloqueo de funciones</td></tr>
+  <tr><td>Ajustes de la app (tema, fuente, idioma), estado de la suscripción, de la ventaja de Harukan y de la prueba de sincronización, el número aleatorio de las estadísticas de uso y los recuentos de funciones aún no enviados</td><td>Diseño de la pantalla, desbloqueo de funciones y envío de estadísticas de uso</td></tr>
   <tr><td>El nombre con el que la app se dirige a usted (solo si lo introduce)</td><td>Saludo en Inicio y texto de ayuda en las notas vacías</td></tr>
 </table>
 <p>La app le pide este nombre una sola vez, la primera vez que la abre; puede omitirlo y seguir usando todas las funciones. El nombre se guarda solo en su dispositivo, nunca se envía al desarrollador y no se incluye en la sincronización (4-3). Puede cambiarlo o borrarlo en cualquier momento en Ajustes › Nombre.</p>
@@ -175,7 +178,7 @@ Más información: <a href="https://docs.shorebird.dev/system/what-shorebird-col
 <h2>5. Versión para PC con Windows</h2>
 <p>Todo lo anterior se aplica también a la versión para PC, con los siguientes añadidos y diferencias:</p>
 <ul>
-  <li>El asistente de IA (4-5) y la vinculación de tarjetas con contactos no están disponibles en la versión para PC. La versión para PC no envía texto a ningún proveedor de IA ni accede a los contactos.</li>
+  <li>El asistente de IA (4-5) y la vinculación de tarjetas con contactos no están disponibles en la versión para PC. La versión para PC no envía texto a ningún proveedor de IA ni accede a los contactos. Por ahora, la versión para PC tampoco envía estadísticas de uso (apartado 1).</li>
   <li>Su contenido se guarda en su carpeta de usuario de ese PC (<code>%APPDATA%\Dalseongsoft\Memokan</code>) y permanece ahí aunque desinstale el programa.</li>
   <li>No hay anuncios ni pagos, ni comprobaciones de la ventaja de Harukan o de compras.</li>
   <li>Los recordatorios se muestran como notificaciones de Windows solo en ese PC. Los PDF y las impresiones se generan en el propio PC mediante el Microsoft Edge ya instalado en él, sin abrir ninguna ventana.</li>
@@ -190,7 +193,7 @@ Más información: <a href="https://docs.shorebird.dev/system/what-shorebird-col
 <p>Memokan no está dirigida a menores y no recopila de forma consciente datos personales de menores.</p>
 
 <h2>7. Sus derechos</h2>
-<p>Los únicos datos que conserva el desarrollador son los identificadores de dispositivo y los registros de comprobación de la ventaja de Harukan descritos en el apartado 1, las opiniones que usted envía y los registros de uso del asistente de IA (sin el texto ni los resultados de la IA; se eliminan al cabo de 1 año). Para acceder a ellos o eliminarlos, escríbanos por correo electrónico indicando su código de ventaja o la fecha en que envió la opinión. Puede eliminar los datos
+<p>Los únicos datos que conserva el desarrollador son los identificadores de dispositivo y los registros de comprobación de la ventaja de Harukan descritos en el apartado 1, las opiniones que usted envía, los registros de uso del asistente de IA (sin el texto ni los resultados de la IA; se eliminan al cabo de 1 año) y las estadísticas de uso (solo números, como cuántas veces se usa cada función; se eliminan al cabo de 1 año). El envío de estadísticas de uso está activado de forma predeterminada; si lo desactiva en Ajustes › Información › Enviar estadísticas de uso, a partir de ese momento no se cuenta ni se envía nada y se eliminan los recuentos aún no enviados. Para acceder a ellos o eliminarlos, escríbanos por correo electrónico indicando su código de ventaja o la fecha en que envió la opinión. Puede eliminar los datos
 guardados en el dispositivo desde la propia app o eliminando la app. Puede eliminar usted mismo la copia sincronizada de su Google Drive como se describe en 4-3. La información relacionada con la publicidad que trata Google puede gestionarse en los ajustes de anuncios de su dispositivo y en su cuenta de Google.</p>
 
 <h2>8. Cambios en esta política</h2>
