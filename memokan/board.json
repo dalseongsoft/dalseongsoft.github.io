@@ -1,0 +1,154 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "id": "v27-whatsnew",
+   "date": "2026-12-15",
+   "minBuild": 27,
+   "list": true,
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "메모칸 · 새 기능",
+     "items": [
+      "메모칸 플러스: 메모는 지금처럼 무료예요. AI 도우미·할 일·명함첩·동기화는 플러스에서 써요. 이미 쓰던 할 일·명함은 계속 무료로 쓸 수 있어요",
+      "AI 도우미: 메모에서 「AI」를 누르면 글을 다듬고, 요약하고, 할 일을 뽑아 줘요",
+      "할 일: 폰 캘린더 일정도 오늘·내일·이번 주 목록에 함께 보여요",
+      "명함첩 「연락처와 맞추기」: 명함과 폰 연락처를 이어 한쪽을 고치면 다른 쪽도 맞춰져요",
+      "공지사항: 새 소식을 홈의 종 단추와 설정에서 볼 수 있어요"
+     ]
+    },
+    "en": {
+     "title": "Memokan · What's new",
+     "items": [
+      "Memokan Plus: notes stay free as before. The AI assistant, to-dos, business cards and sync are part of Plus. To-dos and cards you already use stay free",
+      "AI assistant: tap \"AI\" in a note to polish, summarize or extract to-dos",
+      "To-dos: your phone calendar events now appear in Today, Tomorrow and This week",
+      "Business cards \"Sync with contacts\": edit one side and the other follows",
+      "Announcements: see news from the bell on Home or in Settings"
+     ]
+    },
+    "ja": {
+     "title": "Memokan · 新機能",
+     "items": [
+      "Memokan プラス：メモはこれまでどおり無料です。AIアシスタント・ToDo・名刺帳・同期はプラスで使えます。すでに使っているToDo・名刺は引き続き無料です",
+      "AIアシスタント：メモで「AI」をタップすると、文章を整え、要約し、ToDoを抽出します",
+      "ToDo：スマホのカレンダーの予定も今日・明日・今週に表示",
+      "名刺帳「連絡先と同期」：片方を直すともう片方も合わせます",
+      "お知らせ：ホームのベルと設定で新着情報を確認できます"
+     ]
+    },
+    "zh": {
+     "title": "Memokan · 新功能",
+     "items": [
+      "Memokan Plus：笔记仍然免费。AI 助手、待办、名片夹和同步属于 Plus。已在使用的待办和名片继续免费",
+      "AI 助手：在笔记中点「AI」，即可润色、摘要或提取待办",
+      "待办：手机日历的日程也会显示在今天、明天和本周",
+      "名片夹「与通讯录同步」：改一边，另一边也会跟着改",
+      "公告：在主页的铃铛或设置中查看新消息"
+     ]
+    },
+    "es": {
+     "title": "Memokan · Novedades",
+     "items": [
+      "Memokan Plus: las notas siguen siendo gratis. El asistente de IA, las tareas, las tarjetas y la sincronización son parte de Plus. Las tareas y tarjetas que ya usas siguen gratis",
+      "Asistente de IA: toca «IA» en una nota para pulir, resumir o extraer tareas",
+      "Tareas: los eventos del calendario del móvil aparecen en Hoy, Mañana y Esta semana",
+      "Tarjetas «Sincronizar con contactos»: edita un lado y el otro se actualiza",
+      "Avisos: mira las novedades en la campana de Inicio o en Ajustes"
+     ]
+    },
+    "pt": {
+     "title": "Memokan · Novidades",
+     "items": [
+      "Memokan Plus: as notas continuam grátis. Assistente de IA, tarefas, cartões e sincronização fazem parte do Plus. Tarefas e cartões que você já usa continuam grátis",
+      "Assistente de IA: toque em \"IA\" numa nota para aprimorar, resumir ou extrair tarefas",
+      "Tarefas: os eventos da agenda do celular aparecem em Hoje, Amanhã e Esta semana",
+      "Cartões \"Sincronizar com contatos\": edite um lado e o outro acompanha",
+      "Avisos: veja novidades no sino da tela inicial ou em Ajustes"
+     ]
+    },
+    "fr": {
+     "title": "Memokan · Nouveautés",
+     "items": [
+      "Memokan Plus : les notes restent gratuites. Assistant IA, tâches, cartes de visite et synchro font partie de Plus. Les tâches et cartes déjà utilisées restent gratuites",
+      "Assistant IA : touchez « IA » pour améliorer, résumer ou extraire des tâches",
+      "Tâches : les événements de l’agenda du téléphone apparaissent dans Aujourd’hui, Demain et Cette semaine",
+      "Cartes « Synchro avec les contacts » : modifiez un côté, l’autre suit",
+      "Annonces : via la cloche de l’accueil ou les Réglages"
+     ]
+    },
+    "de": {
+     "title": "Memokan · Neu",
+     "items": [
+      "Memokan Plus: Notizen bleiben kostenlos. KI-Assistent, Aufgaben, Visitenkarten und Sync gehören zu Plus. Bereits genutzte Aufgaben und Karten bleiben kostenlos",
+      "KI-Assistent: Tippe auf „KI“, um Text zu überarbeiten, zusammenzufassen oder Aufgaben zu finden",
+      "Aufgaben: Handykalender-Termine stehen in Heute, Morgen und Diese Woche",
+      "Visitenkarten „Mit Kontakten abgleichen“: Änderst du eine Seite, folgt die andere",
+      "Mitteilungen: über die Glocke auf der Startseite oder in den Einstellungen"
+     ]
+    },
+    "nl": {
+     "title": "Memokan · Nieuw",
+     "items": [
+      "Memokan Plus: notities blijven gratis. AI-assistent, taken, visitekaartjes en synchronisatie horen bij Plus. Taken en kaartjes die je al gebruikt blijven gratis",
+      "AI-assistent: tik op \"AI\" in een notitie om te verbeteren, samen te vatten of taken eruit te halen",
+      "Taken: afspraken uit je telefoonagenda staan nu bij Vandaag, Morgen en Deze week",
+      "Visitekaartjes \"Synchroniseren met contacten\": wijzig één kant en de andere volgt",
+      "Mededelingen: nieuws via de bel op Start of in Instellingen"
+     ]
+    },
+    "pl": {
+     "title": "Memokan · Nowości",
+     "items": [
+      "Memokan Plus: notatki pozostają bezpłatne. Asystent AI, zadania, wizytownik i synchronizacja są w Plus. Zadania i wizytówki, których już używasz, pozostają bezpłatne",
+      "Asystent AI: stuknij „AI” w notatce, by poprawić, streścić lub wyciągnąć zadania",
+      "Zadania: wydarzenia z kalendarza telefonu widać w Dziś, Jutro i W tym tygodniu",
+      "Wizytownik „Synchronizuj z kontaktami”: zmień jedną stronę, druga się dopasuje",
+      "Ogłoszenia: nowości pod dzwonkiem na ekranie głównym lub w Ustawieniach"
+     ]
+    },
+    "ro": {
+     "title": "Memokan · Noutăți",
+     "items": [
+      "Memokan Plus: notițele rămân gratuite. Asistentul AI, sarcinile, cărțile de vizită și sincronizarea fac parte din Plus. Sarcinile și cărțile deja folosite rămân gratuite",
+      "Asistent AI: atinge „AI” într-o notiță pentru a îmbunătăți, rezuma sau extrage sarcini",
+      "Sarcini: evenimentele din calendarul telefonului apar la Azi, Mâine și Săptămâna aceasta",
+      "Cărți de vizită „Sincronizare cu contactele”: modifici o parte, cealaltă urmează",
+      "Anunțuri: din clopoțel sau din Setări"
+     ]
+    },
+    "tr": {
+     "title": "Memokan · Yenilikler",
+     "items": [
+      "Memokan Plus: notlar eskisi gibi ücretsiz. Yapay zekâ asistanı, görevler, kartvizitler ve eşitleme Plus’ta. Zaten kullandığın görevler ve kartvizitler ücretsiz kalır",
+      "Yapay zekâ asistanı: bir notta “AI”ya dokunarak metni düzelt, özetle veya görev çıkar",
+      "Görevler: telefon takvimindeki etkinlikler Bugün, Yarın ve Bu hafta listelerinde",
+      "Kartvizitler “Kişilerle eşitle”: bir tarafı düzenle, diğeri de güncellensin",
+      "Duyurular: yenilikleri ana ekrandaki zilden veya Ayarlar’dan gör"
+     ]
+    },
+    "th": {
+     "title": "Memokan · มีอะไรใหม่",
+     "items": [
+      "Memokan Plus: โน้ตยังใช้ฟรีเหมือนเดิม ผู้ช่วย AI สิ่งที่ต้องทำ สมุดนามบัตร และการซิงค์อยู่ใน Plus สิ่งที่ต้องทำและนามบัตรที่ใช้อยู่แล้วยังใช้ฟรีต่อได้",
+      "ผู้ช่วย AI: แตะ \"AI\" ในโน้ตเพื่อขัดเกลา สรุป หรือดึงสิ่งที่ต้องทำ",
+      "สิ่งที่ต้องทำ: กิจกรรมจากปฏิทินในมือถือแสดงในวันนี้ พรุ่งนี้ และสัปดาห์นี้",
+      "สมุดนามบัตร \"ซิงค์กับรายชื่อติดต่อ\": แก้ด้านหนึ่ง อีกด้านจะตามไปด้วย",
+      "ประกาศ: ดูข่าวใหม่จากกระดิ่งในหน้าหลักหรือในการตั้งค่า"
+     ]
+    },
+    "ar": {
+     "title": "Memokan · الجديد",
+     "items": [
+      "Memokan Plus: تبقى الملاحظات مجانية كما هي. مساعد الذكاء الاصطناعي والمهام وبطاقات العمل والمزامنة ضمن Plus. المهام والبطاقات التي تستخدمها بالفعل تبقى مجانية",
+      "مساعد الذكاء الاصطناعي: اضغط «AI» في الملاحظة للتحسين أو التلخيص أو استخراج المهام",
+      "المهام: تظهر أحداث تقويم الهاتف في اليوم وغدًا وهذا الأسبوع",
+      "بطاقات العمل «المزامنة مع جهات الاتصال»: عدّل جانبًا فيتبعه الآخر",
+      "الإعلانات: شاهد الجديد من الجرس في الرئيسية أو من الإعدادات"
+     ]
+    }
+   }
+  }
+ ]
+}
