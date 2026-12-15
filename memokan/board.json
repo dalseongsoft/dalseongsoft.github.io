@@ -2,6 +2,169 @@
  "v": 1,
  "items": [
   {
+   "id": "v27-tools-1216",
+   "date": "2026-12-16",
+   "minBuild": 27,
+   "list": true,
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "메모칸 · 새 기능",
+     "items": [
+      "손글씨: 도구줄의 「손글씨」로 S펜·스타일러스 펜으로 메모 안에 바로 쓸 수 있어요. 손가락으로 누르면 크게 쓰는 화면이 열려요",
+      "여러 메모 한꺼번에 지우기: 메모장 위 「여러 개 선택」으로 골라 휴지통으로 보내요. 메모를 꾹 눌러도 바로 휴지통으로 보낼 수 있어요",
+      "가로 화면: 폰을 눕히면 위아래 막대가 얇아져 쓰는 칸이 넓어져요",
+      "글자 크기: 「Aa」에서 포인트(pt)로 크기를 고를 수 있어요",
+      "책장 순서: 책장 화면 ⋯ 메뉴의 「책장 순서 바꾸기」로 원하는 순서로 놓아요",
+      "도장: 「검토」 도장이 생겼고, 긴 외국어 도장도 잘 보이게 했어요"
+     ]
+    },
+    "en": {
+     "title": "Memokan · What's new",
+     "items": [
+      "Handwriting: tap \"Handwriting\" in the toolbar to write right in your note with an S Pen or stylus. Tap with your finger to open a larger writing screen",
+      "Delete many notes at once: tap \"Select multiple\" at the top of a notebook, pick notes, then \"Move to trash\". You can also long-press a note to send it straight to the trash",
+      "Landscape: turn your phone sideways and the top and bottom bars slim down for more writing space",
+      "Text size: in \"Aa\", choose a size in points (pt)",
+      "Shelf order: use \"Reorder shelves\" in the ⋯ menu on Shelves to arrange them your way",
+      "Stamps: new \"Verify\" stamp, and long stamps in other languages now show clearly"
+     ]
+    },
+    "ja": {
+     "title": "Memokan · 新機能",
+     "items": [
+      "手書き：ツールバーの「手書き」で、Sペンやスタイラスペンでメモに直接書けます。指でタップすると大きく書ける画面が開きます",
+      "複数のメモをまとめて削除：ノート上部の「複数選択」で選んで「ゴミ箱に移動」。メモを長押ししてもすぐゴミ箱に移動できます",
+      "横画面：スマホを横にすると上下のバーが細くなり、書くスペースが広がります",
+      "文字サイズ：「Aa」からポイント（pt）でサイズを選べます",
+      "本棚の順番：本棚画面の ⋯ メニューの「本棚の並べ替え」で好きな順に並べられます",
+      "はんこ：「要検討」はんこが加わり、外国語の長いはんこも見やすくなりました"
+     ]
+    },
+    "zh": {
+     "title": "Memokan · 新功能",
+     "items": [
+      "手写：点工具栏的「手写」，就能用 S Pen 或触控笔直接在笔记里书写。用手指点按会打开大的书写画面",
+      "一次删除多条笔记：在笔记本上方点「多选」，选好后「移到回收站」。长按笔记也能直接移到回收站",
+      "横屏：把手机横过来，上下栏会变窄，书写空间更大",
+      "字号：在「Aa」中可按磅值（pt）选择大小",
+      "书架顺序：在书架页面的 ⋯ 菜单中点「调整书架顺序」，按你喜欢的顺序摆放",
+      "印章：新增「待审」印章，较长的外语印章也更清楚了"
+     ]
+    },
+    "es": {
+     "title": "Memokan · Novedades",
+     "items": [
+      "Escritura a mano: toca «Escritura a mano» en la barra de herramientas para escribir directamente en la nota con un S Pen o lápiz óptico. Si tocas con el dedo, se abre una pantalla grande para escribir",
+      "Borrar varias notas a la vez: en el cuaderno, toca «Seleccionar varias», elige las notas y luego «Mover a la papelera». También puedes mantener pulsada una nota para enviarla directamente a la papelera",
+      "Pantalla horizontal: gira el móvil y las barras de arriba y abajo se estrechan para dejar más espacio para escribir",
+      "Tamaño de letra: en «Aa» puedes elegir el tamaño en puntos (pt)",
+      "Orden de estantes: en el menú ⋯ de Estantes, toca «Reordenar estantes» y colócalos como quieras",
+      "Sellos: nuevo sello «Pendiente», y los sellos largos en otros idiomas ahora se leen bien"
+     ]
+    },
+    "pt": {
+     "title": "Memokan · Novidades",
+     "items": [
+      "Escrita à mão: toque em \"Escrita à mão\" na barra de ferramentas para escrever direto na nota com S Pen ou caneta stylus. Tocando com o dedo, abre uma tela grande para escrever",
+      "Apagar várias notas de uma vez: no caderno, toque em \"Selecionar várias\", escolha as notas e depois \"Mover para a Lixeira\". Também dá para tocar e segurar uma nota para mandá-la direto para a Lixeira",
+      "Tela na horizontal: deite o celular e as barras de cima e de baixo ficam finas, deixando mais espaço para escrever",
+      "Tamanho da fonte: em \"Aa\", escolha o tamanho em pontos (pt)",
+      "Ordem das estantes: no menu ⋯ de Estantes, toque em \"Reordenar estantes\" e organize como quiser",
+      "Carimbos: novo carimbo \"Em análise\", e carimbos longos em outros idiomas agora aparecem bem"
+     ]
+    },
+    "fr": {
+     "title": "Memokan · Nouveautés",
+     "items": [
+      "Écriture manuscrite : touchez « Écriture manuscrite » dans la barre d’outils pour écrire directement dans la note avec un S Pen ou un stylet. Au doigt, un grand écran d’écriture s’ouvre",
+      "Supprimer plusieurs notes d’un coup : en haut du carnet, touchez « Sélection multiple », choisissez les notes puis « Mettre à la corbeille ». Un appui long sur une note l’envoie aussi directement à la corbeille",
+      "Écran horizontal : tournez le téléphone, les barres du haut et du bas s’affinent et laissent plus de place pour écrire",
+      "Taille de police : dans « Aa », choisissez la taille en points (pt)",
+      "Ordre des étagères : dans le menu ⋯ des Étagères, touchez « Réorganiser les étagères » pour les ranger à votre façon",
+      "Tampons : nouveau tampon « À vérifier », et les tampons longs dans d’autres langues s’affichent bien"
+     ]
+    },
+    "de": {
+     "title": "Memokan · Neu",
+     "items": [
+      "Handschrift: Mit „Handschrift“ in der Werkzeugleiste schreibst du mit S Pen oder Eingabestift direkt in die Notiz. Tippst du mit dem Finger, öffnet sich ein großer Schreibbereich",
+      "Mehrere Notizen auf einmal löschen: Tippe oben im Notizbuch auf „Mehrere auswählen“, wähle Notizen und dann „In den Papierkorb“. Langes Drücken auf eine Notiz legt sie auch direkt in den Papierkorb",
+      "Querformat: Drehst du das Handy, werden die Leisten oben und unten schmaler und du hast mehr Platz zum Schreiben",
+      "Schriftgröße: Unter „Aa“ wählst du die Größe in Punkt (pt)",
+      "Regal-Reihenfolge: Mit „Regale sortieren“ im ⋯-Menü unter Regale ordnest du sie nach Wunsch",
+      "Stempel: Neuer Stempel „Prüfen“, und lange Stempel in anderen Sprachen sind jetzt gut lesbar"
+     ]
+    },
+    "nl": {
+     "title": "Memokan · Nieuw",
+     "items": [
+      "Handschrift: met \"Handschrift\" in de werkbalk schrijf je met een S Pen of stylus direct in je notitie. Tik je met je vinger, dan opent een groot schrijfscherm",
+      "Meerdere notities tegelijk verwijderen: tik bovenaan het notitieboek op \"Meerdere selecteren\", kies notities en dan \"Naar prullenbak\". Houd een notitie ingedrukt om hem meteen naar de prullenbak te sturen",
+      "Liggend scherm: draai je telefoon en de balken boven en onder worden smaller, zodat je meer schrijfruimte hebt",
+      "Tekstgrootte: kies in \"Aa\" de grootte in punten (pt)",
+      "Volgorde van planken: met \"Planken herschikken\" in het ⋯-menu bij Planken zet je ze in je eigen volgorde",
+      "Stempels: nieuwe stempel \"Nakijken\", en lange stempels in andere talen zijn nu goed leesbaar"
+     ]
+    },
+    "pl": {
+     "title": "Memokan · Nowości",
+     "items": [
+      "Pismo odręczne: stuknij „Pismo odręczne” na pasku narzędzi, by pisać rysikiem S Pen lub innym rysikiem prosto w notatce. Stuknięcie palcem otwiera duży ekran do pisania",
+      "Usuwanie wielu notatek naraz: u góry notatnika stuknij „Zaznacz kilka”, wybierz notatki, a potem „Przenieś do Kosza”. Możesz też przytrzymać notatkę, by od razu przenieść ją do Kosza",
+      "Ekran poziomy: obróć telefon, a górny i dolny pasek się zwężą, więc zostanie więcej miejsca na pisanie",
+      "Rozmiar tekstu: w „Aa” wybierzesz rozmiar w punktach (pt)",
+      "Kolejność półek: w menu ⋯ na ekranie Półki wybierz „Zmień kolejność półek” i ułóż je po swojemu",
+      "Pieczątki: nowa pieczątka „Do sprawdzenia”, a długie pieczątki w innych językach są teraz czytelne"
+     ]
+    },
+    "ro": {
+     "title": "Memokan · Noutăți",
+     "items": [
+      "Scris de mână: atinge „Scris de mână” din bara de instrumente ca să scrii direct în notiță cu S Pen sau un stylus. Dacă atingi cu degetul, se deschide un ecran mare de scris",
+      "Ștergi mai multe notițe deodată: sus în caiet, atinge „Selectează mai multe”, alege notițele, apoi „Mută în coșul de gunoi”. Poți și să ții apăsat pe o notiță ca s-o muți direct în coș",
+      "Ecran orizontal: întoarce telefonul, iar barele de sus și de jos se subțiază, ca să ai mai mult loc de scris",
+      "Dimensiune text: în „Aa” alegi mărimea în puncte (pt)",
+      "Ordinea rafturilor: din meniul ⋯ de la Rafturi, atinge „Reordonează rafturile” și așază-le cum vrei",
+      "Ștampile: ștampila nouă „De verificat”, iar ștampilele lungi în alte limbi se văd acum bine"
+     ]
+    },
+    "tr": {
+     "title": "Memokan · Yenilikler",
+     "items": [
+      "El yazısı: araç çubuğundaki “El yazısı” ile S Pen veya ekran kalemiyle notun içine doğrudan yaz. Parmağınla dokunursan büyük bir yazma ekranı açılır",
+      "Birden çok notu birlikte sil: defterin üstündeki “Birden fazla seç” ile notları seç ve “Çöp kutusuna taşı”. Bir nota uzun basarak da onu hemen çöp kutusuna taşıyabilirsin",
+      "Yatay ekran: telefonu yan çevirince üst ve alt çubuklar incelir, yazma alanı genişler",
+      "Yazı boyutu: “Aa” bölümünde boyutu punto (pt) olarak seçebilirsin",
+      "Raf sırası: Raflar ekranındaki ⋯ menüsünden “Raf sırasını değiştir” ile rafları istediğin sıraya koy",
+      "Damgalar: yeni “İncele” damgası geldi; diğer dillerdeki uzun damgalar da artık rahat okunuyor"
+     ]
+    },
+    "th": {
+     "title": "Memokan · มีอะไรใหม่",
+     "items": [
+      "ลายมือ: แตะ \"ลายมือ\" ในแถบเครื่องมือเพื่อเขียนลงในโน้ตได้ทันทีด้วย S Pen หรือปากกาสไตลัส ถ้าแตะด้วยนิ้วจะเปิดหน้าจอเขียนขนาดใหญ่",
+      "ลบโน้ตหลายรายการพร้อมกัน: แตะ \"เลือกหลายรายการ\" ที่ด้านบนของสมุดโน้ต เลือกโน้ต แล้วแตะ \"ย้ายไปถังขยะ\" หรือกดโน้ตค้างไว้เพื่อย้ายไปถังขยะได้ทันที",
+      "หน้าจอแนวนอน: เมื่อตะแคงมือถือ แถบด้านบนและด้านล่างจะบางลง พื้นที่เขียนจึงกว้างขึ้น",
+      "ขนาดตัวอักษร: เลือกขนาดเป็นพอยต์ (pt) ได้ใน \"Aa\"",
+      "ลำดับชั้นหนังสือ: ใช้ \"จัดลำดับชั้นหนังสือ\" ในเมนู ⋯ ของหน้าชั้นหนังสือ เพื่อเรียงตามที่ต้องการ",
+      "ตราประทับ: เพิ่มตรา \"ตรวจสอบ\" และตราประทับภาษาอื่นที่ยาวก็อ่านง่ายขึ้น"
+     ]
+    },
+    "ar": {
+     "title": "Memokan · الجديد",
+     "items": [
+      "الكتابة بخط اليد: اضغط «الكتابة بخط اليد» في شريط الأدوات لتكتب مباشرة داخل الملاحظة بقلم S Pen أو قلم اللمس. وإذا لمست بإصبعك تُفتح شاشة كتابة كبيرة",
+      "حذف عدة ملاحظات معًا: من أعلى الدفتر اضغط «تحديد متعدد» واختر الملاحظات ثم «نقل إلى سلة المحذوفات». ويمكنك أيضًا الضغط مطولًا على ملاحظة لنقلها مباشرة إلى سلة المحذوفات",
+      "الشاشة الأفقية: أمِل هاتفك فتصبح الأشرطة العلوية والسفلية أنحف وتتسع مساحة الكتابة",
+      "حجم الخط: من «Aa» اختر الحجم بالنقاط (pt)",
+      "ترتيب الرفوف: من قائمة ⋯ في شاشة الرفوف اختر «إعادة ترتيب الرفوف» ورتّبها كما تريد",
+      "الأختام: ختم جديد «للتدقيق»، وأصبحت الأختام الطويلة بلغات أخرى واضحة"
+     ]
+    }
+   }
+  },
+  {
    "id": "v27-whatsnew",
    "date": "2026-12-15",
    "minBuild": 27,
