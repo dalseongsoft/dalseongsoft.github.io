@@ -312,6 +312,510 @@
      ]
     }
    }
+  },
+  {
+   "id": "tip-1",
+   "date": "2026-12-16",
+   "drip": "tips",
+   "step": 1,
+   "minBuild": 999,
+   "dripMinBuild": 27,
+   "list": true,
+   "popup": {
+    "max": 1,
+    "image": "https://dalseongsoft.github.io/memokan/tips/tip1.jpg"
+   },
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "하루 팁 · 사진 속 글자도 검색돼요",
+     "body": "메모에 넣은 사진 속 글자도 검색에 걸려요. 영수증, 명함, 안내문, 칠판 사진을 넣어 두고 홈의 검색에서 낱말을 넣어 보세요. 글자는 폰 안에서만 읽고, 사진을 넣고 잠시 뒤부터 찾을 수 있어요."
+    },
+    "en": {
+     "title": "Daily tip · Search the text in your photos",
+     "body": "Text in photos you add to notes shows up in search too. Add photos of receipts, business cards, notices or whiteboards, then type a word in Search on Home. Text is read only on your phone, and you can find a photo shortly after adding it."
+    },
+    "ja": {
+     "title": "今日のヒント · 写真の中の文字も検索できます",
+     "body": "メモに入れた写真の中の文字も検索で見つかります。レシートや名刺、お知らせ、黒板の写真を入れておき、ホームの検索で言葉を入れてみてください。文字の読み取りはスマホの中だけで行い、写真を入れて少したつと検索できるようになります。"
+    },
+    "zh": {
+     "title": "每日小贴士 · 照片里的文字也能搜索",
+     "body": "笔记里照片上的文字也能搜到。把收据、名片、通知、黑板的照片放进笔记，然后在首页的搜索里输入词语试试。文字只在手机内识别，放入照片稍等片刻就能搜到。"
+    },
+    "es": {
+     "title": "Consejo del día · Busca el texto de tus fotos",
+     "body": "El texto de las fotos que añades a tus notas también aparece al buscar. Añade fotos de recibos, tarjetas de visita, avisos o pizarras y escribe una palabra en Buscar, en Inicio. El texto se lee solo en tu móvil y podrás encontrar la foto poco después de añadirla."
+    },
+    "pt": {
+     "title": "Dica do dia · Busque o texto das suas fotos",
+     "body": "O texto das fotos que você coloca nas notas também aparece na busca. Adicione fotos de recibos, cartões de visita, avisos ou lousas e digite uma palavra em Buscar, no Início. O texto é lido só no seu celular, e a foto pode ser encontrada pouco depois de adicionada."
+    },
+    "fr": {
+     "title": "Astuce du jour · Recherchez le texte de vos photos",
+     "body": "Le texte des photos ajoutées à vos notes apparaît aussi dans la recherche. Ajoutez des photos de tickets, cartes de visite, affiches ou tableaux, puis tapez un mot dans Rechercher depuis l’Accueil. Le texte est lu uniquement sur votre téléphone, et vous retrouvez la photo peu après l’avoir ajoutée."
+    },
+    "de": {
+     "title": "Tipp des Tages · Text in Fotos durchsuchen",
+     "body": "Auch Text in Fotos, die du in Notizen einfügst, wird bei der Suche gefunden. Füge Fotos von Belegen, Visitenkarten, Aushängen oder Tafeln ein und gib unter Start in der Suche ein Wort ein. Der Text wird nur auf deinem Handy gelesen, und kurz nach dem Einfügen findest du das Foto."
+    },
+    "nl": {
+     "title": "Tip van de dag · Zoek ook tekst in foto's",
+     "body": "Tekst in foto's die je aan notities toevoegt, vind je ook met zoeken. Voeg foto's toe van bonnetjes, visitekaartjes, mededelingen of schoolborden en typ een woord bij Zoeken op Home. De tekst wordt alleen op je telefoon gelezen, en kort na het toevoegen kun je de foto vinden."
+    },
+    "pl": {
+     "title": "Porada dnia · Wyszukuj tekst na zdjęciach",
+     "body": "Tekst na zdjęciach dodanych do notatek też znajdziesz w wyszukiwaniu. Dodaj zdjęcia paragonów, wizytówek, ogłoszeń lub tablic i wpisz słowo w Szukaj na karcie Główna. Tekst jest odczytywany tylko na telefonie, a zdjęcie da się znaleźć chwilę po dodaniu."
+    },
+    "ro": {
+     "title": "Sfatul zilei · Caută și textul din fotografii",
+     "body": "Textul din fotografiile puse în notițe apare și la căutare. Adaugă fotografii cu bonuri, cărți de vizită, anunțuri sau table și scrie un cuvânt în Caută, din Acasă. Textul e citit doar pe telefon, iar fotografia poate fi găsită la scurt timp după ce o adaugi."
+    },
+    "tr": {
+     "title": "Günün ipucu · Fotoğraflardaki yazılar da aranır",
+     "body": "Notlara eklediğin fotoğraflardaki yazılar da aramada çıkar. Fiş, kartvizit, duyuru ya da tahta fotoğraflarını ekle ve Ana sayfa'daki Ara'ya bir kelime yaz. Yazılar yalnızca telefonunda okunur; fotoğrafı ekledikten kısa süre sonra bulabilirsin."
+    },
+    "th": {
+     "title": "เคล็ดลับประจำวัน · ค้นหาข้อความภาษาอังกฤษในรูปภาพได้",
+     "body": "ข้อความภาษาอังกฤษหรือตัวอักษรละตินอื่น ๆ ในรูปภาพที่ใส่ไว้ในโน้ตก็ค้นหาได้ ลองใส่รูปใบเสร็จ นามบัตร ป้ายประกาศ หรือกระดาน แล้วพิมพ์คำในช่องค้นหาที่หน้าหลัก ระบบอ่านข้อความในโทรศัพท์เท่านั้น และค้นหาได้หลังใส่รูปไม่นาน"
+    },
+    "ar": {
+     "title": "نصيحة اليوم · ابحث عن الكلمات الإنجليزية في صورك",
+     "body": "يمكنك أيضًا البحث عن النص المكتوب بالإنجليزية أو بحروف لاتينية أخرى في الصور التي تضيفها إلى ملاحظاتك. أضف صور الإيصالات أو بطاقات العمل أو الإعلانات أو السبورة، ثم اكتب كلمة في البحث من الشاشة الرئيسية. تُقرأ النصوص على هاتفك فقط، ويمكنك العثور على الصورة بعد إضافتها بقليل."
+    }
+   }
+  },
+  {
+   "id": "tip-2",
+   "date": "2026-12-16",
+   "drip": "tips",
+   "step": 2,
+   "minBuild": 999,
+   "dripMinBuild": 27,
+   "list": true,
+   "popup": {
+    "max": 1,
+    "image": "https://dalseongsoft.github.io/memokan/tips/tip2.jpg"
+   },
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "하루 팁 · S펜으로 메모에 바로 써요",
+     "body": "메모 도구줄의 「손글씨」를 누르면 손글씨 칸이 생겨요. S펜이나 스타일러스 펜으로 칸에 바로 쓰면 돼요. 칸을 누르면 크게 쓰는 화면이 열리고, 펜이 없으면 거기서 「손가락으로 쓰기」를 켜세요."
+    },
+    "en": {
+     "title": "Daily tip · Write in notes with your S Pen",
+     "body": "Tap \"Handwriting\" in the note toolbar to add a handwriting box. Write right in it with an S Pen or stylus. Tap the box to open a larger writing screen, and if you don't have a pen, turn on \"Write with your finger\" there."
+    },
+    "ja": {
+     "title": "今日のヒント · Sペンでメモに直接書けます",
+     "body": "メモのツールバーで「手書き」をタップすると手書き欄ができます。Sペンやスタイラスペンで欄にそのまま書けます。欄をタップすると大きく書ける画面が開き、ペンがないときはそこで「指で書く」をオンにしてください。"
+    },
+    "zh": {
+     "title": "每日小贴士 · 用 S Pen 直接在笔记里写",
+     "body": "点笔记工具栏的「手写」，就会出现手写框。用 S Pen 或触控笔直接在框里写就行。点按手写框会打开大的书写画面；没有笔的话，在那里打开「用手指书写」。"
+    },
+    "es": {
+     "title": "Consejo del día · Escribe en tus notas con el S Pen",
+     "body": "Toca «Escritura a mano» en la barra de herramientas de la nota para añadir un recuadro de escritura. Escribe directamente en él con el S Pen o un lápiz óptico. Al tocar el recuadro se abre una pantalla grande para escribir; si no tienes lápiz, activa ahí «Escribir con el dedo»."
+    },
+    "pt": {
+     "title": "Dica do dia · Escreva nas notas com a S Pen",
+     "body": "Toque em \"Escrita à mão\" na barra de ferramentas da nota para criar um espaço de escrita. Escreva direto nele com a S Pen ou uma caneta stylus. Toque no espaço para abrir uma tela grande de escrita; se não tiver caneta, ative \"Escrever com o dedo\" ali."
+    },
+    "fr": {
+     "title": "Astuce du jour · Écrivez dans vos notes au S Pen",
+     "body": "Touchez « Écriture manuscrite » dans la barre d’outils de la note pour ajouter une zone d’écriture. Écrivez-y directement avec un S Pen ou un stylet. Touchez la zone pour ouvrir un grand écran d’écriture ; sans stylet, activez-y « Écrire au doigt »."
+    },
+    "de": {
+     "title": "Tipp des Tages · Mit dem S Pen direkt in Notizen schreiben",
+     "body": "Tippe in der Werkzeugleiste der Notiz auf „Handschrift“, dann erscheint ein Handschriftfeld. Schreib einfach mit S Pen oder Eingabestift hinein. Tippst du auf das Feld, öffnet sich ein großer Schreibbereich; ohne Stift schalte dort „Mit dem Finger schreiben“ ein."
+    },
+    "nl": {
+     "title": "Tip van de dag · Schrijf met je S Pen in notities",
+     "body": "Tik in de werkbalk van de notitie op \"Handschrift\" om een handschriftvak toe te voegen. Schrijf er direct in met een S Pen of stylus. Tik op het vak om een groot schrijfscherm te openen; heb je geen pen, zet daar dan \"Met je vinger schrijven\" aan."
+    },
+    "pl": {
+     "title": "Porada dnia · Pisz w notatkach rysikiem S Pen",
+     "body": "Stuknij „Pismo odręczne” na pasku narzędzi notatki, a pojawi się pole do pisania. Pisz w nim od razu rysikiem S Pen lub innym rysikiem. Stuknięcie pola otwiera duży ekran do pisania; jeśli nie masz rysika, włącz tam „Pisz palcem”."
+    },
+    "ro": {
+     "title": "Sfatul zilei · Scrie în notițe cu S Pen",
+     "body": "Atinge „Scris de mână” din bara de instrumente a notiței ca să apară o casetă de scris. Scrie direct în ea cu S Pen sau un stylus. Atinge caseta ca să deschizi un ecran mare de scris; dacă n-ai stylus, activează acolo „Scrie cu degetul”."
+    },
+    "tr": {
+     "title": "Günün ipucu · S Pen ile notlara doğrudan yaz",
+     "body": "Notun araç çubuğundaki “El yazısı”na dokununca bir el yazısı alanı eklenir. S Pen veya ekran kalemiyle doğrudan bu alana yaz. Alana dokununca büyük yazma ekranı açılır; kalemin yoksa orada “Parmakla yaz”ı aç."
+    },
+    "th": {
+     "title": "เคล็ดลับประจำวัน · เขียนลงโน้ตด้วย S Pen ได้เลย",
+     "body": "แตะ \"ลายมือ\" ในแถบเครื่องมือของโน้ตเพื่อเพิ่มช่องเขียนลายมือ แล้วเขียนลงในช่องได้ทันทีด้วย S Pen หรือปากกาสไตลัส แตะที่ช่องเพื่อเปิดหน้าจอเขียนขนาดใหญ่ ถ้าไม่มีปากกา ให้เปิด \"เขียนด้วยนิ้ว\" ที่หน้านั้น"
+    },
+    "ar": {
+     "title": "نصيحة اليوم · اكتب في ملاحظاتك بقلم S Pen",
+     "body": "اضغط «الكتابة بخط اليد» في شريط أدوات الملاحظة لتظهر خانة للكتابة اليدوية، ثم اكتب فيها مباشرة بقلم S Pen أو قلم اللمس. اضغط الخانة لتُفتح شاشة كتابة كبيرة، وإن لم يكن لديك قلم ففعّل «الكتابة بالإصبع» هناك."
+    }
+   }
+  },
+  {
+   "id": "tip-3",
+   "date": "2026-12-16",
+   "drip": "tips",
+   "step": 3,
+   "minBuild": 999,
+   "dripMinBuild": 27,
+   "list": true,
+   "popup": {
+    "max": 1,
+    "image": "https://dalseongsoft.github.io/memokan/tips/tip3.jpg"
+   },
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "하루 팁 · 메모 여러 개를 한 번에 정리해요",
+     "body": "메모장에서 메모를 꾹 누르면 바로 휴지통으로 보낼 수 있어요. 여러 개는 「여러 개 선택」으로 골라 한 번에 보내요. 휴지통에서 30일 안에 되살릴 수 있어요."
+    },
+    "en": {
+     "title": "Daily tip · Clean up several notes at once",
+     "body": "In a notebook, long-press a note to send it straight to the trash. For several notes, pick them with \"Select multiple\" and send them all at once. You can restore them from the trash within 30 days."
+    },
+    "ja": {
+     "title": "今日のヒント · 複数のメモをまとめて整理",
+     "body": "ノートでメモを長押しすると、すぐゴミ箱に移動できます。複数のときは「複数選択」で選んでまとめて移動できます。30日以内ならゴミ箱から元に戻せます。"
+    },
+    "zh": {
+     "title": "每日小贴士 · 一次整理多条笔记",
+     "body": "在笔记本里长按笔记，就能直接移到回收站。要处理多条，用「多选」选好后一次移走。30 天内可从回收站恢复。"
+    },
+    "es": {
+     "title": "Consejo del día · Limpia varias notas de una vez",
+     "body": "En un cuaderno, mantén pulsada una nota para enviarla directamente a la papelera. Para varias, elígelas con «Seleccionar varias» y envíalas de una vez. Puedes recuperarlas de la papelera durante 30 días."
+    },
+    "pt": {
+     "title": "Dica do dia · Organize várias notas de uma vez",
+     "body": "No caderno, toque e segure uma nota para mandá-la direto para a Lixeira. Para várias, escolha com \"Selecionar várias\" e mande todas de uma vez. Você pode restaurá-las da Lixeira em até 30 dias."
+    },
+    "fr": {
+     "title": "Astuce du jour · Rangez plusieurs notes d’un coup",
+     "body": "Dans un carnet, un appui long sur une note l’envoie directement à la corbeille. Pour plusieurs notes, choisissez-les avec « Sélection multiple » et envoyez-les d’un coup. Vous pouvez les restaurer depuis la corbeille pendant 30 jours."
+    },
+    "de": {
+     "title": "Tipp des Tages · Mehrere Notizen auf einmal aufräumen",
+     "body": "Drückst du im Notizbuch lange auf eine Notiz, legst du sie direkt in den Papierkorb. Mehrere wählst du mit „Mehrere auswählen“ aus und verschiebst sie auf einmal. Du kannst sie 30 Tage lang aus dem Papierkorb wiederherstellen."
+    },
+    "nl": {
+     "title": "Tip van de dag · Meerdere notities tegelijk opruimen",
+     "body": "Houd in een notitieboek een notitie ingedrukt om hem meteen naar de prullenbak te sturen. Kies er meerdere met \"Meerdere selecteren\" en stuur ze in één keer weg. Je kunt ze binnen 30 dagen terugzetten uit de prullenbak."
+    },
+    "pl": {
+     "title": "Porada dnia · Porządkuj wiele notatek naraz",
+     "body": "W notatniku przytrzymaj notatkę, by od razu przenieść ją do Kosza. Kilka notatek wybierz przez „Zaznacz kilka” i przenieś za jednym razem. Możesz je przywrócić z Kosza w ciągu 30 dni."
+    },
+    "ro": {
+     "title": "Sfatul zilei · Fă ordine în mai multe notițe deodată",
+     "body": "Într-un caiet, ține apăsat pe o notiță ca s-o muți direct în coș. Pentru mai multe, alege-le cu „Selectează mai multe” și mută-le deodată. Le poți recupera din coșul de gunoi timp de 30 de zile."
+    },
+    "tr": {
+     "title": "Günün ipucu · Birden çok notu tek seferde temizle",
+     "body": "Defterde bir nota uzun basarak onu hemen çöp kutusuna taşıyabilirsin. Birden çok not için “Birden fazla seç” ile seçip hepsini tek seferde taşı. 30 gün içinde çöp kutusundan geri alabilirsin."
+    },
+    "th": {
+     "title": "เคล็ดลับประจำวัน · จัดการโน้ตหลายรายการในครั้งเดียว",
+     "body": "ในสมุดโน้ต กดโน้ตค้างไว้เพื่อย้ายไปถังขยะได้ทันที ถ้ามีหลายรายการ ให้เลือกด้วย \"เลือกหลายรายการ\" แล้วย้ายพร้อมกัน กู้คืนจากถังขยะได้ภายใน 30 วัน"
+    },
+    "ar": {
+     "title": "نصيحة اليوم · احذف عدة ملاحظات دفعة واحدة",
+     "body": "في الدفتر، اضغط مطولًا على ملاحظة لنقلها مباشرة إلى سلة المحذوفات. ولعدة ملاحظات، اخترها عبر «تحديد متعدد» وانقلها دفعة واحدة. يمكنك استعادتها من سلة المحذوفات خلال 30 يومًا."
+    }
+   }
+  },
+  {
+   "id": "tip-4",
+   "date": "2026-12-16",
+   "drip": "tips",
+   "step": 4,
+   "minBuild": 999,
+   "dripMinBuild": 27,
+   "list": true,
+   "popup": {
+    "max": 1,
+    "image": "https://dalseongsoft.github.io/memokan/tips/tip4.jpg"
+   },
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "하루 팁 · 폰을 눕히면 쓰는 칸이 넓어져요",
+     "body": "폰을 가로로 돌리면 위아래 막대가 얇아지고, 글을 쓰는 동안에는 제목 줄도 숨어요. 긴 글이나 표를 쓸 때 편해요."
+    },
+    "en": {
+     "title": "Daily tip · Turn your phone for more writing space",
+     "body": "Turn your phone sideways and the top and bottom bars slim down, and the title bar hides while you write. Handy for long text or tables."
+    },
+    "ja": {
+     "title": "今日のヒント · 横向きにすると書くスペースが広がります",
+     "body": "スマホを横にすると上下のバーが細くなり、書いている間はタイトル行も隠れます。長い文章や表を書くときに便利です。"
+    },
+    "zh": {
+     "title": "每日小贴士 · 手机横过来，书写区更宽",
+     "body": "把手机横过来，上下栏会变窄，书写时标题栏也会隐藏。写长文或表格时更方便。"
+    },
+    "es": {
+     "title": "Consejo del día · Gira el móvil y gana espacio para escribir",
+     "body": "Gira el móvil en horizontal y las barras de arriba y abajo se estrechan; mientras escribes, también se oculta la línea del título. Es cómodo para textos largos o tablas."
+    },
+    "pt": {
+     "title": "Dica do dia · Deite o celular e ganhe espaço",
+     "body": "Deite o celular na horizontal e as barras de cima e de baixo ficam finas; enquanto você escreve, a linha do título também some. Fica mais fácil escrever textos longos ou tabelas."
+    },
+    "fr": {
+     "title": "Astuce du jour · Plus de place en mode paysage",
+     "body": "Tournez le téléphone à l’horizontale : les barres du haut et du bas s’affinent, et la ligne de titre se cache pendant que vous écrivez. Pratique pour les longs textes ou les tableaux."
+    },
+    "de": {
+     "title": "Tipp des Tages · Quer gehalten mehr Platz zum Schreiben",
+     "body": "Drehst du das Handy quer, werden die Leisten oben und unten schmaler, und beim Schreiben verschwindet auch die Titelzeile. Praktisch für lange Texte oder Tabellen."
+    },
+    "nl": {
+     "title": "Tip van de dag · Liggend meer schrijfruimte",
+     "body": "Houd je telefoon liggend en de balken boven en onder worden smaller; tijdens het schrijven verdwijnt ook de titelregel. Handig voor lange teksten of tabellen."
+    },
+    "pl": {
+     "title": "Porada dnia · Obróć telefon, a miejsca przybędzie",
+     "body": "Obróć telefon poziomo, a paski u góry i u dołu staną się cieńsze; podczas pisania chowa się też wiersz tytułu. Wygodne przy długich tekstach i tabelach."
+    },
+    "ro": {
+     "title": "Sfatul zilei · Întoarce telefonul pentru mai mult spațiu",
+     "body": "Ține telefonul orizontal și barele de sus și de jos se subțiază, iar cât scrii se ascunde și rândul de titlu. E comod pentru texte lungi sau tabele."
+    },
+    "tr": {
+     "title": "Günün ipucu · Telefonu yan çevir, yazma alanı genişlesin",
+     "body": "Telefonu yatay çevirince üst ve alt çubuklar incelir, yazarken başlık satırı da gizlenir. Uzun yazılar ya da tablolar için rahattır."
+    },
+    "th": {
+     "title": "เคล็ดลับประจำวัน · หมุนโทรศัพท์แนวนอน พื้นที่เขียนกว้างขึ้น",
+     "body": "เมื่อหมุนโทรศัพท์เป็นแนวนอน แถบด้านบนและด้านล่างจะบางลง และระหว่างเขียนแถบชื่อเรื่องก็จะซ่อนไปด้วย สะดวกเวลาเขียนข้อความยาวหรือตาราง"
+    },
+    "ar": {
+     "title": "نصيحة اليوم · أدر هاتفك لمساحة كتابة أوسع",
+     "body": "أدر هاتفك أفقيًا فيصبح الشريطان العلوي والسفلي أنحف، ويختفي سطر العنوان أيضًا أثناء الكتابة. هذا مريح عند كتابة نص طويل أو جدول."
+    }
+   }
+  },
+  {
+   "id": "tip-5",
+   "date": "2026-12-16",
+   "drip": "tips",
+   "step": 5,
+   "minBuild": 999,
+   "dripMinBuild": 27,
+   "list": true,
+   "popup": {
+    "max": 1,
+    "image": "https://dalseongsoft.github.io/memokan/tips/tip5.jpg"
+   },
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "하루 팁 · 글자 크기를 pt로 골라요",
+     "body": "「Aa」에서 글자 크기를 8pt부터 72pt까지 고를 수 있어요. 인쇄하거나 PDF로 저장해도 같은 크기로 나와요."
+    },
+    "en": {
+     "title": "Daily tip · Choose text size in pt",
+     "body": "In \"Aa\", you can choose a text size from 8pt to 72pt. It stays the same size when you print or save as PDF."
+    },
+    "ja": {
+     "title": "今日のヒント · 文字サイズをptで選べます",
+     "body": "「Aa」で文字サイズを8ptから72ptまで選べます。印刷やPDF保存をしても同じサイズで出力されます。"
+    },
+    "zh": {
+     "title": "每日小贴士 · 用 pt 选择字号",
+     "body": "在「Aa」中可以选择 8pt 到 72pt 的字号。打印或保存为 PDF 时也是同样大小。"
+    },
+    "es": {
+     "title": "Consejo del día · Elige el tamaño de letra en pt",
+     "body": "En «Aa» puedes elegir el tamaño de letra de 8pt a 72pt. Al imprimir o guardar en PDF, sale con el mismo tamaño."
+    },
+    "pt": {
+     "title": "Dica do dia · Escolha o tamanho da fonte em pt",
+     "body": "Em \"Aa\", você escolhe o tamanho da fonte de 8pt a 72pt. Ao imprimir ou salvar em PDF, o tamanho continua o mesmo."
+    },
+    "fr": {
+     "title": "Astuce du jour · Choisissez la taille en pt",
+     "body": "Dans « Aa », choisissez une taille de police de 8pt à 72pt. À l’impression ou en PDF, la taille reste la même."
+    },
+    "de": {
+     "title": "Tipp des Tages · Schriftgröße in pt wählen",
+     "body": "Unter „Aa“ wählst du die Schriftgröße von 8pt bis 72pt. Auch beim Drucken oder Speichern als PDF bleibt die Größe gleich."
+    },
+    "nl": {
+     "title": "Tip van de dag · Kies de tekstgrootte in pt",
+     "body": "Bij \"Aa\" kies je een tekstgrootte van 8pt tot 72pt. Ook bij afdrukken of opslaan als pdf blijft de grootte gelijk."
+    },
+    "pl": {
+     "title": "Porada dnia · Wybierz rozmiar tekstu w pt",
+     "body": "W „Aa” wybierzesz rozmiar tekstu od 8pt do 72pt. Po wydrukowaniu lub zapisaniu do PDF rozmiar pozostaje taki sam."
+    },
+    "ro": {
+     "title": "Sfatul zilei · Alege dimensiunea textului în pt",
+     "body": "Din „Aa” poți alege dimensiunea textului de la 8pt la 72pt. La tipărire sau la salvarea ca PDF, dimensiunea rămâne aceeași."
+    },
+    "tr": {
+     "title": "Günün ipucu · Yazı boyutunu pt ile seç",
+     "body": "“Aa” içinden yazı boyutunu 8pt ile 72pt arasında seçebilirsin. Yazdırınca ya da PDF olarak kaydedince de aynı boyutta çıkar."
+    },
+    "th": {
+     "title": "เคล็ดลับประจำวัน · เลือกขนาดตัวอักษรเป็น pt",
+     "body": "ใน \"Aa\" เลือกขนาดตัวอักษรได้ตั้งแต่ 8pt ถึง 72pt เมื่อพิมพ์หรือบันทึกเป็น PDF ก็ได้ขนาดเท่าเดิม"
+    },
+    "ar": {
+     "title": "نصيحة اليوم · اختر حجم الخط بوحدة pt",
+     "body": "من «Aa» يمكنك اختيار حجم الخط من 8pt إلى 72pt. وعند الطباعة أو الحفظ بصيغة PDF يبقى الحجم نفسه."
+    }
+   }
+  },
+  {
+   "id": "tip-6",
+   "date": "2026-12-16",
+   "drip": "tips",
+   "step": 6,
+   "minBuild": 999,
+   "dripMinBuild": 27,
+   "list": true,
+   "popup": {
+    "max": 1,
+    "image": "https://dalseongsoft.github.io/memokan/tips/tip6.jpg"
+   },
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "하루 팁 · 「검토」 도장이 생겼어요",
+     "body": "「꾸미기」 › 스티커에서 중요·완료·확인·검토·보류 도장을 찍어 메모 상태를 한눈에 보여 주세요. 도장 색도 고를 수 있어요."
+    },
+    "en": {
+     "title": "Daily tip · New \"Verify\" stamp",
+     "body": "In \"Decorate\" › Stickers, add a Vital, Done, OK, Verify or Hold stamp to show a note's status at a glance. You can pick the stamp color too."
+    },
+    "ja": {
+     "title": "今日のヒント · 「要検討」はんこが加わりました",
+     "body": "「デコレーション」›ステッカーで重要・済・確認・要検討・保留のはんこを押すと、メモの状態がひと目でわかります。はんこの色も選べます。"
+    },
+    "zh": {
+     "title": "每日小贴士 · 新增「待审」印章",
+     "body": "在「装饰」›贴纸中盖上重要、完成、已阅、待审、待定印章，笔记状态一目了然。印章颜色也可以选。"
+    },
+    "es": {
+     "title": "Consejo del día · Nuevo sello «Pendiente»",
+     "body": "En «Decorar» › Stickers, pon los sellos ¡Ojo!, Hecho, Visto, Pendiente o Pausa para ver el estado de una nota de un vistazo. También puedes elegir el color del sello."
+    },
+    "pt": {
+     "title": "Dica do dia · Novo carimbo \"Em análise\"",
+     "body": "Em \"Decorar\" › Adesivo, use os carimbos Importante, Feito, Visto, Em análise ou Adiado para mostrar o status da nota num relance. Você também pode escolher a cor do carimbo."
+    },
+    "fr": {
+     "title": "Astuce du jour · Nouveau tampon « À vérifier »",
+     "body": "Dans « Décorer » › Stickers, apposez les tampons Prio, Fait, Vu, À vérifier ou Pause pour voir l’état d’une note en un coup d’œil. Vous pouvez aussi choisir la couleur du tampon."
+    },
+    "de": {
+     "title": "Tipp des Tages · Neuer Stempel „Prüfen“",
+     "body": "Unter „Gestalten“ › Sticker setzt du die Stempel Prio, Erl., OK, Prüfen oder Halt und siehst den Stand einer Notiz auf einen Blick. Auch die Stempelfarbe kannst du wählen."
+    },
+    "nl": {
+     "title": "Tip van de dag · Nieuwe stempel \"Nakijken\"",
+     "body": "Zet via \"Versieren\" › Stickers een stempel Let op, Klaar, Gezien, Nakijken of Wacht om de status van een notitie in één oogopslag te tonen. Je kunt ook de kleur van de stempel kiezen."
+    },
+    "pl": {
+     "title": "Porada dnia · Nowa pieczątka „Do sprawdzenia”",
+     "body": "W „Ozdoby” › Naklejki przybij pieczątkę Ważne, Gotowe, OK, Do sprawdzenia lub Czeka, by od razu było widać stan notatki. Możesz też wybrać kolor pieczątki."
+    },
+    "ro": {
+     "title": "Sfatul zilei · Ștampila nouă „De verificat”",
+     "body": "În „Decorează” › Stickere, pune ștampilele Atenție, Gata, Văzut, De verificat sau Amânat ca să se vadă dintr-o privire starea notiței. Poți alege și culoarea ștampilei."
+    },
+    "tr": {
+     "title": "Günün ipucu · Yeni “İncele” damgası",
+     "body": "“Süsle” › Çıkartma bölümünde Önemli, Bitti, Onay, İncele ya da Bekle damgasını basarak notun durumunu bir bakışta göster. Damganın rengini de seçebilirsin."
+    },
+    "th": {
+     "title": "เคล็ดลับประจำวัน · มีตรา \"ตรวจสอบ\" แล้ว",
+     "body": "ใน \"ตกแต่ง\" › สติกเกอร์ ประทับตรา สำคัญ·เสร็จ·ผ่าน·ตรวจสอบ·พักไว้ เพื่อให้เห็นสถานะของโน้ตได้ในทันที เลือกสีของตราประทับได้ด้วย"
+    },
+    "ar": {
+     "title": "نصيحة اليوم · ختم جديد: «للتدقيق»",
+     "body": "من «تزيين» › الملصقات، أضف ختم «مهم» أو «تم» أو «مؤكّد» أو «للتدقيق» أو «معلّق» ليظهر وضع الملاحظة بنظرة واحدة. ويمكنك اختيار لون الختم أيضًا."
+    }
+   }
+  },
+  {
+   "id": "tip-7",
+   "date": "2026-12-16",
+   "drip": "tips",
+   "step": 7,
+   "minBuild": 999,
+   "dripMinBuild": 27,
+   "list": true,
+   "popup": {
+    "max": 1,
+    "image": "https://dalseongsoft.github.io/memokan/tips/tip7.jpg"
+   },
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "하루 팁 · 자주 쓰는 책장을 맨 위로",
+     "body": "책장 화면의 ⋯ 메뉴에서 「책장 순서 바꾸기」를 누르고 손잡이를 끌어 옮기세요. 기본 책장도 옮길 수 있어요. 자주 쓰는 책장을 위에 두면 찾기 쉬워요."
+    },
+    "en": {
+     "title": "Daily tip · Put your favorite shelves on top",
+     "body": "In the ⋯ menu on the Shelves screen, tap \"Reorder shelves\" and drag the handles to move them. You can move the main shelf too. Keep the shelves you use most at the top so they're easy to find."
+    },
+    "ja": {
+     "title": "今日のヒント · よく使う本棚をいちばん上に",
+     "body": "本棚画面の ⋯ メニューで「本棚の並べ替え」をタップし、ハンドルをドラッグして移動します。基本の本棚も移動できます。よく使う本棚を上に置くと見つけやすくなります。"
+    },
+    "zh": {
+     "title": "每日小贴士 · 常用书架放到最上面",
+     "body": "在书架页面的 ⋯ 菜单中点「调整书架顺序」，拖动手柄来移动。默认书架也能移动。把常用的书架放在上面，更容易找到。"
+    },
+    "es": {
+     "title": "Consejo del día · Tus estantes favoritos, arriba",
+     "body": "En el menú ⋯ de Estantes, toca «Reordenar estantes» y arrastra los controles para moverlos. También puedes mover el estante principal. Con los estantes que más usas arriba, los encontrarás antes."
+    },
+    "pt": {
+     "title": "Dica do dia · Suas estantes favoritas no topo",
+     "body": "No menu ⋯ de Estantes, toque em \"Reordenar estantes\" e arraste as alças para mudar a ordem. A estante principal também pode ser movida. Com as estantes mais usadas no topo, fica fácil encontrá-las."
+    },
+    "fr": {
+     "title": "Astuce du jour · Vos étagères favorites en haut",
+     "body": "Dans le menu ⋯ des Étagères, touchez « Réorganiser les étagères » et faites glisser les poignées pour les déplacer. L’étagère principale peut aussi être déplacée. Placez en haut celles que vous utilisez le plus pour les trouver facilement."
+    },
+    "de": {
+     "title": "Tipp des Tages · Oft genutzte Regale nach oben",
+     "body": "Tippe im ⋯-Menü unter Regale auf „Regale sortieren“ und zieh die Griffe, um sie zu verschieben. Auch das Standardregal lässt sich verschieben. Stehen oft genutzte Regale oben, findest du sie schneller."
+    },
+    "nl": {
+     "title": "Tip van de dag · Je vaste planken bovenaan",
+     "body": "Tik in het ⋯-menu van Planken op \"Planken herschikken\" en sleep de grepen om ze te verplaatsen. Ook de standaardplank kun je verplaatsen. Staan je meestgebruikte planken bovenaan, dan vind je ze sneller."
+    },
+    "pl": {
+     "title": "Porada dnia · Ulubione półki na górę",
+     "body": "W menu ⋯ na ekranie Półki stuknij „Zmień kolejność półek” i przeciągnij uchwyty, by je przenieść. Półkę główną też można przenieść. Gdy najczęściej używane półki są na górze, łatwiej je znaleźć."
+    },
+    "ro": {
+     "title": "Sfatul zilei · Rafturile folosite des, sus",
+     "body": "În meniul ⋯ din Rafturi, atinge „Reordonează rafturile” și trage de mânere ca să le muți. Poți muta și raftul principal. Cu rafturile folosite des sus, le găsești mai ușor."
+    },
+    "tr": {
+     "title": "Günün ipucu · Sık kullandığın rafları en üste al",
+     "body": "Raflar ekranındaki ⋯ menüsünden “Raf sırasını değiştir”e dokun ve tutamaçları sürükleyerek taşı. Ana rafı da taşıyabilirsin. Sık kullandığın raflar üstte olunca kolayca bulursun."
+    },
+    "th": {
+     "title": "เคล็ดลับประจำวัน · ย้ายชั้นหนังสือที่ใช้บ่อยไว้บนสุด",
+     "body": "ในเมนู ⋯ ของหน้าชั้นหนังสือ แตะ \"จัดลำดับชั้นหนังสือ\" แล้วลากที่จับเพื่อย้าย ชั้นหนังสือหลักก็ย้ายได้ วางชั้นที่ใช้บ่อยไว้ด้านบนจะหาง่ายขึ้น"
+    },
+    "ar": {
+     "title": "نصيحة اليوم · ضع رفوفك المفضلة في الأعلى",
+     "body": "من قائمة ⋯ في شاشة الرفوف، اضغط «إعادة ترتيب الرفوف» واسحب المقابض لنقلها. يمكنك نقل الرف الرئيسي أيضًا. وضع الرفوف التي تستخدمها كثيرًا في الأعلى يسهّل العثور عليها."
+    }
+   }
   }
  ]
 }
