@@ -816,6 +816,222 @@
      "body": "من قائمة ⋯ في شاشة الرفوف، اضغط «إعادة ترتيب الرفوف» واسحب المقابض لنقلها. يمكنك نقل الرف الرئيسي أيضًا. وضع الرفوف التي تستخدمها كثيرًا في الأعلى يسهّل العثور عليها."
     }
    }
+  },
+  {
+   "id": "tip-8",
+   "date": "2026-12-16",
+   "drip": "tips",
+   "step": 8,
+   "minBuild": 999,
+   "dripMinBuild": 27,
+   "list": true,
+   "popup": {
+    "max": 1,
+    "image": "https://dalseongsoft.github.io/memokan/tips/tip8.jpg"
+   },
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "하루 팁 · 사진 속 글자를 글로 바꿔요",
+     "body": "메모 속 사진을 누르면 나오는 도구줄에서 「글자 뽑기」를 누르세요. 사진 속 글자를 글로 꺼내 복사하거나, 「메모에 넣기」로 사진 바로 아래에 넣을 수 있어요. 글자는 폰 안에서만 읽어요. 메모칸 플러스 기능이에요."
+    },
+    "en": {
+     "title": "Daily tip · Turn text in photos into text",
+     "body": "Tap a photo in a note, then tap \"Extract text\" in the toolbar that appears. Copy the text from the photo, or tap \"Add to note\" to put it right below the photo. Text is read only on your phone. Part of Memokan Plus."
+    },
+    "ja": {
+     "title": "今日のヒント · 写真の文字をテキストに",
+     "body": "メモの写真をタップし、表示されるツールバーで「文字を抽出」をタップします。写真の文字をテキストにしてコピーしたり、「メモに追加」で写真のすぐ下に入れたりできます。文字の読み取りはスマホの中だけで行います。 Memokan プラスの機能です。"
+    },
+    "zh": {
+     "title": "每日小贴士 · 把照片里的文字变成文本",
+     "body": "点按笔记中的照片，在出现的工具栏中点「提取文字」。可以复制照片里的文字，或点「插入到笔记」放到照片正下方。文字只在手机上识别。 这是 Memokan Plus 功能。"
+    },
+    "es": {
+     "title": "Consejo del día · Convierte el texto de tus fotos",
+     "body": "Toca una foto de la nota y, en la barra que aparece, toca «Extraer texto». Copia el texto de la foto o toca «Insertar» para ponerlo justo debajo. El texto se lee solo en tu teléfono. Incluido en Memokan Plus."
+    },
+    "pt": {
+     "title": "Dica do dia · Transforme o texto das fotos em texto",
+     "body": "Toque em uma foto da nota e, na barra que aparece, toque em \"Extrair texto\". Copie o texto da foto ou toque em \"Inserir na nota\" para colocá-lo logo abaixo dela. O texto é lido só no seu celular. Faz parte do Memokan Plus."
+    },
+    "fr": {
+     "title": "Astuce du jour · Transformez le texte de vos photos",
+     "body": "Touchez une photo dans une note, puis « Extraire le texte » dans la barre qui s’affiche. Copiez le texte de la photo ou touchez « Insérer » pour le placer juste en dessous. Le texte est lu uniquement sur votre téléphone. Fait partie de Memokan Plus."
+    },
+    "de": {
+     "title": "Tipp des Tages · Text aus Fotos übernehmen",
+     "body": "Tippe in einer Notiz auf ein Foto und dann in der Leiste auf „Text erkennen“. Kopiere den Text aus dem Foto oder tippe auf „Einfügen“, um ihn direkt unter das Foto zu setzen. Der Text wird nur auf deinem Handy gelesen. Teil von Memokan Plus."
+    },
+    "nl": {
+     "title": "Tip van de dag · Zet tekst uit foto's om",
+     "body": "Tik op een foto in een notitie en daarna op 'Tekst herkennen' in de balk die verschijnt. Kopieer de tekst uit de foto of tik op 'Invoegen' om hem direct onder de foto te zetten. De tekst wordt alleen op je telefoon gelezen. Hoort bij Memokan Plus."
+    },
+    "pl": {
+     "title": "Porada dnia · Zamień tekst ze zdjęcia na tekst",
+     "body": "Stuknij zdjęcie w notatce, a potem „Wyodrębnij tekst” na pasku, który się pojawi. Skopiuj tekst ze zdjęcia lub stuknij „Wstaw do notatki”, aby wstawić go tuż pod zdjęciem. Tekst jest odczytywany tylko na telefonie. Dostępne w Memokan Plus."
+    },
+    "ro": {
+     "title": "Sfatul zilei · Transformă textul din poze în text",
+     "body": "Atinge o fotografie din notă, apoi „Extrage textul” în bara care apare. Copiază textul din fotografie sau atinge „Inserează” ca să-l pui chiar sub ea. Textul este citit doar pe telefonul tău. Face parte din Memokan Plus."
+    },
+    "tr": {
+     "title": "Günün ipucu · Fotoğraftaki yazıyı metne çevirin",
+     "body": "Nottaki bir fotoğrafa dokunun, açılan araç çubuğunda \"Metni çıkar\"a dokunun. Fotoğraftaki yazıyı kopyalayabilir ya da \"Nota ekle\" ile fotoğrafın hemen altına ekleyebilirsiniz. Yazı yalnızca telefonunuzda okunur. Memokan Plus özelliğidir."
+    },
+    "th": {
+     "title": "เคล็ดลับประจำวัน · ดึงข้อความภาษาอังกฤษจากรูปภาพ",
+     "body": "แตะรูปภาพในโน้ต แล้วแตะ \"ดึงข้อความ\" ในแถบเครื่องมือที่ปรากฏ คัดลอกข้อความ หรือแตะ \"ใส่ในโน้ต\" เพื่อวางไว้ใต้รูปภาพ อ่านได้เฉพาะตัวอักษรละติน (เช่น ภาษาอังกฤษ) และอ่านในโทรศัพท์เท่านั้น ใช้ได้ใน Memokan Plus"
+    },
+    "ar": {
+     "title": "نصيحة اليوم · استخرج الكلمات الإنجليزية من صورك",
+     "body": "اضغط على صورة في الملاحظة، ثم على «استخراج النص» في الشريط الذي يظهر. انسخ النص أو اضغط «إدراج في الملاحظة» لوضعه أسفل الصورة مباشرة. يقرأ الحروف اللاتينية فقط (مثل الإنجليزية)، وتتم القراءة على هاتفك فقط. ميزة من Memokan Plus."
+    }
+   }
+  },
+  {
+   "id": "tip-9",
+   "date": "2026-12-16",
+   "drip": "tips",
+   "step": 9,
+   "minBuild": 999,
+   "dripMinBuild": 27,
+   "list": true,
+   "popup": {
+    "max": 1,
+    "image": "https://dalseongsoft.github.io/memokan/tips/tip9.jpg"
+   },
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "하루 팁 · PDF도 글로 바꿔요",
+     "body": "「파일 첨부」로 메모에 PDF를 붙이고, PDF 칸의 ⋮(더 보기)에서 「글자 뽑기」를 누르세요. 모든 쪽의 글자를 꺼내 복사하거나 메모에 바로 넣을 수 있어요. 스캔한 PDF도 읽어요. 메모칸 플러스 기능이에요."
+    },
+    "en": {
+     "title": "Daily tip · Turn PDFs into text",
+     "body": "Attach a PDF to a note with \"Attach file\", then tap ⋮ (More) on the PDF and choose \"Extract text\". Get the text from every page to copy it or add it straight to your note. Scanned PDFs work too. Part of Memokan Plus."
+    },
+    "ja": {
+     "title": "今日のヒント · PDFもテキストに",
+     "body": "「ファイル添付」でメモにPDFを添付し、PDFの ⋮（その他）から「文字を抽出」をタップします。すべてのページの文字を取り出してコピーしたり、メモにそのまま入れたりできます。スキャンしたPDFも読み取れます。 Memokan プラスの機能です。"
+    },
+    "zh": {
+     "title": "每日小贴士 · PDF 也能变成文本",
+     "body": "用「添加附件」把 PDF 附加到笔记，再点 PDF 上的 ⋮（更多）选择「提取文字」。可以取出所有页面的文字，复制或直接插入笔记。扫描的 PDF 也能识别。 这是 Memokan Plus 功能。"
+    },
+    "es": {
+     "title": "Consejo del día · Convierte tus PDF en texto",
+     "body": "Adjunta un PDF a la nota con «Adjuntar archivo», toca ⋮ (Más) en el PDF y elige «Extraer texto». Obtén el texto de todas las páginas para copiarlo o insertarlo en la nota. También funciona con PDF escaneados. Incluido en Memokan Plus."
+    },
+    "pt": {
+     "title": "Dica do dia · Transforme PDFs em texto",
+     "body": "Anexe um PDF à nota com \"Anexar arquivo\", toque em ⋮ (Mais) no PDF e escolha \"Extrair texto\". Pegue o texto de todas as páginas para copiar ou inserir direto na nota. Funciona também com PDFs escaneados. Faz parte do Memokan Plus."
+    },
+    "fr": {
+     "title": "Astuce du jour · Transformez vos PDF en texte",
+     "body": "Joignez un PDF à une note avec « Joindre un fichier », touchez ⋮ (Plus) sur le PDF et choisissez « Extraire le texte ». Récupérez le texte de toutes les pages pour le copier ou l’insérer dans la note. Les PDF numérisés fonctionnent aussi. Fait partie de Memokan Plus."
+    },
+    "de": {
+     "title": "Tipp des Tages · PDFs in Text umwandeln",
+     "body": "Hänge mit „Datei anhängen“ ein PDF an eine Notiz an, tippe beim PDF auf ⋮ (Mehr) und wähle „Text erkennen“. So bekommst du den Text aller Seiten zum Kopieren oder direkt in die Notiz. Auch eingescannte PDFs werden gelesen. Teil von Memokan Plus."
+    },
+    "nl": {
+     "title": "Tip van de dag · Zet pdf's om in tekst",
+     "body": "Voeg met 'Bestand bijvoegen' een pdf toe aan een notitie, tik op ⋮ (Meer) bij de pdf en kies 'Tekst herkennen'. Je krijgt de tekst van alle pagina's om te kopiëren of direct in de notitie te zetten. Ook gescande pdf's worden gelezen. Hoort bij Memokan Plus."
+    },
+    "pl": {
+     "title": "Porada dnia · Zamień PDF na tekst",
+     "body": "Dołącz PDF do notatki przez „Załącz plik”, stuknij ⋮ (Więcej) przy pliku i wybierz „Wyodrębnij tekst”. Tekst ze wszystkich stron możesz skopiować lub od razu wstawić do notatki. Działa też ze skanami PDF. Dostępne w Memokan Plus."
+    },
+    "ro": {
+     "title": "Sfatul zilei · Transformă PDF-urile în text",
+     "body": "Atașează un PDF la notă cu „Atașează fișier”, atinge ⋮ (Mai mult) pe PDF și alege „Extrage textul”. Obții textul tuturor paginilor ca să-l copiezi sau să-l inserezi direct în notă. Merge și cu PDF-uri scanate. Face parte din Memokan Plus."
+    },
+    "tr": {
+     "title": "Günün ipucu · PDF'leri metne çevirin",
+     "body": "\"Dosya ekle\" ile nota bir PDF ekleyin, PDF'deki ⋮ (Daha fazla) simgesine dokunup \"Metni çıkar\"ı seçin. Tüm sayfalardaki yazıyı kopyalayabilir ya da doğrudan nota ekleyebilirsiniz. Taranmış PDF'ler de okunur. Memokan Plus özelliğidir."
+    },
+    "th": {
+     "title": "เคล็ดลับประจำวัน · ดึงข้อความจาก PDF",
+     "body": "แนบ PDF ในโน้ตด้วย \"แนบไฟล์\" แล้วแตะ ⋮ (เพิ่มเติม) ที่ PDF และเลือก \"ดึงข้อความ\" จะได้ข้อความจากทุกหน้า คัดลอกหรือใส่ในโน้ตได้ทันที (PDF ที่สแกนมาอ่านได้เฉพาะตัวอักษรละติน) ใช้ได้ใน Memokan Plus"
+    },
+    "ar": {
+     "title": "نصيحة اليوم · استخرج النص من ملفات PDF",
+     "body": "أرفق ملف PDF بالملاحظة عبر «إرفاق ملف»، ثم اضغط ⋮ (المزيد) على الملف واختر «استخراج النص». تحصل على نص كل الصفحات لنسخه أو إدراجه في الملاحظة مباشرة. (ملفات PDF الممسوحة ضوئيًا: الحروف اللاتينية فقط) ميزة من Memokan Plus."
+    }
+   }
+  },
+  {
+   "id": "tip-10",
+   "date": "2026-12-16",
+   "drip": "tips",
+   "step": 10,
+   "minBuild": 999,
+   "dripMinBuild": 27,
+   "list": true,
+   "popup": {
+    "max": 1,
+    "image": "https://dalseongsoft.github.io/memokan/tips/tip10.jpg"
+   },
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "하루 팁 · PDF 속 글자도 검색돼요",
+     "body": "메모에 붙인 PDF 속 글자도 검색에 걸려요. 찾은 낱말은 PDF 이름 옆에 칠해서 보여 줘요. 메모칸 플러스에서는 PDF를 누르면 앱 안에서 바로 볼 수 있어요."
+    },
+    "en": {
+     "title": "Daily tip · Search the text in your PDFs",
+     "body": "Text inside PDFs attached to your notes shows up in search too. Matching words are highlighted next to the PDF name. With Memokan Plus, tap a PDF to view it right in the app."
+    },
+    "ja": {
+     "title": "今日のヒント · PDFの中の文字も検索できます",
+     "body": "メモに添付したPDFの文字も検索に出てきます。見つかった語はPDF名の横に色付きで表示されます。Memokan プラスなら、PDFをタップするとアプリ内ですぐに表示できます。"
+    },
+    "zh": {
+     "title": "每日小贴士 · PDF 里的文字也能搜索",
+     "body": "附加到笔记的 PDF 中的文字也能被搜索到。找到的词会在 PDF 名称旁高亮显示。使用 Memokan Plus 时，点按 PDF 即可在应用内直接查看。"
+    },
+    "es": {
+     "title": "Consejo del día · Busca el texto de tus PDF",
+     "body": "El texto de los PDF adjuntos a tus notas también aparece en la búsqueda. Las palabras encontradas se resaltan junto al nombre del PDF. Con Memokan Plus, toca un PDF para verlo directamente en la app."
+    },
+    "pt": {
+     "title": "Dica do dia · Busque o texto dos seus PDFs",
+     "body": "O texto dos PDFs anexados às notas também aparece na busca. As palavras encontradas ficam destacadas ao lado do nome do PDF. Com o Memokan Plus, toque em um PDF para vê-lo direto no app."
+    },
+    "fr": {
+     "title": "Astuce du jour · Recherchez le texte de vos PDF",
+     "body": "Le texte des PDF joints à vos notes apparaît aussi dans la recherche. Les mots trouvés sont surlignés à côté du nom du PDF. Avec Memokan Plus, touchez un PDF pour l’ouvrir directement dans l’app."
+    },
+    "de": {
+     "title": "Tipp des Tages · Text in PDFs durchsuchen",
+     "body": "Auch der Text in PDFs, die an Notizen hängen, wird bei der Suche gefunden. Gefundene Wörter werden neben dem PDF-Namen markiert. Mit Memokan Plus öffnest du ein PDF per Tippen direkt in der App."
+    },
+    "nl": {
+     "title": "Tip van de dag · Zoek ook tekst in pdf's",
+     "body": "Tekst in pdf's die aan je notities hangen, verschijnt ook in de zoekresultaten. Gevonden woorden worden naast de pdf-naam gemarkeerd. Met Memokan Plus tik je op een pdf om hem direct in de app te bekijken."
+    },
+    "pl": {
+     "title": "Porada dnia · Wyszukuj tekst w plikach PDF",
+     "body": "Tekst z plików PDF dołączonych do notatek też pojawia się w wynikach wyszukiwania. Znalezione słowa są wyróżnione obok nazwy pliku. W Memokan Plus stuknij PDF, aby otworzyć go od razu w aplikacji."
+    },
+    "ro": {
+     "title": "Sfatul zilei · Caută și textul din PDF-uri",
+     "body": "Textul din PDF-urile atașate notelor apare și în căutare. Cuvintele găsite sunt evidențiate lângă numele PDF-ului. Cu Memokan Plus, atinge un PDF ca să-l vezi direct în aplicație."
+    },
+    "tr": {
+     "title": "Günün ipucu · PDF'lerdeki yazılar da aranır",
+     "body": "Notlara eklenen PDF'lerdeki yazılar da aramada çıkar. Bulunan kelimeler PDF adının yanında vurgulanır. Memokan Plus ile bir PDF'ye dokunarak onu doğrudan uygulamada açabilirsiniz."
+    },
+    "th": {
+     "title": "เคล็ดลับประจำวัน · ค้นหาข้อความใน PDF ได้",
+     "body": "ข้อความใน PDF ที่แนบไว้ในโน้ตก็ค้นหาได้ คำที่พบจะถูกไฮไลต์ข้างชื่อ PDF และใน Memokan Plus แตะ PDF เพื่อเปิดดูในแอปได้ทันที"
+    },
+    "ar": {
+     "title": "نصيحة اليوم · ابحث في نصوص ملفات PDF",
+     "body": "تظهر نصوص ملفات PDF المرفقة بملاحظاتك في البحث أيضًا، وتُميَّز الكلمات التي يُعثر عليها بجانب اسم الملف. ومع Memokan Plus، اضغط على ملف PDF لعرضه داخل التطبيق مباشرة."
+    }
+   }
   }
  ]
 }
