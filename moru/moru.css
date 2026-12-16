@@ -81,3 +81,5 @@
   .mr-hero { padding-top: 52px; }
   .mr-shot-hero { margin-top: 36px; }
 }
+.mr-zip { flex-basis: 100%; color: rgba(255,255,255,0.72); font-size: 14px; text-decoration: underline; text-underline-offset: 3px; }
+.mr-zip:hover { color: var(--mr-gold); }
