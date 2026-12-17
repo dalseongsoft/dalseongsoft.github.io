@@ -44,7 +44,7 @@
 
 <h1 id="es">Política de privacidad de Memokan</h1>
 <p class="muted">
-  Última actualización: 16 de diciembre de 2026 · Entrada en vigor: 16 de diciembre de 2026<br>
+  Última actualización: 17 de diciembre de 2026 · Entrada en vigor: 17 de diciembre de 2026<br>
   Aplicación: Memokan (메모칸) · Bundle ID / nombre de paquete: <code>com.dalseongsoft.mynote</code> · Desarrollador: Dalseongsoft<br>
   Ámbito de aplicación: las apps de Memokan para Android y iPhone y la versión para PC con Windows
 </p>
@@ -55,7 +55,7 @@
   se guarda en su dispositivo, y el desarrollador no puede verlo. En Memokan no hay que registrarse ni crear ninguna cuenta.
   Si activa la <strong>sincronización</strong>, su contenido se guarda en <strong>su propio Google Drive</strong>, protegido con una contraseña que usted elige (apartado 4-3);
   aun así, no pasa por ningún servidor de Dalseongsoft.
-  La app se comunica con un servidor gestionado por Dalseongsoft <strong>únicamente para verificar las ventajas de Harukan y las compras, para recibir las opiniones que usted decida enviar, cuando usted usa el asistente de IA y para enviar las estadísticas de uso (que puede desactivar en Ajustes)</strong>; lo que se envía y lo que se conserva se detalla en el apartado 1
+  La app se comunica con un servidor gestionado por Dalseongsoft <strong>únicamente para verificar las ventajas de Harukan y las compras, para recibir las opiniones que usted decida enviar, cuando usted usa el asistente de IA y para enviar las estadísticas de uso</strong>; lo que se envía y lo que se conserva se detalla en el apartado 1
   (aparte del texto que usted elige en el asistente de IA, su contenido nunca se envía). El texto del asistente de IA lo procesa la API Claude de Anthropic, en EE. UU. (apartado 4-5). Los anuncios intercalados en las listas y los de la pantalla de guardado de las apps para Android y iPhone los proporciona Google (AdMob) y no se muestran si usted tiene una suscripción o una ventaja de Harukan; las suscripciones y las compras las procesan
   Apple App Store o Google Play.
   La app para Android se comunica con el servidor de actualizaciones de Shorebird para recibir pequeñas correcciones; no se envían ni su contenido ni su nombre (apartado 4-4).
@@ -63,7 +63,7 @@
 
 <h2>1. Datos que recopila el desarrollador</h2>
 <p>Memokan no recopila información que permita identificarle, como su nombre, sus datos de contacto o su correo electrónico. La única excepción es la dirección de correo electrónico que usted mismo introduce al enviar una opinión para que podamos responderle, como se indica en la tabla siguiente (el nombre que usted introduce para que la app se dirija a usted se guarda solo en su dispositivo, como se explica en el apartado 2).
-El desarrollador nunca recibe sus notas, tareas, recordatorios, eventos, fotos, grabaciones ni ajustes. La única excepción es cuando usted usa el asistente de IA: el texto de la nota que elige se envía a través del servidor para procesarlo, y el servidor de Dalseongsoft no lo guarda (véanse la tabla siguiente y el apartado 4-5). La app no incluye herramientas de análisis de terceros; solo envía al servidor de Dalseongsoft las “Estadísticas de uso” de la tabla siguiente (cuántas veces se usa cada función, solo números), y usted puede desactivarlas en Ajustes.</p>
+El desarrollador nunca recibe sus notas, tareas, recordatorios, eventos, fotos, grabaciones ni ajustes. La única excepción es cuando usted usa el asistente de IA: el texto de la nota que elige se envía a través del servidor para procesarlo, y el servidor de Dalseongsoft no lo guarda (véanse la tabla siguiente y el apartado 4-5). La app no incluye herramientas de análisis de terceros; solo envía al servidor de Dalseongsoft las “Estadísticas de uso” de la tabla siguiente (cuántas veces se usa cada función, solo números).</p>
 <p>No obstante, cinco funciones se comunican con un servidor gestionado por Dalseongsoft (alojado en Supabase).</p>
 <table>
   <tr><th>Función</th><th>Qué se envía al servidor</th><th>Qué se conserva en el servidor</th></tr>
@@ -79,7 +79,7 @@ El desarrollador nunca recibe sus notas, tareas, recordatorios, eventos, fotos, 
   <tr><td>Asistente de IA<br>(solo cuando usted toca el botón de IA en la pantalla de edición de una nota y da su consentimiento; apartado 4-5)</td>
       <td>El texto de la nota que usted selecciona (si no selecciona nada, el texto de esa nota), la tarea que elige (pulir, resumir o extraer tareas), el idioma de la app, la fecha y el día de la semana de hoy, el identificador de dispositivo que creó la app y, en el caso de los suscriptores y de los usuarios con ventaja de Harukan, la información de verificación de compra o el código de ventaja</td>
       <td>No se conservan ni el texto ni el resultado de la IA. Solo se conservan el número de usos del mes por identificador de dispositivo, registros de uso como el tipo de tarea, el resultado (si funcionó o no), la cantidad de texto (número de tokens) y el nombre del modelo, y la información de verificación de compra convertida en un hash (un valor irreversible); todo ello se elimina al cabo de 1 año.</td></tr>
-  <tr><td>Estadísticas de uso<br>(apps para Android y iPhone; los números de cada día se envían juntos al abrir la app o al volver a ella. Puede desactivarlas en Ajustes › Información › Enviar estadísticas de uso)</td>
+  <tr><td>Estadísticas de uso<br>(apps para Android y iPhone; los números de cada día se envían juntos al abrir la app o al volver a ella)</td>
       <td>Un número aleatorio que la app crea solo para este fin (no es un identificador de hardware ni el identificador de publicidad, y es distinto del identificador de dispositivo de las filas anteriores), fechas, cuántas veces se usó cada función cada día (por ejemplo, abrir la app, notas y mapas mentales nuevos, uso de tareas, tarjetas de visita y el asistente de IA, abrir la pantalla Plus (suscripción), tocar un botón de suscripción, compras completadas, ventaja de Harukan aplicada y documentos escaneados), el número de notas por tramos (p. ej., 1–5), el origen de la instalación (valores utm de la información de instalación de Google Play), la versión de la app, el idioma de la app, la configuración regional del dispositivo, el sistema operativo y si usted es suscriptor, usuario con ventaja de Harukan o usuario gratuito. No se envían el contenido ni los títulos de sus notas, tareas, tarjetas de visita, fotos o grabaciones, ni su nombre, contactos, cuenta, identificador de publicidad o ubicación.</td>
       <td>Exactamente lo enviado (sin contenido). Se elimina al cabo de 1 año. No se guardan direcciones IP.</td></tr>
 </table>
@@ -193,7 +193,7 @@ Más información: <a href="https://docs.shorebird.dev/system/what-shorebird-col
 <p>Memokan no está dirigida a menores y no recopila de forma consciente datos personales de menores.</p>
 
 <h2>7. Sus derechos</h2>
-<p>Los únicos datos que conserva el desarrollador son los identificadores de dispositivo y los registros de comprobación de la ventaja de Harukan descritos en el apartado 1, las opiniones que usted envía, los registros de uso del asistente de IA (sin el texto ni los resultados de la IA; se eliminan al cabo de 1 año) y las estadísticas de uso (solo números, como cuántas veces se usa cada función; se eliminan al cabo de 1 año). El envío de estadísticas de uso está activado de forma predeterminada; si lo desactiva en Ajustes › Información › Enviar estadísticas de uso, a partir de ese momento no se cuenta ni se envía nada y se eliminan los recuentos aún no enviados. Para acceder a ellos o eliminarlos, escríbanos por correo electrónico indicando su código de ventaja o la fecha en que envió la opinión. Puede eliminar los datos
+<p>Los únicos datos que conserva el desarrollador son los identificadores de dispositivo y los registros de comprobación de la ventaja de Harukan descritos en el apartado 1, las opiniones que usted envía, los registros de uso del asistente de IA (sin el texto ni los resultados de la IA; se eliminan al cabo de 1 año) y las estadísticas de uso (solo números, como cuántas veces se usa cada función; se eliminan al cabo de 1 año). Las estadísticas de uso no contienen nada que le identifique, como su nombre, cuenta, contactos o identificador de publicidad. Los dispositivos que desactivaron «Enviar estadísticas de uso» en una versión anterior siguen sin enviarlas. Para acceder a ellos o eliminarlos, escríbanos por correo electrónico indicando su código de ventaja o la fecha en que envió la opinión. Puede eliminar los datos
 guardados en el dispositivo desde la propia app o eliminando la app. Puede eliminar usted mismo la copia sincronizada de su Google Drive como se describe en 4-3. La información relacionada con la publicidad que trata Google puede gestionarse en los ajustes de anuncios de su dispositivo y en su cuenta de Google.</p>
 
 <h2>8. Cambios en esta política</h2>

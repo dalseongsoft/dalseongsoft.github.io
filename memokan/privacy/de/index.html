@@ -44,7 +44,7 @@
 
 <h1 id="de">Datenschutzerklärung für Memokan</h1>
 <p class="muted">
-  Zuletzt aktualisiert: 16. Dezember 2026 · Gültig ab: 16. Dezember 2026<br>
+  Zuletzt aktualisiert: 17. Dezember 2026 · Gültig ab: 17. Dezember 2026<br>
   App: Memokan (메모칸) · Bundle-ID / Paketname: <code>com.dalseongsoft.mynote</code> · Entwickler: Dalseongsoft<br>
   Gilt für: die Memokan-Apps für Android und iPhone sowie die Windows-PC-Version
 </p>
@@ -55,7 +55,7 @@
   wird auf deinem Gerät gespeichert, und der Entwickler kann es nicht sehen. Es gibt kein Memokan-Konto, für das du dich registrieren müsstest.
   Wenn du die <strong>Synchronisierung</strong> einschaltest, werden deine Inhalte in <strong>deinem eigenen Google Drive</strong> gespeichert, gesperrt mit einem Passwort, das du selbst festlegst (Abschnitt 4-3);
   auch dann laufen sie über keinen Server von Dalseongsoft.
-  Die App kommuniziert mit einem von Dalseongsoft betriebenen Server <strong>nur, um Harukan-Vorteile und Käufe zu prüfen, Feedback zu empfangen, das du selbst sendest, wenn du den KI-Assistenten nutzt und um die Nutzungsstatistik zu senden (in den Einstellungen abschaltbar)</strong>; was dabei gesendet und gespeichert wird, steht in Abschnitt 1
+  Die App kommuniziert mit einem von Dalseongsoft betriebenen Server <strong>nur, um Harukan-Vorteile und Käufe zu prüfen, Feedback zu empfangen, das du selbst sendest, wenn du den KI-Assistenten nutzt und um die Nutzungsstatistik zu senden</strong>; was dabei gesendet und gespeichert wird, steht in Abschnitt 1
   (außer dem Text, den du im KI-Assistenten auswählst, werden deine Inhalte nie gesendet). Text für den KI-Assistenten wird von der Claude API von Anthropic in den USA verarbeitet (Abschnitt 4-5). Die Werbung zwischen Listeneinträgen und auf dem Speicherbildschirm der Android- und iPhone-Apps stammt von Google (AdMob) und erscheint nicht, wenn du ein Abo oder einen Harukan-Vorteil hast; Abos und Käufe werden über den
   Apple App Store oder Google Play abgewickelt.
   Die Android-App kommuniziert mit dem Update-Server von Shorebird, um kleine Korrekturen zu erhalten; deine Inhalte und dein Name werden dabei nicht gesendet (Abschnitt 4-4).
@@ -63,7 +63,7 @@
 
 <h2>1. Vom Entwickler erhobene Daten</h2>
 <p>Memokan erhebt keine Informationen, die dich identifizieren, etwa deinen Namen, deine Kontaktdaten oder deine E-Mail-Adresse. Die einzige Ausnahme ist eine E-Mail-Adresse, die du beim Senden von Feedback selbst eingibst, damit wir dir antworten können, wie in der Tabelle unten aufgeführt (ein Name, mit dem dich die App ansprechen soll, wird nur auf deinem Gerät gespeichert, wie in Abschnitt 2 beschrieben).
-Der Entwickler erhält niemals deine Notizen, Aufgaben, Erinnerungen, Termine, Fotos, Aufnahmen oder Einstellungen. Die einzige Ausnahme ist der KI-Assistent: Wenn du ihn nutzt, wird der Notiztext, den du auswählst, zur Verarbeitung über den Server gesendet, und der Server von Dalseongsoft speichert ihn nicht (siehe Tabelle unten und Abschnitt 4-5). Die App enthält keine Analysetools von Drittanbietern; sie sendet nur die „Nutzungsstatistik“ aus der Tabelle unten (wie oft jede Funktion genutzt wird, nur Zahlen) an den Server von Dalseongsoft, und du kannst das in den Einstellungen abschalten.</p>
+Der Entwickler erhält niemals deine Notizen, Aufgaben, Erinnerungen, Termine, Fotos, Aufnahmen oder Einstellungen. Die einzige Ausnahme ist der KI-Assistent: Wenn du ihn nutzt, wird der Notiztext, den du auswählst, zur Verarbeitung über den Server gesendet, und der Server von Dalseongsoft speichert ihn nicht (siehe Tabelle unten und Abschnitt 4-5). Die App enthält keine Analysetools von Drittanbietern; sie sendet nur die „Nutzungsstatistik“ aus der Tabelle unten (wie oft jede Funktion genutzt wird, nur Zahlen) an den Server von Dalseongsoft.</p>
 <p>Fünf Funktionen kommunizieren jedoch mit einem von Dalseongsoft betriebenen Server (gehostet bei Supabase).</p>
 <table>
   <tr><th>Funktion</th><th>An den Server gesendet</th><th>Auf dem Server gespeichert</th></tr>
@@ -79,7 +79,7 @@ Der Entwickler erhält niemals deine Notizen, Aufgaben, Erinnerungen, Termine, F
   <tr><td>KI-Assistent<br>(nur wenn du im Bearbeitungsbildschirm einer Notiz auf die KI-Taste tippst und zustimmst, Abschnitt 4-5)</td>
       <td>Der Notiztext, den du markierst (ist nichts markiert, der Text dieser Notiz), die gewählte Aufgabe (überarbeiten, zusammenfassen oder Aufgaben herausziehen), die App-Sprache, das heutige Datum und der Wochentag, die von der App erstellte Geräte-ID sowie bei Abonnenten und Nutzern mit Harukan-Vorteil die Kaufbestätigungsdaten oder der Vorteilscode</td>
       <td>Text und KI-Ergebnis werden nicht gespeichert. Gespeichert werden nur die Anzahl der Nutzungen im laufenden Monat pro Geräte-ID, Nutzungsprotokolle wie Art der Aufgabe, Ergebnis (erfolgreich oder nicht), Textmenge (Anzahl der Tokens) und Modellname sowie die als Hash (nicht umkehrbarer Wert) gespeicherten Kaufbestätigungsdaten; all das wird nach 1 Jahr gelöscht.</td></tr>
-  <tr><td>Nutzungsstatistik<br>(Android- und iPhone-App; die Zahlen eines Tages werden gesammelt gesendet, wenn du die App öffnest oder zu ihr zurückkehrst. Abschaltbar unter Einstellungen › Info › Nutzungsstatistik senden)</td>
+  <tr><td>Nutzungsstatistik<br>(Android- und iPhone-App; die Zahlen eines Tages werden gesammelt gesendet, wenn du die App öffnest oder zu ihr zurückkehrst)</td>
       <td>Eine Zufallsnummer, die die App nur für diesen Zweck erstellt (keine Hardware-ID und keine Werbe-ID, und getrennt von der Geräte-ID in den Zeilen oben), Datumsangaben, wie oft jede Funktion pro Tag genutzt wurde (zum Beispiel App öffnen, neue Notizen und Mindmaps, Nutzung von Aufgaben, Visitenkarten und KI-Assistent, Öffnen des Plus-Bildschirms (Abo), Tippen auf eine Abo-Schaltfläche, abgeschlossene Käufe, eingelöster Harukan-Vorteil und gescannte Dokumente), die Anzahl der Notizen als Bereich (z. B. 1–5), die Installationsquelle (utm-Werte aus den Installationsinformationen von Google Play), die App-Version, die App-Sprache, die Regionseinstellung des Geräts, das Betriebssystem und ob du Abonnent, Nutzer mit Harukan-Vorteil oder Gratisnutzer bist. Inhalte und Titel deiner Notizen, Aufgaben, Visitenkarten, Fotos und Aufnahmen, dein Name, Kontakte, Konto, Werbe-ID und Standort werden nicht gesendet.</td>
       <td>Genau das Gesendete (ohne Inhalte). Löschung nach 1 Jahr. IP-Adressen werden nicht gespeichert.</td></tr>
 </table>
@@ -193,7 +193,7 @@ Details: <a href="https://docs.shorebird.dev/system/what-shorebird-collects/">Wh
 <p>Memokan richtet sich nicht an Kinder und erhebt nicht wissentlich personenbezogene Daten von Kindern.</p>
 
 <h2>7. Deine Rechte</h2>
-<p>Die einzigen Daten, die der Entwickler speichert, sind die Geräte-IDs und Prüfprotokolle zu Harukan-Vorteilen aus Abschnitt 1, das Feedback, das du sendest, Nutzungsprotokolle des KI-Assistenten (ohne Text und KI-Ergebnisse, Löschung nach 1 Jahr) sowie die Nutzungsstatistik (nur Zahlen wie die Nutzungshäufigkeit von Funktionen, Löschung nach 1 Jahr). Das Senden der Nutzungsstatistik ist standardmäßig eingeschaltet; wenn du es unter Einstellungen › Info › Nutzungsstatistik senden abschaltest, wird ab dann nichts mehr gezählt oder gesendet, und noch nicht gesendete Zähler werden gelöscht. Wenn du sie einsehen oder löschen lassen möchtest, schreib uns eine E-Mail mit deinem Vorteilscode oder dem Datum, an dem du das Feedback gesendet hast. Daten auf dem Gerät
+<p>Die einzigen Daten, die der Entwickler speichert, sind die Geräte-IDs und Prüfprotokolle zu Harukan-Vorteilen aus Abschnitt 1, das Feedback, das du sendest, Nutzungsprotokolle des KI-Assistenten (ohne Text und KI-Ergebnisse, Löschung nach 1 Jahr) sowie die Nutzungsstatistik (nur Zahlen wie die Nutzungshäufigkeit von Funktionen, Löschung nach 1 Jahr). Die Nutzungsstatistik enthält nichts, was dich identifiziert, etwa deinen Namen, dein Konto, Kontakte oder die Werbe-ID. Geräte, auf denen „Nutzungsstatistik senden“ in einer früheren Version abgeschaltet wurde, senden sie weiterhin nicht. Wenn du sie einsehen oder löschen lassen möchtest, schreib uns eine E-Mail mit deinem Vorteilscode oder dem Datum, an dem du das Feedback gesendet hast. Daten auf dem Gerät
 kannst du in der App oder durch Löschen der App entfernen. Die Synchronisierungskopie in deinem Google Drive kannst du wie in 4-3 beschrieben selbst löschen. Werbebezogene Informationen, die Google verarbeitet, kannst du in den Werbeeinstellungen deines Geräts und in deinem Google-Konto verwalten.</p>
 
 <h2>8. Änderungen dieser Erklärung</h2>
