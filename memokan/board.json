@@ -2,6 +2,80 @@
  "v": 1,
  "items": [
   {
+   "id": "free-until-0228",
+   "date": "2026-12-31",
+   "end": "2027-02-28T23:59:59+09:00",
+   "platforms": [
+    "android"
+   ],
+   "minBuild": 27,
+   "list": true,
+   "popup": {
+    "every": 72,
+    "max": 2,
+    "newDays": 0
+   },
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "2월 28일까지 모든 기능이 무료예요",
+     "body": "2027년 2월 28일까지 모든 사용자가 메모칸의 모든 기능을 무료로 쓸 수 있어요. 할 일, 명함첩, AI 도우미, PDF 바로 보기, 글자 뽑기, 폰·PC 동기화가 모두 열리고 광고도 나오지 않아요. 신청하거나 결제할 필요가 없어요.\n\n아직 잠겨 보이면 앱을 완전히 닫았다가 다시 열어 주세요.\n\nAI 도우미는 한 달에 다듬기 10번, 요약·할 일 뽑기 50번까지 쓸 수 있어요. 3월 1일부터 이 기능들은 다시 메모칸 플러스에서 쓰게 되지만, 자동으로 결제되지 않고 만든 내용도 지워지지 않아요."
+    },
+    "en": {
+     "title": "Everything is free until February 28",
+     "body": "Until February 28, 2027, everyone can use every Memokan feature for free. To-dos, business cards, the AI assistant, the PDF viewer, text extraction, and phone & PC sync are all unlocked, and there are no ads. There's nothing to sign up or pay for.\n\nIf something still looks locked, close the app completely and open it again.\n\nEach month you can use the AI assistant for 10 polishes and 50 summaries or to-do extractions. From March 1, these features go back to Memokan Plus. You won't be charged automatically, and nothing you've made will be deleted."
+    },
+    "ja": {
+     "title": "2月28日まで、すべての機能が無料です",
+     "body": "2027年2月28日まで、すべての方がMemokanの全機能を無料で使えます。ToDo、名刺帳、AIアシスタント、PDFの表示、文字の抽出、スマホ・PC同期がすべて使え、広告も表示されません。申し込みや支払いは不要です。\n\nまだロックされて見える場合は、アプリを完全に閉じてからもう一度開いてください。\n\nAIアシスタントは1か月に推敲10回、要約・ToDo抽出50回まで使えます。3月1日からは、これらの機能は再びMemokan プラスの機能になりますが、自動で課金されることはなく、作成した内容も削除されません。"
+    },
+    "zh": {
+     "title": "2月28日前，全部功能免费",
+     "body": "2027年2月28日前（含当天），所有用户都可以免费使用 Memokan 的全部功能。待办、名片夹、AI 助手、PDF 查看、提取文字、手机与电脑同步全部开放，也不会显示广告。无需申请，也无需付款。\n\n如果仍显示锁定，请完全关闭应用后重新打开。\n\nAI 助手每月可润色 10 次，摘要和提取待办共 50 次。从3月1日起，这些功能将恢复为 Memokan Plus 功能，但不会自动扣费，您创建的内容也不会被删除。"
+    },
+    "es": {
+     "title": "Todo es gratis hasta el 28 de febrero",
+     "body": "Hasta el 28 de febrero de 2027, todos pueden usar gratis todas las funciones de Memokan. Las tareas, las tarjetas de visita, el asistente de IA, el visor de PDF, la extracción de texto y la sincronización entre móvil y PC están disponibles, y no hay anuncios. No hace falta registrarse ni pagar nada.\n\nSi algo sigue apareciendo bloqueado, cierra la app por completo y vuelve a abrirla.\n\nCada mes puedes usar el asistente de IA para mejorar textos 10 veces y para resumir o extraer tareas 50 veces. Desde el 1 de marzo, estas funciones volverán a ser de Memokan Plus. No se te cobrará nada automáticamente y no se borrará nada de lo que hayas creado."
+    },
+    "pt": {
+     "title": "Tudo grátis até 28 de fevereiro",
+     "body": "Até 28 de fevereiro de 2027, todos podem usar grátis todos os recursos do Memokan. Tarefas, cartões de visita, assistente de IA, visualizador de PDF, extração de texto e sincronização entre celular e PC estão liberados, e não há anúncios. Não é preciso se inscrever nem pagar nada.\n\nSe algo ainda aparecer bloqueado, feche o app completamente e abra de novo.\n\nPor mês, você pode usar o assistente de IA para revisar textos 10 vezes e para resumir ou extrair tarefas 50 vezes. A partir de 1º de março, esses recursos voltam a fazer parte do Memokan Plus. Nada será cobrado automaticamente e nada do que você criou será apagado."
+    },
+    "fr": {
+     "title": "Tout est gratuit jusqu’au 28 février",
+     "body": "Jusqu’au 28 février 2027, tout le monde peut utiliser gratuitement toutes les fonctionnalités de Memokan. Les tâches, les cartes de visite, l’assistant IA, le lecteur PDF, l’extraction de texte et la synchro mobile et PC sont accessibles, sans publicité. Aucune inscription ni aucun paiement n’est nécessaire.\n\nSi un élément semble encore verrouillé, fermez complètement l’application puis rouvrez-la.\n\nChaque mois, l’assistant IA permet 10 améliorations de texte et 50 résumés ou extractions de tâches. À partir du 1er mars, ces fonctionnalités seront à nouveau réservées à Memokan Plus. Vous ne serez pas débité automatiquement et rien de ce que vous avez créé ne sera supprimé."
+    },
+    "de": {
+     "title": "Bis 28. Februar ist alles kostenlos",
+     "body": "Bis zum 28. Februar 2027 können alle sämtliche Funktionen von Memokan kostenlos nutzen. Aufgaben, Visitenkarten, KI-Assistent, PDF-Ansicht, Texterkennung und Sync zwischen Handy und PC sind freigeschaltet, und es gibt keine Werbung. Du musst dich nicht anmelden und nichts bezahlen.\n\nWenn etwas noch gesperrt aussieht, schließe die App vollständig und öffne sie erneut.\n\nMit dem KI-Assistenten kannst du pro Monat 10-mal Texte überarbeiten und 50-mal zusammenfassen oder Aufgaben erkennen. Ab dem 1. März gehören diese Funktionen wieder zu Memokan Plus. Es wird nichts automatisch abgebucht, und nichts, was du erstellt hast, wird gelöscht."
+    },
+    "nl": {
+     "title": "Alles is gratis tot en met 28 februari",
+     "body": "Tot en met 28 februari 2027 kan iedereen alle functies van Memokan gratis gebruiken. Taken, visitekaartjes, de AI-assistent, de pdf-viewer, tekstherkenning en synchronisatie tussen mobiel en pc zijn ontgrendeld, en er zijn geen advertenties. Je hoeft je niet aan te melden en niets te betalen.\n\nZie je nog een slotje? Sluit de app dan helemaal af en open hem opnieuw.\n\nMet de AI-assistent kun je per maand 10 keer tekst verbeteren en 50 keer samenvatten of taken eruit halen. Vanaf 1 maart horen deze functies weer bij Memokan Plus. Er wordt niets automatisch afgeschreven en niets van wat je hebt gemaakt wordt verwijderd."
+    },
+    "pl": {
+     "title": "Wszystko za darmo do 28 lutego",
+     "body": "Do 28 lutego 2027 r. każdy może bezpłatnie korzystać ze wszystkich funkcji Memokan. Zadania, wizytownik, asystent AI, podgląd PDF, wyodrębnianie tekstu oraz synchronizacja telefonu i PC są odblokowane, a reklamy się nie wyświetlają. Nie trzeba się zapisywać ani niczego płacić.\n\nJeśli coś nadal wygląda na zablokowane, całkowicie zamknij aplikację i otwórz ją ponownie.\n\nW każdym miesiącu asystent AI pozwala 10 razy poprawić tekst i 50 razy streścić notatkę lub wyodrębnić zadania. Od 1 marca te funkcje znów będą częścią Memokan Plus. Nic nie zostanie pobrane automatycznie i nic, co utworzysz, nie zostanie usunięte."
+    },
+    "ro": {
+     "title": "Totul este gratuit până pe 28 februarie",
+     "body": "Până pe 28 februarie 2027, toată lumea poate folosi gratuit toate funcțiile Memokan. Sarcinile, cărțile de vizită, asistentul AI, vizualizatorul PDF, extragerea textului și sincronizarea între telefon și PC sunt deblocate, fără reclame. Nu trebuie să te înscrii și nu ai nimic de plătit.\n\nDacă ceva pare încă blocat, închide complet aplicația și deschide-o din nou.\n\nÎn fiecare lună poți folosi asistentul AI pentru 10 îmbunătățiri de text și 50 de rezumate sau extrageri de sarcini. De la 1 martie, aceste funcții vor face din nou parte din Memokan Plus. Nu vei fi taxat automat și nimic din ce ai creat nu va fi șters."
+    },
+    "tr": {
+     "title": "28 Şubat'a kadar her şey ücretsiz",
+     "body": "28 Şubat 2027'ye kadar (28 Şubat dahil) herkes Memokan'ın tüm özelliklerini ücretsiz kullanabilir. Görevler, kartvizitler, yapay zekâ asistanı, PDF görüntüleyici, metin çıkarma ve telefon ile PC eşitleme açık; reklam da gösterilmiyor. Kaydolmanız veya ödeme yapmanız gerekmiyor.\n\nBir özellik hâlâ kilitli görünüyorsa uygulamayı tamamen kapatıp yeniden açın.\n\nYapay zekâ asistanıyla ayda 10 kez metin iyileştirebilir, 50 kez özet veya görev çıkarabilirsiniz. 1 Mart'tan itibaren bu özellikler yeniden Memokan Plus kapsamında olacak. Otomatik ödeme alınmaz ve oluşturduğunuz hiçbir şey silinmez."
+    },
+    "th": {
+     "title": "ใช้ฟรีทุกฟีเจอร์ถึง 28 กุมภาพันธ์",
+     "body": "ถึงวันที่ 28 กุมภาพันธ์ 2027 ทุกคนใช้ทุกฟีเจอร์ของ Memokan ได้ฟรี ทั้งสิ่งที่ต้องทำ สมุดนามบัตร ผู้ช่วย AI การดู PDF ในแอป การดึงข้อความ และการซิงค์มือถือและ PC โดยไม่มีโฆษณา ไม่ต้องสมัครและไม่ต้องจ่ายเงิน\n\nหากยังเห็นว่าล็อกอยู่ ให้ปิดแอปให้สนิทแล้วเปิดใหม่อีกครั้ง\n\nในแต่ละเดือนใช้ผู้ช่วย AI เกลาข้อความได้ 10 ครั้ง และสรุปหรือดึงสิ่งที่ต้องทำได้รวม 50 ครั้ง ตั้งแต่วันที่ 1 มีนาคม ฟีเจอร์เหล่านี้จะกลับไปอยู่ใน Memokan Plus โดยจะไม่มีการเรียกเก็บเงินอัตโนมัติ และสิ่งที่คุณสร้างไว้จะไม่ถูกลบ"
+    },
+    "ar": {
+     "title": "كل الميزات مجانية حتى 28 فبراير",
+     "body": "حتى 28 فبراير 2027، يمكن للجميع استخدام كل ميزات Memokan مجانًا. المهام وبطاقات العمل ومساعد الذكاء الاصطناعي وعارض PDF واستخراج النص ومزامنة الهاتف والحاسوب كلها متاحة، ومن دون إعلانات. لا حاجة إلى التسجيل أو الدفع.\n\nإذا ظهر شيء ما مقفلًا، فأغلق التطبيق تمامًا ثم افتحه من جديد.\n\nيمكنك كل شهر استخدام مساعد الذكاء الاصطناعي لتحسين النص 10 مرات، وللتلخيص أو استخراج المهام 50 مرة. ابتداءً من 1 مارس تعود هذه الميزات إلى Memokan Plus. لن يُخصم منك أي مبلغ تلقائيًا، ولن يُحذف أي شيء أنشأته."
+    }
+   }
+  },
+  {
    "id": "v27-tools-1216",
    "date": "2026-12-15",
    "minBuild": 27,
