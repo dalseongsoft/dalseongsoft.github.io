@@ -2,6 +2,74 @@
  "v": 1,
  "items": [
   {
+   "id": "app-lock-0101",
+   "date": "2027-01-01",
+   "platforms": [
+    "android"
+   ],
+   "minBuild": 27,
+   "list": true,
+   "action": "none",
+   "text": {
+    "ko": {
+     "title": "앱 잠금이 생겼어요",
+     "body": "설정 › 보안 › 앱 잠금을 켜면 메모칸을 열 때 지문·얼굴·PIN으로 확인해요.\n\n앱을 나갔다가 1분이 지나 돌아오면 다시 잠겨요. 위젯이나 공유로 열 때도 먼저 확인해요.\n\n비밀번호를 따로 만들지 않고 휴대폰 잠금을 그대로 써요. 기본은 꺼져 있어요.\n\n의견을 보내 주셔서 만들었어요. 고맙습니다."
+    },
+    "en": {
+     "title": "App lock is here",
+     "body": "Turn on Settings › Security › App lock, and Memokan will ask for your fingerprint, face, or PIN when you open it.\n\nIf you leave the app for more than 1 minute, it locks again. It also asks first when you open Memokan from a widget or by sharing.\n\nThere is no separate password: it uses your phone's own lock. It is off by default.\n\nWe built this because of your feedback. Thank you."
+    },
+    "ja": {
+     "title": "アプリのロックができました",
+     "body": "設定 › セキュリティ › アプリのロック をオンにすると、Memokanを開くときに指紋・顔・PINで確認します。\n\nアプリを離れて1分以上たってから戻ると、もう一度ロックされます。ウィジェットや共有から開くときも先に確認します。\n\n別のパスワードは作らず、スマホのロックをそのまま使います。初期設定はオフです。\n\nいただいたご意見をもとに作りました。ありがとうございます。"
+    },
+    "zh": {
+     "title": "新增应用锁",
+     "body": "在 设置 › 安全 › 应用锁 中开启后，打开 Memokan 时会用指纹、面容或 PIN 验证。\n\n离开应用超过 1 分钟再回来会重新锁定。通过小组件或分享打开时也会先验证。\n\n不需要另设密码，直接使用手机自带的锁屏。默认关闭。\n\n这是根据您的意见制作的，谢谢。"
+    },
+    "es": {
+     "title": "Ya hay bloqueo de la app",
+     "body": "Activa Ajustes › Seguridad › Bloqueo de la app y Memokan pedirá tu huella, rostro o PIN al abrirse.\n\nSi sales de la app más de 1 minuto, se vuelve a bloquear. También lo pide al abrirla desde un widget o al compartir.\n\nNo hay contraseña aparte: usa el bloqueo de tu teléfono. Viene desactivado.\n\nLo hicimos gracias a tus comentarios. ¡Gracias!"
+    },
+    "pt": {
+     "title": "Chegou o bloqueio do app",
+     "body": "Ative Configurações › Segurança › Bloqueio do app e o Memokan pedirá sua digital, rosto ou PIN ao abrir.\n\nSe você sair do app por mais de 1 minuto, ele bloqueia de novo. Também pede ao abrir por um widget ou pelo compartilhamento.\n\nNão há senha separada: ele usa o bloqueio do seu celular. Vem desativado.\n\nFizemos isso a partir do seu comentário. Obrigado!"
+    },
+    "fr": {
+     "title": "Le verrouillage de l’app est arrivé",
+     "body": "Activez Paramètres › Sécurité › Verrouillage de l’app : Memokan demandera votre empreinte, votre visage ou votre code à l’ouverture.\n\nSi vous quittez l’app plus d’une minute, elle se reverrouille. Elle le demande aussi quand vous l’ouvrez depuis un widget ou un partage.\n\nPas de mot de passe à part : c’est le verrouillage de votre téléphone. Désactivé par défaut.\n\nNous l’avons fait grâce à vos avis. Merci !"
+    },
+    "de": {
+     "title": "Neu: App-Sperre",
+     "body": "Schalte Einstellungen › Sicherheit › App-Sperre ein, dann fragt Memokan beim Öffnen nach Fingerabdruck, Gesicht oder PIN.\n\nWenn du die App länger als 1 Minute verlässt, wird sie wieder gesperrt. Auch beim Öffnen über ein Widget oder Teilen wird zuerst gefragt.\n\nEs gibt kein eigenes Passwort: Die Sperre deines Handys wird verwendet. Standardmäßig aus.\n\nEntstanden dank deines Feedbacks. Danke!"
+    },
+    "nl": {
+     "title": "Nieuw: app-vergrendeling",
+     "body": "Zet Instellingen › Beveiliging › App-vergrendeling aan, dan vraagt Memokan bij het openen om je vingerafdruk, gezicht of pincode.\n\nBen je langer dan 1 minuut weg uit de app, dan vergrendelt hij opnieuw. Ook bij openen via een widget of delen wordt het eerst gevraagd.\n\nEr is geen apart wachtwoord: je telefoonvergrendeling wordt gebruikt. Standaard uit.\n\nGemaakt dankzij jouw feedback. Bedankt!"
+    },
+    "pl": {
+     "title": "Nowość: blokada aplikacji",
+     "body": "Włącz Ustawienia › Bezpieczeństwo › Blokada aplikacji, a Memokan przy otwieraniu poprosi o odcisk palca, twarz lub PIN.\n\nJeśli wyjdziesz z aplikacji na dłużej niż 1 minutę, znów się zablokuje. Pyta też przy otwieraniu z widżetu lub przez udostępnianie.\n\nNie ma osobnego hasła: używana jest blokada telefonu. Domyślnie wyłączona.\n\nPowstała dzięki Twojej opinii. Dziękujemy!"
+    },
+    "ro": {
+     "title": "A apărut blocarea aplicației",
+     "body": "Activează Setări › Securitate › Blocarea aplicației și Memokan îți va cere amprenta, fața sau PIN-ul la deschidere.\n\nDacă ieși din aplicație mai mult de 1 minut, se blochează din nou. Cere confirmarea și când o deschizi dintr-un widget sau prin partajare.\n\nNu există o parolă separată: folosește blocarea telefonului. Este dezactivată implicit.\n\nAm făcut-o datorită părerii tale. Mulțumim!"
+    },
+    "tr": {
+     "title": "Uygulama kilidi geldi",
+     "body": "Ayarlar › Güvenlik › Uygulama kilidi'ni açın; Memokan açılırken parmak izi, yüz veya PIN ile doğrulama ister.\n\nUygulamadan 1 dakikadan uzun süre çıkarsanız yeniden kilitlenir. Widget'tan veya paylaşarak açtığınızda da önce sorar.\n\nAyrı bir şifre yok: telefonunuzun kilidi kullanılır. Varsayılan olarak kapalıdır.\n\nGörüşünüz sayesinde yaptık. Teşekkürler!"
+    },
+    "th": {
+     "title": "มีล็อกแอปแล้ว",
+     "body": "เปิด การตั้งค่า › ความปลอดภัย › ล็อกแอป แล้ว Memokan จะขอลายนิ้วมือ ใบหน้า หรือ PIN ทุกครั้งที่เปิด\n\nถ้าออกจากแอปเกิน 1 นาทีแล้วกลับมา แอปจะล็อกอีกครั้ง เปิดจากวิดเจ็ตหรือการแชร์ก็จะถามก่อนเช่นกัน\n\nไม่ต้องตั้งรหัสผ่านแยก ใช้การล็อกโทรศัพท์ของคุณ ค่าเริ่มต้นปิดอยู่\n\nเราทำขึ้นจากความคิดเห็นของคุณ ขอบคุณครับ"
+    },
+    "ar": {
+     "title": "قفل التطبيق متاح الآن",
+     "body": "فعّل الإعدادات › الأمان › قفل التطبيق، وسيطلب Memokan بصمتك أو وجهك أو رمز PIN عند فتحه.\n\nإذا غادرت التطبيق أكثر من دقيقة واحدة، يُقفل من جديد. ويطلب التأكيد أيضًا عند فتحه من أداة أو عبر المشاركة.\n\nلا توجد كلمة مرور منفصلة: يُستخدم قفل هاتفك. القفل متوقف افتراضيًا.\n\nصنعناه بفضل ملاحظاتك. شكرًا لك!"
+    }
+   }
+  },
+  {
    "id": "free-until-0228",
    "date": "2026-12-31",
    "end": "2027-02-28T23:59:59+09:00",
